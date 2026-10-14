@@ -1,7 +1,14 @@
 import { render, screen } from '@testing-library/react';
+import { useCharacters } from '../store/characters';
 import { App } from './App';
 
-test('renderiza o título do app', () => {
+beforeEach(() => {
+  window.location.hash = '';
+  useCharacters.setState({ characters: {}, order: [] });
+});
+
+test('abre na lista de personagens', () => {
   render(<App />);
-  expect(screen.getByRole('heading', { name: /montador gurps/i })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Seus personagens' })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Montador GURPS' })).toHaveAttribute('href', '#/');
 });
