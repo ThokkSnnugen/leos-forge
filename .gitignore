@@ -1,0 +1,11 @@
+# Arquivos de origem (PDFs do livro, guia e gerador antigo) nunca entram no repositório
+/fontes/
+/*.pdf
+/ficha-gerador*.html
+
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.vite/
