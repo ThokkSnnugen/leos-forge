@@ -1,0 +1,48 @@
+.sheet { background: var(--panel); border: 1px solid var(--line-strong); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 22px; }
+.sheet-head { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center; border-bottom: 2px solid var(--accent); padding-bottom: 14px; margin-bottom: 14px; }
+.sheet-avatar { width: 64px; height: 64px; border-radius: 8px; display: grid; place-items: center; background: var(--panel-2); border: 1px solid var(--line-strong); font: 700 1.4rem var(--font-title); color: var(--accent); }
+.sheet-title h2 { margin: 0; font-size: 1.8rem; }
+.sheet-title p { margin: 0; color: var(--muted); }
+.sheet-points { font-weight: 700; color: var(--accent); }
+.sheet-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 10px; }
+.sheet-stats-secondary { grid-template-columns: repeat(6, 1fr); }
+.stat { background: var(--panel); padding: 8px 6px; text-align: center; display: flex; flex-direction: column; }
+.stat-value { font-size: 1.3rem; font-weight: 700; }
+.sheet-stats-secondary .stat-value { font-size: 1.05rem; }
+.stat-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--faint); }
+.sheet-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; margin-top: 14px; }
+.sheet-wide { grid-column: 1 / -1; }
+.sheet-block h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--faint); border-bottom: 1px solid var(--line); padding-bottom: 4px; margin-top: 8px; }
+.sheet-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.sheet-table th { text-align: left; font-size: 0.7rem; text-transform: uppercase; color: var(--faint); padding: 3px 4px; }
+.sheet-table td { padding: 3px 4px; border-top: 1px solid var(--line); }
+.sheet-list { list-style: none; padding: 0; margin: 0 0 8px; }
+.sheet-list li { padding: 2px 0; }
+.sheet-points-list { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; margin: 0; }
+.sheet-points-list dd { margin: 0; text-align: right; }
+
+/* A ficha sempre sai no tema claro, mesmo com a tela no escuro. */
+@media print {
+  :root,
+  :root[data-theme='dark'],
+  :root[data-theme='light'] {
+    --bg: #ffffff;
+    --panel: #ffffff;
+    --panel-2: #f4efe4;
+    --ink: #1b140c;
+    --muted: #4d4030;
+    --faint: #6b5a42;
+    --line: #d6ccb9;
+    --line-strong: #9c8d74;
+    --accent: #7a4a10;
+    --good: #2f5f1e;
+    --shadow: none;
+  }
+  @page { size: A4; margin: 12mm; }
+  body { background: #ffffff; font-size: 11px; }
+  .app-header, .storage-banner, .no-print { display: none !important; }
+  .app-main { padding: 0; max-width: none; }
+  .sheet { border: none; padding: 0; box-shadow: none; }
+  .sheet-block, .sheet-table tr { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
