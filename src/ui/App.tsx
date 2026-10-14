@@ -1,14 +1,21 @@
 import { useCharacters } from '../store/characters';
 import { ErrorBoundary } from './components/ErrorBoundary';
-import { NotFound } from './components/NotFound';
 import { StorageBanner } from './components/StorageBanner';
 import { ThemeToggle } from './components/ThemeToggle';
+import { CreatorScreen } from './creator/CreatorScreen';
 import { toHash, useRoute, type Route } from './router';
 import { HomeScreen } from './screens/HomeScreen';
+import { SheetScreen } from './screens/SheetScreen';
 
 function renderRoute(route: Route) {
-  if (route.name === 'home') return <HomeScreen />;
-  return <NotFound />;
+  switch (route.name) {
+    case 'home':
+      return <HomeScreen />;
+    case 'criador':
+      return <CreatorScreen id={route.id} step={route.step} />;
+    case 'ficha':
+      return <SheetScreen id={route.id} />;
+  }
 }
 
 export function App() {
