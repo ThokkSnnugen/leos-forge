@@ -2,6 +2,9 @@ import { SKILLS } from './skills';
 import { ARMORS, SHIELDS, WEAPONS } from './equipment';
 import { BOW_TABLE, COMBATE_LITE_ST_COLUMNS, MELEE_TABLE } from '../rules/__fixtures__/combate-lite-damage';
 import { bowDamage, formatDice, meleeDamage } from '../rules/damage';
+import { ADVANTAGES, DISADVANTAGES } from './traits';
+import { RACES } from './races';
+import { GAME_DATA, findById, findTrait } from './index';
 
 function expectUniqueIds(list: { id: string }[]) {
   const ids = list.map((item) => item.id);
@@ -50,5 +53,37 @@ describe('equipamento', () => {
   it('existem as opções "nenhuma" armadura e "nenhum" escudo', () => {
     expect(ARMORS.find((a) => a.id === 'nenhuma')?.dr).toBe(0);
     expect(SHIELDS.find((s) => s.id === 'nenhum')?.blockMod).toBeNull();
+  });
+});
+
+describe('vantagens e desvantagens', () => {
+  it('ids únicos entre as duas listas', () => expectUniqueIds([...ADVANTAGES, ...DISADVANTAGES]));
+  it('vantagens custam pontos e desvantagens devolvem pontos', () => {
+    for (const t of ADVANTAGES) expect(t.cost, t.id).toBeGreaterThan(0);
+    for (const t of DISADVANTAGES) expect(t.cost, t.id).toBeLessThan(0);
+  });
+  it('mantém as 12 + 12 do gerador antigo', () => {
+    expect(ADVANTAGES).toHaveLength(12);
+    expect(DISADVANTAGES).toHaveLength(12);
+  });
+  it('todo traço explica por que pegar e o cuidado', () => {
+    for (const t of [...ADVANTAGES, ...DISADVANTAGES]) {
+      expect(t.why.length, t.id).toBeGreaterThan(10);
+      expect(t.caution.length, t.id).toBeGreaterThan(10);
+    }
+  });
+});
+
+describe('raças', () => {
+  it('Humano e Anão', () => expect(RACES.map((r) => r.id)).toEqual(['humano', 'anao']));
+  it('traços raciais existem nos dados', () => {
+    for (const race of RACES) {
+      for (const id of race.traitIds) expect(findTrait(GAME_DATA, id), `${race.id}:${id}`).toBeDefined();
+    }
+  });
+  it('Anão é provisório', () => {
+    const anao = findById(RACES, 'anao');
+    expect(anao?.provisional).toBe(true);
+    expect(anao?.source).toBe('provisorio');
   });
 });
