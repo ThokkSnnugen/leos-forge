@@ -5,7 +5,7 @@ const HANDLED = new Set(['orcamento', 'limite-desvantagens']);
 
 export const sheetIssues: AdvisorRule = {
   id: 'problemas-da-ficha',
-  steps: 'todas',
+  steps: ['revisao'],
   evaluate: ({ sheet }) =>
     sheet.issues
       .filter((issue) => !HANDLED.has(issue.code))

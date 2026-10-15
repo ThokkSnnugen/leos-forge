@@ -15,6 +15,7 @@ export function HomeScreen() {
   const removeCharacter = useCharacters((s) => s.removeCharacter);
   const addImported = useCharacters((s) => s.addImported);
   const [message, setMessage] = useState<Message | null>(null);
+  const [pasted, setPasted] = useState('');
 
   const list = useMemo(
     () => order.map((id) => charactersById[id]).filter((c): c is Character => c !== undefined),
@@ -26,27 +27,33 @@ export function HomeScreen() {
     navigate({ name: 'criador', id, step: 'identidade' });
   };
 
-  const onImport = async (event: ChangeEvent<HTMLInputElement>) => {
-    const file = event.target.files?.[0];
-    event.target.value = '';
-    if (!file) return;
-    let text: string;
-    try {
-      text = await readFileText(file);
-    } catch {
-      setMessage({ kind: 'erro', text: 'Não foi possível ler o arquivo.' });
-      return;
-    }
+  const importText = (text: string): boolean => {
     const result = parseCharacterFile(text);
     if (!result.ok) {
       setMessage({ kind: 'erro', text: result.error });
-      return;
+      return false;
     }
     addImported(result.character);
     setMessage({
       kind: 'ok',
       text: `${result.character.identity.name} importado${result.legacy ? ' do gerador antigo' : ''}.`,
     });
+    return true;
+  };
+
+  const onImport = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file) return;
+    try {
+      importText(await readFileText(file));
+    } catch {
+      setMessage({ kind: 'erro', text: 'Não foi possível ler o arquivo.' });
+    }
+  };
+
+  const onPasteImport = () => {
+    if (importText(pasted)) setPasted('');
   };
 
   const onDelete = (c: Character) => {
@@ -66,10 +73,23 @@ export function HomeScreen() {
           </button>
           <label className="btn">
             Importar arquivo
-            <input className="sr-only" type="file" accept=".json,application/json" onChange={onImport} />
+            <input className="sr-only" type="file" accept=".json,.txt,application/json,text/plain" onChange={onImport} />
           </label>
         </div>
       </header>
+      <details className="paste-import">
+        <summary>Colar JSON</summary>
+        <p className="hint">
+          No gerador antigo, use "Exportar JSON", copie o texto e cole aqui. Também aceita o conteúdo de um .gurps.json.
+        </p>
+        <label className="field field-wide">
+          JSON do personagem
+          <textarea rows={5} value={pasted} onChange={(e) => setPasted(e.target.value)} />
+        </label>
+        <button type="button" className="btn" disabled={pasted.trim() === ''} onClick={onPasteImport}>
+          Importar texto
+        </button>
+      </details>
       {message && (
         <p role={message.kind === 'erro' ? 'alert' : 'status'} className={`banner banner-${message.kind}`}>
           {message.text}

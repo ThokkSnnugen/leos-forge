@@ -7,7 +7,7 @@ beforeEach(() => {
   vi.restoreAllMocks();
   localStorage.clear();
   useCharacters.setState({ characters: {}, order: [] });
-  useStorageStatus.setState({ failed: false, rejected: 0 });
+  useStorageStatus.setState({ failed: false, rejected: 0, corrupted: false });
 });
 
 const state = () => useCharacters.getState();
@@ -97,6 +97,46 @@ describe('sanitizePersisted', () => {
     expect(Object.keys(state().characters)).toEqual([good.id]);
     expect(JSON.parse(localStorage.getItem(REJECTED_KEY) ?? '[]')).toEqual([{ nome: 'x' }]);
     expect(useStorageStatus.getState().rejected).toBe(1);
+  });
+});
+
+describe('dados salvos problemáticos (revisão final)', () => {
+  it('dados ilegíveis viram cópia de segurança e não somem na próxima gravação', async () => {
+    localStorage.setItem(STORAGE_KEY, '{quebrado');
+    await useCharacters.persist.rehydrate();
+    expect(useStorageStatus.getState().corrupted).toBe(true);
+    state().createCharacter();
+    const backups = Object.keys(localStorage).filter((k) => k.startsWith(`${STORAGE_KEY}-backup-`));
+    expect(backups).toHaveLength(1);
+    expect(localStorage.getItem(backups[0])).toBe('{quebrado');
+  });
+
+  it('versão diferente do armazenamento ainda passa pela validação', async () => {
+    const good = createCharacter();
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ state: { characters: { [good.id]: good }, order: [good.id] }, version: 2 }));
+    await useCharacters.persist.rehydrate();
+    expect(Object.keys(state().characters)).toEqual([good.id]);
+  });
+
+  it('reabrir duas vezes não duplica a cópia dos inválidos', async () => {
+    const stored = JSON.stringify({ state: { characters: { quebrado: { nome: 'x' } }, order: [] }, version: 1 });
+    localStorage.setItem(STORAGE_KEY, stored);
+    await useCharacters.persist.rehydrate();
+    localStorage.setItem(STORAGE_KEY, stored);
+    await useCharacters.persist.rehydrate();
+    expect(JSON.parse(localStorage.getItem(REJECTED_KEY) ?? '[]')).toEqual([{ nome: 'x' }]);
+  });
+
+  it('outra aba salvou: este app recarrega em vez de sobrescrever', async () => {
+    state().createCharacter();
+    const fromOtherTab = createCharacter();
+    fromOtherTab.identity.name = 'Da outra aba';
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({ state: { characters: { [fromOtherTab.id]: fromOtherTab }, order: [fromOtherTab.id] }, version: 1 }),
+    );
+    window.dispatchEvent(new StorageEvent('storage', { key: STORAGE_KEY }));
+    await vi.waitFor(() => expect(state().order).toEqual([fromOtherTab.id]));
   });
 });
 

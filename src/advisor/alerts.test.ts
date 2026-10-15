@@ -41,6 +41,13 @@ describe('sheetIssues', () => {
     expect(tips).toHaveLength(1);
     expect(tips[0].text).toContain('arma-que-sumiu');
   });
+  it('referência quebrada aparece só na Revisão, não pinta todas as etapas (revisão final)', () => {
+    const c = kael();
+    c.equipment.weaponIds.push('arma-que-sumiu');
+    expect(getTips(contextFor(c, 'atributos')).map((t) => t.id)).not.toContain('problema-ref-arma-0');
+    expect(getTips(contextFor(c, 'revisao')).map((t) => t.id)).toContain('problema-ref-arma-0');
+  });
+
   it('não repete o alerta de orçamento', () => {
     expect(tipIds(sheetIssues, draven(), 'revisao')).toEqual([]);
   });

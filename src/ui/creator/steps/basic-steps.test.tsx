@@ -36,6 +36,20 @@ describe('RaceStep', () => {
   });
 });
 
+describe('RaceStep ao trocar de raça (revisão final)', () => {
+  it('remove escolhas que passam a vir da raça', async () => {
+    const user = userEvent.setup();
+    const c = createCharacter();
+    c.advantages = [{ id: 'robustez-1' }, { id: 'sorte' }];
+    c.disadvantages = [{ id: 'teimosia' }];
+    const { current } = renderStep(RaceStep, c);
+    await user.click(screen.getByRole('button', { name: 'Escolher Anão' }));
+    expect(current().raceId).toBe('anao');
+    expect(current().advantages).toEqual([{ id: 'sorte' }]);
+    expect(current().disadvantages).toEqual([]);
+  });
+});
+
 describe('AppearanceStep', () => {
   it('guarda números e campo vazio vira null', async () => {
     const user = userEvent.setup();

@@ -15,15 +15,19 @@ export function isStorageAvailable(): boolean {
 interface StorageStatus {
   failed: boolean;
   rejected: number;
+  corrupted: boolean;
   markFailed(): void;
   setRejected(count: number): void;
+  markCorrupted(): void;
 }
 
 export const useStorageStatus = create<StorageStatus>()((set) => ({
   failed: !isStorageAvailable(),
   rejected: 0,
+  corrupted: false,
   markFailed: () => set({ failed: true }),
   setRejected: (rejected) => set({ rejected }),
+  markCorrupted: () => set({ corrupted: true }),
 }));
 
 export function safeGet(key: string): string | null {

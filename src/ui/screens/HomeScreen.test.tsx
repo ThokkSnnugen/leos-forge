@@ -55,6 +55,18 @@ describe('HomeScreen', () => {
     expect(useCharacters.getState().order).toHaveLength(1);
   });
 
+  it('aceita arquivo .txt e JSON colado (revisão final)', async () => {
+    const user = userEvent.setup();
+    render(<HomeScreen />);
+    expect(screen.getByLabelText('Importar arquivo')).toHaveAttribute('accept', expect.stringContaining('.txt'));
+    await user.click(screen.getByText('Colar JSON'));
+    await user.click(screen.getByLabelText('JSON do personagem'));
+    await user.paste(JSON.stringify({ name: 'Colado', attrs: { ST: 11 }, sec: {} }));
+    await user.click(screen.getByRole('button', { name: 'Importar texto' }));
+    expect(await screen.findByRole('status')).toHaveTextContent('Colado importado do gerador antigo.');
+    expect(useCharacters.getState().order).toHaveLength(1);
+  });
+
   it('duplica', async () => {
     const user = userEvent.setup();
     useCharacters.getState().addImported(kael());

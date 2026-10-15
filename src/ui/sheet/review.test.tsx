@@ -35,6 +35,18 @@ describe('ReviewStep', () => {
     expect(screen.getByRole('list', { name: 'Pendências' })).toHaveTextContent('22 pontos além');
   });
 
+  it('oferece limpar itens que não existem mais (revisão final)', async () => {
+    const user = userEvent.setup();
+    const c = kael();
+    c.skills.push({ id: 'pericia-que-sumiu', points: 2 });
+    c.equipment.weaponIds.push('arma-que-sumiu');
+    const { current } = renderStep(ReviewStep, c);
+    await user.click(screen.getByRole('button', { name: 'Remover itens que não existem mais' }));
+    expect(current().skills).toEqual([{ id: 'lamina-larga', points: 4 }]);
+    expect(current().equipment.weaponIds).toEqual(['espada-larga']);
+    expect(screen.queryByRole('button', { name: 'Remover itens que não existem mais' })).not.toBeInTheDocument();
+  });
+
   it('finaliza e abre a ficha', async () => {
     const user = userEvent.setup();
     const c = kael();

@@ -1,4 +1,5 @@
 import { raceCost } from '../../../character/derive-points';
+import type { Character } from '../../../character/types';
 import { GAME_DATA, findTrait } from '../../../data';
 import type { RaceDef } from '../../../data/types';
 import type { SecondaryKey } from '../../../rules/costs';
@@ -27,6 +28,14 @@ export function describeRace(race: RaceDef): string[] {
   return lines;
 }
 
+/** Troca a raça e tira das escolhas os traços que passam a vir prontos dela. */
+function chooseRace(draft: Character, race: RaceDef): void {
+  const racial = new Set(race.traitIds);
+  draft.raceId = race.id;
+  draft.advantages = draft.advantages.filter((p) => !racial.has(p.id));
+  draft.disadvantages = draft.disadvantages.filter((p) => !racial.has(p.id));
+}
+
 export function RaceStep({ character, update }: StepProps) {
   const setPatch = usePreview((s) => s.setPatch);
   return (
@@ -46,11 +55,7 @@ export function RaceStep({ character, update }: StepProps) {
               selected={selected}
               badge={race.provisional ? 'Provisório' : null}
               summary={race.summary}
-              onPreviewStart={() =>
-                setPatch((d) => {
-                  d.raceId = race.id;
-                })
-              }
+              onPreviewStart={() => setPatch((d) => chooseRace(d, race))}
               onPreviewEnd={() => setPatch(null)}
             >
               <ul className="race-traits">
@@ -62,11 +67,7 @@ export function RaceStep({ character, update }: StepProps) {
                 type="button"
                 className={selected ? 'btn btn-primary' : 'btn'}
                 aria-pressed={selected}
-                onClick={() =>
-                  update((d) => {
-                    d.raceId = race.id;
-                  })
-                }
+                onClick={() => update((d) => chooseRace(d, race))}
               >
                 {selected ? 'Escolhida' : `Escolher ${race.name}`}
               </button>

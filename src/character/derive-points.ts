@@ -30,7 +30,11 @@ export function derivePoints(
   const advantages = traits.advantages.filter((t) => !t.fromRace).reduce((sum, t) => sum + t.cost, 0);
   const disadvantages = traits.disadvantages.filter((t) => !t.fromRace).reduce((sum, t) => sum + t.cost, 0);
   const quirks = -c.quirks.length;
-  const skills = c.skills.reduce((sum, p) => sum + Math.max(0, p.points), 0);
+  // Perícia que sumiu dos dados não custa pontos, como acontece com traços (ver deriveSkills).
+  const customSkillIds = new Set(c.customSkills.map((s) => s.id));
+  const skills = c.skills
+    .filter((p) => customSkillIds.has(p.id) || data.skills.some((s) => s.id === p.id))
+    .reduce((sum, p) => sum + Math.max(0, p.points), 0);
   const total = racePoints + attributes + secondary + advantages + disadvantages + quirks + skills;
   const budget = c.budget.base + c.xp.reduce((sum, x) => sum + x.points, 0);
   return {

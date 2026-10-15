@@ -1,3 +1,4 @@
+import { pruneBrokenReferences } from '../../../character/cleanup';
 import { nowIso } from '../../../character/factory';
 import { navigate } from '../../router';
 import { SheetView } from '../../sheet/SheetView';
@@ -6,6 +7,7 @@ import type { StepProps } from '../types';
 
 export function ReviewStep({ character, sheet, update }: StepProps) {
   const blocking = sheet.issues.filter((i) => i.severity === 'erro');
+  const hasBrokenReferences = sheet.issues.some((i) => i.code.startsWith('ref-'));
   const finalize = () => {
     update((d) => {
       d.finalizedAt = nowIso();
@@ -26,6 +28,14 @@ export function ReviewStep({ character, sheet, update }: StepProps) {
             </li>
           ))}
         </ul>
+      )}
+      {hasBrokenReferences && (
+        <div className="issue">
+          <p>Alguns itens deste personagem não existem mais nos dados do app e estão sendo ignorados.</p>
+          <button type="button" className="btn" onClick={() => update((d) => pruneBrokenReferences(d))}>
+            Remover itens que não existem mais
+          </button>
+        </div>
       )}
       <SheetView character={character} sheet={sheet} />
       <div className="step-actions">

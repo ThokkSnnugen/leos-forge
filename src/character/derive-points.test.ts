@@ -46,6 +46,15 @@ describe('derivePoints', () => {
     expect(points(c)).toMatchObject({ race: 15, disadvantages: -15, total: 0 });
   });
 
+  it('perícia que sumiu dos dados não custa pontos (revisão final)', () => {
+    const c = createCharacter();
+    c.skills = [
+      { id: 'pericia-que-sumiu', points: 8 },
+      { id: 'faca', points: 1 },
+    ];
+    expect(points(c).skills).toBe(1);
+  });
+
   it('secundárias compradas', () => {
     const c = createCharacter();
     c.secondaryDeltas.HP = 2;

@@ -56,8 +56,14 @@ describe('StorageBanner', () => {
     expect(screen.getByRole('alert')).toHaveTextContent('2 personagens salvos estavam corrompidos');
   });
 
+  it('avisa dados ilegíveis guardados em cópia (revisão final)', () => {
+    useStorageStatus.setState({ failed: false, rejected: 0, corrupted: true });
+    render(<StorageBanner />);
+    expect(screen.getByRole('alert')).toHaveTextContent('estavam ilegíveis');
+  });
+
   it('some quando está tudo bem', () => {
-    useStorageStatus.setState({ failed: false, rejected: 0 });
+    useStorageStatus.setState({ failed: false, rejected: 0, corrupted: false });
     const { container } = render(<StorageBanner />);
     expect(container).toBeEmptyDOMElement();
   });
