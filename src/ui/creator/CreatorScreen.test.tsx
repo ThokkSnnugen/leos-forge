@@ -72,6 +72,18 @@ describe('CreatorScreen', () => {
     expect(useCharacters.getState().characters[id].finalizedAt).not.toBeNull();
   });
 
+  it('painel lateral mostra o avatar com o equipamento', async () => {
+    const user = userEvent.setup();
+    const id = useCharacters.getState().addImported(kael());
+    openCreator(id, 'equipamento');
+    const panel = screen.getByRole('region', { name: 'Avatar' });
+    const avatar = within(panel).getByRole('img', { name: 'Avatar de Kael' });
+    expect(avatar.dataset.parts).toContain('arma-espada');
+    expect(avatar.dataset.parts).toContain('armadura-couro');
+    await user.selectOptions(screen.getByLabelText('Escudo'), 'escudo-medio');
+    expect(within(panel).getByRole('img', { name: 'Avatar de Kael' }).dataset.parts).toContain('escudo-heater');
+  });
+
   it('personagem inexistente mostra aviso', () => {
     openCreator('nao-existe');
     expect(screen.getByRole('heading', { name: 'Personagem não encontrado.' })).toBeInTheDocument();

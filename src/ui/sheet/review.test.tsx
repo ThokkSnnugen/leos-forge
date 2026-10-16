@@ -22,6 +22,14 @@ describe('SheetView', () => {
     expect(screen.getByRole('row', { name: /^Espadas de Lâmina Larga\s*DX\+1\s*14\s*4$/ })).toBeInTheDocument();
     expect(within(sheet).getByText('94 / 100 pts · 6 livres')).toBeInTheDocument();
   });
+
+  it('mostra o avatar no lugar das iniciais', () => {
+    const c = kael();
+    render(<SheetView character={c} sheet={deriveSheet(c)} />);
+    const sheet = screen.getByRole('article', { name: 'Ficha de Kael' });
+    expect(within(sheet).getByRole('img', { name: 'Avatar de Kael' }).dataset.parts).toContain('arma-espada');
+    expect(within(sheet).queryByText('K')).not.toBeInTheDocument();
+  });
 });
 
 describe('ReviewStep', () => {

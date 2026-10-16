@@ -1,3 +1,4 @@
+import { avatarForRace } from '../../../avatar/edit';
 import { raceCost } from '../../../character/derive-points';
 import type { Character } from '../../../character/types';
 import { GAME_DATA, findTrait } from '../../../data';
@@ -5,6 +6,7 @@ import type { RaceDef } from '../../../data/types';
 import type { SecondaryKey } from '../../../rules/costs';
 import { ATTR_KEYS } from '../../../rules/types';
 import { usePreview } from '../../../store/preview';
+import { AvatarImage } from '../../avatar/AvatarImage';
 import { ChoiceCard } from '../../components/ChoiceCard';
 import { formatCost } from '../../format';
 import { SECONDARY_LABEL } from '../../labels';
@@ -28,12 +30,13 @@ export function describeRace(race: RaceDef): string[] {
   return lines;
 }
 
-/** Troca a raça e tira das escolhas os traços que passam a vir prontos dela. */
+/** Troca a raça, tira das escolhas os traços que passam a vir prontos dela e ajusta a cabeça pronta. */
 function chooseRace(draft: Character, race: RaceDef): void {
   const racial = new Set(race.traitIds);
   draft.raceId = race.id;
   draft.advantages = draft.advantages.filter((p) => !racial.has(p.id));
   draft.disadvantages = draft.disadvantages.filter((p) => !racial.has(p.id));
+  draft.avatar = avatarForRace(draft.avatar, race.id);
 }
 
 export function RaceStep({ character, update }: StepProps) {
@@ -58,6 +61,12 @@ export function RaceStep({ character, update }: StepProps) {
               onPreviewStart={() => setPatch((d) => chooseRace(d, race))}
               onPreviewEnd={() => setPatch(null)}
             >
+              <AvatarImage
+                source={{ ...character, raceId: race.id, avatar: avatarForRace(character.avatar, race.id) }}
+                label={`Prévia: ${race.name}`}
+                scale={2}
+                className="race-preview"
+              />
               <ul className="race-traits">
                 {describeRace(race).map((line) => (
                   <li key={line}>{line}</li>

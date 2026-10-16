@@ -203,9 +203,6 @@ a { color: var(--accent); }
 .meter-fill { height: 100%; background: var(--accent); transition: width 0.2s; }
 .points-bar.is-bad .meter-fill { background: var(--bad); }
 .preview-note { margin: 6px 0 0; font-size: 0.8rem; color: var(--info); }
-.avatar-placeholder { display: flex; gap: 12px; align-items: center; }
-.avatar-placeholder small { display: block; color: var(--faint); }
-.avatar-silhouette { width: 56px; height: 72px; border-radius: 28px 28px 8px 8px; background: linear-gradient(var(--panel-2), var(--line-strong)); border: 1px dashed var(--line-strong); }
 .advisor-head { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
 .advisor-head small { display: block; color: var(--faint); }
 .bram { image-rendering: pixelated; }

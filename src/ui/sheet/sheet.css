@@ -1,6 +1,6 @@
 .sheet { background: var(--panel); border: 1px solid var(--line-strong); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 22px; }
 .sheet-head { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center; border-bottom: 2px solid var(--accent); padding-bottom: 14px; margin-bottom: 14px; }
-.sheet-avatar { width: 64px; height: 64px; border-radius: 8px; display: grid; place-items: center; background: var(--panel-2); border: 1px solid var(--line-strong); font: 700 1.4rem var(--font-title); color: var(--accent); }
+.sheet-avatar { border-radius: 8px; background: var(--panel-2); border: 1px solid var(--line-strong); }
 .sheet-title h2 { margin: 0; font-size: 1.8rem; }
 .sheet-title p { margin: 0; color: var(--muted); }
 .sheet-points { font-weight: 700; color: var(--accent); }

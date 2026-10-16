@@ -50,6 +50,25 @@ describe('RaceStep ao trocar de raça (revisão final)', () => {
   });
 });
 
+describe('RaceStep com avatar', () => {
+  it('mostra a prévia do boneco de cada raça', () => {
+    renderStep(RaceStep);
+    expect(screen.getByRole('img', { name: 'Prévia: Humano' }).dataset.parts).toContain('cabelo-liso');
+    expect(screen.getByRole('img', { name: 'Prévia: Anão' }).dataset.parts).toContain('barba-cheia');
+  });
+
+  it('ao virar Anão, troca a cabeça pronta humana pela padrão do Anão', async () => {
+    const user = userEvent.setup();
+    const c = createCharacter();
+    c.avatar.presetId = 'h04';
+    c.avatar.layers = { elmo: 'elmo-nasal' };
+    const { current } = renderStep(RaceStep, c);
+    await user.click(screen.getByRole('button', { name: 'Escolher Anão' }));
+    expect(current().avatar.presetId).toBeNull();
+    expect(current().avatar.layers).toEqual({ elmo: 'elmo-nasal' });
+  });
+});
+
 describe('AppearanceStep', () => {
   it('escolhe uma cabeça pronta da raça', async () => {
     const user = userEvent.setup();

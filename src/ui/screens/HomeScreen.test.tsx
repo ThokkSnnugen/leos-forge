@@ -34,6 +34,7 @@ describe('HomeScreen', () => {
     expect(screen.getByText('94 / 100 pts')).toBeInTheDocument();
     expect(screen.getByText('Rascunho')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Ficha' })).toHaveAttribute('href', `#/ficha/${id}`);
+    expect(screen.getByRole('img', { name: 'Avatar de Kael' })).toBeInTheDocument();
   });
 
   it('mostra o erro de um arquivo inválido sem criar nada', async () => {

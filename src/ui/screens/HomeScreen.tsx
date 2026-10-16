@@ -3,6 +3,7 @@ import { deriveSheet } from '../../character/derive';
 import type { Character } from '../../character/types';
 import { characterFileName, downloadText, parseCharacterFile, readFileText, serializeCharacter } from '../../export/json';
 import { useCharacters } from '../../store/characters';
+import { AvatarImage } from '../avatar/AvatarImage';
 import { navigate, toHash } from '../router';
 
 type Message = { kind: 'ok' | 'erro'; text: string };
@@ -123,16 +124,22 @@ function CharacterCard({
   onDelete: () => void;
 }) {
   const sheet = useMemo(() => deriveSheet(character), [character]);
+  const name = character.identity.name || 'Sem nome';
   return (
     <li className="panel character-card">
-      <h3>{character.identity.name || 'Sem nome'}</h3>
-      <p className="hint">
-        {sheet.race.name}
-        {character.identity.concept ? ` · ${character.identity.concept}` : ''}
-      </p>
-      <p className="num">
-        {sheet.points.total} / {sheet.points.budget} pts
-      </p>
+      <div className="character-card-head">
+        <AvatarImage source={character} label={`Avatar de ${name}`} scale={1.5} className="card-avatar" />
+        <div>
+          <h3>{name}</h3>
+          <p className="hint">
+            {sheet.race.name}
+            {character.identity.concept ? ` · ${character.identity.concept}` : ''}
+          </p>
+          <p className="num">
+            {sheet.points.total} / {sheet.points.budget} pts
+          </p>
+        </div>
+      </div>
       <span className={`badge ${character.finalizedAt ? 'badge-good' : 'badge-muted'}`}>
         {character.finalizedAt ? 'Finalizado' : 'Rascunho'}
       </span>

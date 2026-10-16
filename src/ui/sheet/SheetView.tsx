@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import type { Sheet, SheetAttack, SheetTrait } from '../../character/sheet-types';
 import type { Character } from '../../character/types';
 import { ATTR_KEYS } from '../../rules/types';
+import { AvatarImage } from '../avatar/AvatarImage';
 import { formatCost, formatDecimal } from '../format';
 import './sheet.css';
 
@@ -12,16 +13,6 @@ function Stat({ label, value }: { label: string; value: ReactNode }) {
       <span className="stat-label">{label}</span>
     </div>
   );
-}
-
-function initials(name: string): string {
-  const letters = name
-    .trim()
-    .split(/\s+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((part) => part[0].toUpperCase());
-  return letters.join('') || '?';
 }
 
 function attackNotes(a: SheetAttack): string {
@@ -65,9 +56,7 @@ export function SheetView({ character, sheet }: { character: Character; sheet: S
   return (
     <article className="sheet" aria-label={`Ficha de ${name}`}>
       <header className="sheet-head">
-        <div className="sheet-avatar" aria-hidden="true">
-          {initials(identity.name)}
-        </div>
+        <AvatarImage source={character} label={`Avatar de ${name}`} scale={2} className="sheet-avatar" />
         <div className="sheet-title">
           <h2>{name}</h2>
           <p>
