@@ -22,6 +22,7 @@
   --chart-4: #8cc274;
   --chart-5: #c78bd6;
   --shadow: 0 2px 0 rgba(0, 0, 0, 0.4), 0 12px 28px -14px rgba(0, 0, 0, 0.7);
+  --silhouette-filter: brightness(0) invert(1) opacity(0.22);
 }
 
 :root[data-theme='light'] {
@@ -46,6 +47,7 @@
   --chart-4: #4f8a35;
   --chart-5: #8a4f9e;
   --shadow: 0 1px 0 rgba(42, 31, 18, 0.12), 0 10px 24px -14px rgba(42, 31, 18, 0.35);
+  --silhouette-filter: brightness(0) opacity(0.22);
 }
 
 :root {
