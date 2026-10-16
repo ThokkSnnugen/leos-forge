@@ -89,6 +89,7 @@ describe('licenças e créditos', () => {
     expect(acceptedLicenses(['OGA-BY 3.0', 'CC-BY-SA 3.0', 'GPL 3.0'])).toEqual(['OGA-BY 3.0', 'CC-BY-SA 3.0']);
     expect(acceptedLicenses(['OGA-BY-3.0', 'CC-BY 4.0', 'CC0', 'CC-BY-SA 3.0+'])).toHaveLength(4);
     expect(acceptedLicenses(['GPL 2.0', 'GPL 3.0'])).toEqual([]);
+    expect(acceptedLicenses(['CC-BY-NC 3.0', 'CC-BY-ND 4.0', 'CC-BY-NC-SA 3.0'])).toEqual([]);
   });
 
   it('escolhe o crédito de prefixo mais longo', () => {

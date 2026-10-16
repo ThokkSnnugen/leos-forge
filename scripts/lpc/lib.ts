@@ -80,7 +80,7 @@ export function outputFileFor(spritePath: string): string {
   return `assets/lpc/${relative.replace(/\/walk\.png$/, '.png').replace('/walk/', '/')}`;
 }
 
-const ACCEPTED_LICENSE = /^(CC0|CC-BY-SA|CC-BY|OGA-BY)(?=[\s-]|$)/i;
+const ACCEPTED_LICENSE = /^(CC0|CC-BY-SA|CC-BY|OGA-BY)(?=\s|-?\d|$)/i;
 
 /** Licenças que o app aceita: CC0, CC-BY, CC-BY-SA e OGA-BY (GPL sozinha não serve). */
 export function acceptedLicenses(licenses: string[]): string[] {
