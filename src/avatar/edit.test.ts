@@ -7,9 +7,10 @@ const sabio = AVATAR_PRESETS.find((p) => p.id === 'h07')!;
 describe('edição do avatar', () => {
   it('cabeça pronta limpa rosto, cabelo e barba do ajuste fino e mantém o resto', () => {
     const c = createCharacter();
-    c.avatar.layers = { cabelo: 'cabelo-afro', barba: 'nenhum', elmo: 'elmo-nasal', tronco: 'regata' };
+    c.avatar.layers = { cabeca: 'cabeca-mulher', cabelo: 'cabelo-afro', barba: 'nenhum', elmo: 'elmo-nasal', tronco: 'regata' };
     applyPreset(c, sabio);
     expect(c.avatar).toMatchObject({ presetId: 'h07', hairColor: 'white', layers: { elmo: 'elmo-nasal', tronco: 'regata' } });
+    expect(c.avatar.layers).toEqual({ elmo: 'elmo-nasal', tronco: 'regata' });
   });
 
   it('troca peça e cor pelos campos certos', () => {
