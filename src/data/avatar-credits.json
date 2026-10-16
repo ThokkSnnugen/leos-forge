@@ -1,0 +1,1763 @@
+[
+  {
+    "path": "beards/beard/5oclock_shadow",
+    "authors": [
+      "JaidynReiman",
+      "Thane Brimhall (pennomi)",
+      "laetissima"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-base-character-expressions"
+    ],
+    "notes": "Original by Pennomi, repositioning by JaidynReiman.",
+    "usedBy": [
+      "Barba por fazer"
+    ]
+  },
+  {
+    "path": "beards/beard/basic",
+    "authors": [
+      "JaidynReiman",
+      "Carlo Enrico Victoria (Nemisys)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-white-beard"
+    ],
+    "notes": "Original by Nemisys, repositioning by JaidynReiman.",
+    "usedBy": [
+      "Barba cheia"
+    ]
+  },
+  {
+    "path": "beards/beard/medium",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Barba média"
+    ]
+  },
+  {
+    "path": "beards/beard/trimmed",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Barba aparada"
+    ]
+  },
+  {
+    "path": "beards/beard/winter",
+    "authors": [
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-santa"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Barba longa"
+    ]
+  },
+  {
+    "path": "beards/mustache/basic",
+    "authors": [
+      "JaidynReiman",
+      "Carlo Enrico Victoria (Nemisys)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-brunet-mustache"
+    ],
+    "notes": "Original by Nemisys, repositioning by JaidynReiman.",
+    "usedBy": [
+      "Bigode"
+    ]
+  },
+  {
+    "path": "beards/mustache/bigstache",
+    "authors": [
+      "JaidynReiman",
+      "Thane Brimhall (pennomi)",
+      "laetissima"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-base-character-expressions"
+    ],
+    "notes": "Original by Pennomi, repositioning by JaidynReiman.",
+    "usedBy": [
+      "Bigodão"
+    ]
+  },
+  {
+    "path": "beards/mustache/french",
+    "authors": [
+      "JaidynReiman",
+      "Thane Brimhall (pennomi)",
+      "laetissima"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-base-character-expressions"
+    ],
+    "notes": "Original by Pennomi, repositioning by JaidynReiman.",
+    "usedBy": [
+      "Bigode francês"
+    ]
+  },
+  {
+    "path": "beards/mustache/handlebar",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Bigode guidão"
+    ]
+  },
+  {
+    "path": "beards/mustache/horseshoe",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Bigode ferradura"
+    ]
+  },
+  {
+    "path": "beards/mustache/walrus",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Bigode de morsa"
+    ]
+  },
+  {
+    "path": "body/bodies/male",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Benjamin K. Smith (BenCreating)",
+      "Evert",
+      "Eliza Wyatt (ElizaWy)",
+      "TheraHedwig",
+      "MuffinElZangano",
+      "Durrani",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-male-jumping-animation-by-durrani",
+      "https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://opengameart.org/content/lpc-be-seated",
+      "https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads",
+      "https://opengameart.org/content/lpc-jump-expanded",
+      "https://opengameart.org/content/lpc-character-bases"
+    ],
+    "notes": "see details at https://opengameart.org/content/lpc-character-bases; 'Thick' Male Revised Run/Climb by JaidynReiman (based on ElizaWy's LPC Revised)",
+    "usedBy": [
+      "Corpo"
+    ]
+  },
+  {
+    "path": "body/bodies/muscular",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Evert",
+      "TheraHedwig",
+      "MuffinElZangano",
+      "Durrani",
+      "Sander Frenken (castelonia)",
+      "Benjamin K. Smith (BenCreating)",
+      "Eliza Wyatt (ElizaWy)",
+      "dalonedrau",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-barbarian-sprite-base",
+      "https://opengameart.org/content/lpc-muscular-swing-animation",
+      "https://opengameart.org/content/lpc-muscular-hurt-animation",
+      "https://opengameart.org/content/lpc-jump-expanded",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://opengameart.org/content/lpc-be-seated",
+      "https://opengameart.org/content/lpc-jump-expanded",
+      "https://opengameart.org/content/lpc-character-bases",
+      "https://opengameart.org/content/lpc-male-jumping-animation-by-durrani"
+    ],
+    "notes": "see details at https://opengameart.org/content/lpc-character-bases",
+    "usedBy": [
+      "Corpo"
+    ]
+  },
+  {
+    "path": "body/bodies/teen",
+    "authors": [
+      "bluecarrot16",
+      "Evert",
+      "TheraHedwig",
+      "Benjamin K. Smith (BenCreating)",
+      "MuffinElZangano",
+      "Durrani",
+      "Pierre Vigier (pvigier)",
+      "Eliza Wyatt (ElizaWy)",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-ladies",
+      "https://opengameart.org/content/lpc-teen-unisex-base-clothes",
+      "https://opengameart.org/content/lpc-jump-expanded",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://opengameart.org/content/lpc-be-seated",
+      "https://gitlab.com/vagabondgame/lpc-characters",
+      "https://opengameart.org/content/lpc-male-jumping-animation-by-durrani",
+      "https://opengameart.org/content/lpc-jump-expanded"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Corpo"
+    ]
+  },
+  {
+    "path": "feet/armour/plate",
+    "authors": [
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites"
+    ],
+    "notes": "original by wulax, recolors by bigbeargames, edits for v3 base and recolors by bluecarrot16",
+    "usedBy": [
+      "Escarpes de placas"
+    ]
+  },
+  {
+    "path": "feet/boots/basic",
+    "authors": [
+      "JaidynReiman",
+      "bluecarrot16",
+      "Nila122"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-clothes-and-hair",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "original by Nila122, edited for male and v3 bases by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
+    "usedBy": [
+      "Botas"
+    ]
+  },
+  {
+    "path": "feet/boots/basic/thin",
+    "authors": [
+      "JaidynReiman",
+      "bluecarrot16",
+      "Nila122"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-clothes-and-hair",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "original by Nila122, edited for v3 bases by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
+    "usedBy": [
+      "Botas"
+    ]
+  },
+  {
+    "path": "feet/shoes",
+    "authors": [
+      "JaidynReiman",
+      "bluecarrot16",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "original by wulax, edited for v3 base by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
+    "usedBy": [
+      "Sapatos"
+    ]
+  },
+  {
+    "path": "feet/shoes/basic/thin",
+    "authors": [
+      "JaidynReiman",
+      "Joe White",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "original by wulax, edited for female base by Joe White, edited for v3 base by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
+    "usedBy": [
+      "Sapatos"
+    ]
+  },
+  {
+    "path": "hair/afro",
+    "authors": [
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Black power"
+    ]
+  },
+  {
+    "path": "hair/balding",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Calvície"
+    ]
+  },
+  {
+    "path": "hair/bangs_bun",
+    "authors": [
+      "ElizaWy",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hair",
+      "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "Original by bluecarrot16, animated by ElizaWy.",
+    "usedBy": [
+      "Coque"
+    ]
+  },
+  {
+    "path": "hair/bob",
+    "authors": [
+      "ElizaWy",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hair",
+      "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "Original by bluecarrot16. Edited and animated by ElizaWy.",
+    "usedBy": [
+      "Chanel"
+    ]
+  },
+  {
+    "path": "hair/braid",
+    "authors": [
+      "Nila122",
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/3-hairs-for-lpc",
+      "https://opengameart.org/content/lpc-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Trança"
+    ]
+  },
+  {
+    "path": "hair/buzzcut",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Raspado"
+    ]
+  },
+  {
+    "path": "hair/curly_long",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Cacheado longo"
+    ]
+  },
+  {
+    "path": "hair/curly_short",
+    "authors": [
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hair",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Cacheado curto"
+    ]
+  },
+  {
+    "path": "hair/dreadlocks_long",
+    "authors": [
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Dreads"
+    ]
+  },
+  {
+    "path": "hair/long",
+    "authors": [
+      "JaidynReiman",
+      "Manuel Riecke (MrBeast)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Longo"
+    ]
+  },
+  {
+    "path": "hair/loose",
+    "authors": [
+      "JaidynReiman",
+      "Manuel Riecke (MrBeast)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Solto"
+    ]
+  },
+  {
+    "path": "hair/messy1",
+    "authors": [
+      "JaidynReiman",
+      "Manuel Riecke (MrBeast)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Desgrenhado"
+    ]
+  },
+  {
+    "path": "hair/page",
+    "authors": [
+      "Page",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Tigela"
+    ]
+  },
+  {
+    "path": "hair/parted",
+    "authors": [
+      "JaidynReiman",
+      "Joe White",
+      "Manuel Riecke (MrBeast)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "down 4 and 5 added by JaidynReiman; recolors by Joe White; original by Manuel Riecke (MrBeast)",
+    "usedBy": [
+      "Repartido"
+    ]
+  },
+  {
+    "path": "hair/pixie",
+    "authors": [
+      "JaidynReiman",
+      "Manuel Riecke (MrBeast)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Joãozinho"
+    ]
+  },
+  {
+    "path": "hair/plain",
+    "authors": [
+      "JaidynReiman",
+      "Manuel Riecke (MrBeast)",
+      "Joe White"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/ponytail-and-plain-hairstyles",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Liso curto"
+    ]
+  },
+  {
+    "path": "hair/ponytail",
+    "authors": [
+      "JaidynReiman",
+      "Manuel Riecke (MrBeast)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Rabo de cavalo"
+    ]
+  },
+  {
+    "path": "hair/shorthawk",
+    "authors": [
+      "JaidynReiman",
+      "Manuel Riecke (MrBeast)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Moicano"
+    ]
+  },
+  {
+    "path": "hair/spiked",
+    "authors": [
+      "kcilds/Rocetti/Eredah"
+    ],
+    "licenses": [
+      "CC-BY 4.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/eredah-rpg-character-base-48x64-ongoing",
+      "https://opengameart.org/content/lpc-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Espetado"
+    ]
+  },
+  {
+    "path": "hair/unkempt",
+    "authors": [
+      "JaidynReiman",
+      "Manuel Riecke (MrBeast)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Desarrumado"
+    ]
+  },
+  {
+    "path": "hair/wavy",
+    "authors": [
+      "JaidynReiman",
+      "Nila122"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/3-hairs-for-lpc",
+      "https://opengameart.org/content/lpc-expanded-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Ondulado"
+    ]
+  },
+  {
+    "path": "hair/xlong",
+    "authors": [
+      "JaidynReiman",
+      "Nila122"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-clothes-and-hair",
+      "https://opengameart.org/content/lpc-expanded-xlong-hair"
+    ],
+    "notes": "Original by Nila122; cleaned up, resplit into separate layers, and added jump/run/sit/revised combat by JaidynReiman",
+    "usedBy": [
+      "Muito longo"
+    ]
+  },
+  {
+    "path": "hat/helmet/barbarian_viking",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Napsio (Vitruvian Studio)"
+    ],
+    "licenses": [
+      "CC-BY 3.0",
+      "CC-BY 4.0",
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-helmets",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "original version by bluecarrot16, color reduction by Napsio (Vitruvian Studio)",
+    "usedBy": [
+      "Elmo bárbaro"
+    ]
+  },
+  {
+    "path": "hat/helmet/kettle",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "JaidynReiman",
+      "Napsio (Vitruvian Studio)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "previously referred to as chain-hat, color reduction by Napsio (Vitruvian Studio)",
+    "usedBy": [
+      "Chapéu de ferro"
+    ]
+  },
+  {
+    "path": "hat/helmet/mail",
+    "authors": [
+      "Napsio (Vitruvian Studio)",
+      "Johannes Sjölund (wulax)",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "reduced palette version by Napsio",
+    "usedBy": [
+      "Coifa de malha"
+    ]
+  },
+  {
+    "path": "hat/helmet/nasal",
+    "authors": [
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC-BY 3.0",
+      "CC-BY 4.0",
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-helmets",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Elmo nasal"
+    ]
+  },
+  {
+    "path": "head/heads/human/elderly_small",
+    "authors": [
+      "ElizaWy",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY"
+    ],
+    "urls": [],
+    "notes": "original head by Redshrike, elderly & reduced size head by ElizaWy",
+    "usedBy": [
+      "Idoso miúdo"
+    ]
+  },
+  {
+    "path": "head/heads/human/female",
+    "authors": [
+      "bluecarrot16",
+      "Benjamin K. Smith (BenCreating)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/",
+      "https://opengameart.org/content/lpc-character-bases"
+    ],
+    "notes": "original head by Redshrike, tweaks by BenCreating, modular version by bluecarrot16",
+    "usedBy": [
+      "Mulher"
+    ]
+  },
+  {
+    "path": "head/heads/human/female_elderly",
+    "authors": [
+      "Benjamin K. Smith (BenCreating)",
+      "Eliza Wyatt (ElizaWy)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-revised-elders",
+      "https://opengameart.org/content/lpc-character-bases"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Mulher idosa"
+    ]
+  },
+  {
+    "path": "head/heads/human/female_small",
+    "authors": [
+      "ElizaWy",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY"
+    ],
+    "urls": [],
+    "notes": "original head by Redshrike, reduced size head by ElizaWy",
+    "usedBy": [
+      "Mulher jovem"
+    ]
+  },
+  {
+    "path": "head/heads/human/male",
+    "authors": [
+      "bluecarrot16",
+      "Benjamin K. Smith (BenCreating)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-character-bases"
+    ],
+    "notes": "original head by Redshrike, tweaks by BenCreating, modular version by bluecarrot16",
+    "usedBy": [
+      "Homem"
+    ]
+  },
+  {
+    "path": "head/heads/human/male_elderly",
+    "authors": [
+      "Benjamin K. Smith (BenCreating)",
+      "Eliza Wyatt (ElizaWy)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-revised-elders",
+      "https://opengameart.org/content/lpc-character-bases"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Homem idoso"
+    ]
+  },
+  {
+    "path": "head/heads/human/male_gaunt",
+    "authors": [
+      "Stephen Challener (Redshrike)",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-folk"
+    ],
+    "notes": "original head by Redshrike, gaunt version by bluecarrot16",
+    "usedBy": [
+      "Homem magro"
+    ]
+  },
+  {
+    "path": "head/heads/human/male_plump",
+    "authors": [
+      "Stephen Challener (Redshrike)",
+      "??"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-folk"
+    ],
+    "notes": "original head by Redshrike, plump version by ??",
+    "usedBy": [
+      "Homem rechonchudo"
+    ]
+  },
+  {
+    "path": "head/heads/human/male_small",
+    "authors": [
+      "ElizaWy",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY"
+    ],
+    "urls": [],
+    "notes": "original head by Redshrike, reduced size head by ElizaWy",
+    "usedBy": [
+      "Homem jovem"
+    ]
+  },
+  {
+    "path": "legs/armour/plate",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Michael Whitlock (bigbeargames)",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites"
+    ],
+    "notes": "reduced to 7 colors an adapted to v3 bases by bluecarrot16, climb/jump/sit/emote/run by JaidynReiman",
+    "usedBy": [
+      "Grevas de placas"
+    ]
+  },
+  {
+    "path": "legs/pantaloons",
+    "authors": [
+      "Nila122",
+      "JaidynReiman",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-pirates",
+      "https://opengameart.org/content/more-lpc-clothes-and-hair",
+      "https://opengameart.org/content/lpc-expanded-pants"
+    ],
+    "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, Original Pantaloons by Nila122, climb/jump/run/sit/emotes/revised combat by JaidynReiman",
+    "usedBy": [
+      "Bombacha"
+    ]
+  },
+  {
+    "path": "legs/pantaloons/muscular",
+    "authors": [
+      "Nila122",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/more-lpc-clothes-and-hair"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Bombacha"
+    ]
+  },
+  {
+    "path": "legs/pantaloons/thin",
+    "authors": [
+      "Nila122",
+      "JaidynReiman",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-pirates",
+      "https://opengameart.org/content/more-lpc-clothes-and-hair",
+      "https://opengameart.org/content/lpc-expanded-pants"
+    ],
+    "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, Original Pantaloons by Nila122, Female/Teen version by JaidynReiman",
+    "usedBy": [
+      "Bombacha"
+    ]
+  },
+  {
+    "path": "legs/pants/male",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "ElizaWy",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-expanded-pants"
+    ],
+    "notes": "original male pants by wulax, recolors and edits to v3 base by bluecarrot16, climb/jump/run/sit/emotes/revised combat by JaidynReiman based on ElizaWy's LPC Revised",
+    "usedBy": [
+      "Calça"
+    ]
+  },
+  {
+    "path": "legs/pants/thin",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "ElizaWy",
+      "Joe White",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-pants"
+    ],
+    "notes": "original male pants by wulax, edited for female by Joe White, recolors and edits to v3 base by bluecarrot16, teen legs by ElizaWy derived from base, climb/jump/run/sit/emotes/revised combat by JaidynReiman based on ElizaWy's LPC Revised",
+    "usedBy": [
+      "Calça"
+    ]
+  },
+  {
+    "path": "shield/heater/revised/trim",
+    "authors": [
+      "bluecarrot16",
+      "Sander Frenken (castelonia)",
+      "ElizaWy",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-shields"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Escudo heater"
+    ]
+  },
+  {
+    "path": "shield/heater/revised/wood",
+    "authors": [
+      "bluecarrot16",
+      "Sander Frenken (castelonia)",
+      "ElizaWy",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-shields"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Escudo heater"
+    ]
+  },
+  {
+    "path": "shield/kite",
+    "authors": [
+      "DarkwallLKE",
+      "Tuomo Untinen (reemax)",
+      "Michael Whitlock (bigbeargames)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-kite-shield",
+      "https://opengameart.org/content/lpc-shields-pack"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Escudo pipa"
+    ]
+  },
+  {
+    "path": "shield/round",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "Michael Whitlock (bigbeargames)",
+      "DarkwallLKE",
+      "Tuomo Untinen (reemax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-shields-pack"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Escudo redondo"
+    ]
+  },
+  {
+    "path": "tools/axe",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Pierre Vigier (pvigier)",
+      "Tuomo Untinen (reemax)"
+    ],
+    "licenses": [
+      "OGA-BY-3.0",
+      "CC-BY 4.0",
+      "CC-BY-SA 3.0+"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hand-tools"
+    ],
+    "notes": "original by bluecarrot16, color reduced by JaidynReiman",
+    "usedBy": [
+      "Machado"
+    ]
+  },
+  {
+    "path": "tools/hammer",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Pierre Vigier (pvigier)",
+      "Tuomo Untinen (reemax)"
+    ],
+    "licenses": [
+      "OGA-BY-3.0",
+      "CC-BY 4.0",
+      "CC-BY-SA 3.0+"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-hand-tools"
+    ],
+    "notes": "original by bluecarrot16, color reduced by JaidynReiman",
+    "usedBy": [
+      "Martelo"
+    ]
+  },
+  {
+    "path": "torso/armour/leather",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "bluecarrot16",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-armor"
+    ],
+    "notes": "adapted to v3 bases by bluecarrot16, reduced colors and climb/emote/jump by JaidynReiman",
+    "usedBy": [
+      "Armadura de couro"
+    ]
+  },
+  {
+    "path": "torso/armour/leather/teen",
+    "authors": [
+      "Michael Whitlock (bigbeargames)",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)",
+      "bluecarrot16",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-combat-armor-for-women",
+      "https://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-armor"
+    ],
+    "notes": "adapted to v3 bases by bluecarrot16, teen version by JaidynReiman adapted from Male and Female versions",
+    "usedBy": [
+      "Armadura de couro"
+    ]
+  },
+  {
+    "path": "torso/armour/legion",
+    "authors": [
+      "Napsio (Vitruvian Studio)",
+      "JaidynReiman",
+      "bluecarrot16",
+      "Nila122"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-roman-armor"
+    ],
+    "notes": "adapted to v3 bases by bluecarrot16, jump/run/sit/combat and teen by JaidynReiman, color reduction to 6 colors inspired by Napsio (Vitruvian Studio)",
+    "usedBy": [
+      "Placas segmentadas"
+    ]
+  },
+  {
+    "path": "torso/armour/plate/male",
+    "authors": [
+      "Napsio (Vitruvian Studio)",
+      "JaidynReiman",
+      "bluecarrot16",
+      "Michael Whitlock (bigbeargames)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-combat-armor-for-women"
+    ],
+    "notes": "original by wulax, recolor by bigbeargames, color reduced to 7 colors and adapted to v3 bases by bluecarrot16, run/jump/sit/climb/revised combat by JaidynReiman, reduced colors to 6 (based on Napsio's Vitruvian)",
+    "usedBy": [
+      "Peitoral de placas"
+    ]
+  },
+  {
+    "path": "torso/armour/plate/teen",
+    "authors": [
+      "JaidynReiman",
+      "bluecarrot16",
+      "Michael Whitlock (bigbeargames)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-combat-armor-for-women"
+    ],
+    "notes": "original by wulax, color reduced to 7 colors and adapted to v3 bases by bluecarrot16, adapted to teen base from male/female by JaidynReiman",
+    "usedBy": [
+      "Peitoral de placas"
+    ]
+  },
+  {
+    "path": "torso/chainmail",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "Napsio (Vitruvian Studio)",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites"
+    ],
+    "notes": "minor edits by bluecarrot16, reduced colors by Napsio, adjusted Male colors and Idle/Sit/Emote/Climb/Run by JaidynReiman",
+    "usedBy": [
+      "Cota de malha"
+    ]
+  },
+  {
+    "path": "torso/clothes/longsleeve/longsleeve/male",
+    "authors": [
+      "JaidynReiman",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "original by wulax; tweaks and further recolors by bluecarrot16; cleanup and climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
+    "usedBy": [
+      "Camisa de manga longa"
+    ]
+  },
+  {
+    "path": "torso/clothes/longsleeve/longsleeve/teen",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-teen-unisex-base-clothes",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "body by Redshrike, shirt by ElizaWy derived from base, edited by bluecarrot16 to v3 bases; cleanup and climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
+    "usedBy": [
+      "Camisa de manga longa"
+    ]
+  },
+  {
+    "path": "torso/clothes/shortsleeve/shortsleeve/male",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "http://opengameart.org/content/lpc-revised-character-basics",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "original by ElizaWy walkcycle only; extended to all animations by adapting from longsleeve, edited to v3 bases by bluecarrot16; cleanup and climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
+    "usedBy": [
+      "Camisa de manga curta"
+    ]
+  },
+  {
+    "path": "torso/clothes/shortsleeve/shortsleeve/teen",
+    "authors": [
+      "Nyom",
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-7-womens-shirts",
+      "http://opengameart.org/content/lpc-revised-character-basics",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-teen-androgynous-short-sleeve-shirt",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "original by ElizaWy walkcycle only; extended to all animations by adapting from longsleeve, edited to v3 bases by bluecarrot16; teen version by Nyom; cleanup and climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
+    "usedBy": [
+      "Camisa de manga curta"
+    ]
+  },
+  {
+    "path": "torso/clothes/sleeveless/sleeveless2",
+    "authors": [
+      "ElizaWy",
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "http://opengameart.org/content/lpc-revised-character-basics",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "original by ElizaWy; sleeveless adapted from original by JaidynReiman",
+    "usedBy": [
+      "Sem mangas"
+    ]
+  },
+  {
+    "path": "weapon/blunt/flail",
+    "authors": [
+      "Benjamin K. Smith (BenCreating)",
+      "bluecarrot16",
+      "Sander Frenken (castelonia)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-weapons"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Mangual"
+    ]
+  },
+  {
+    "path": "weapon/blunt/mace",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-extended-weapon-animations"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Maça"
+    ]
+  },
+  {
+    "path": "weapon/blunt/waraxe",
+    "authors": [
+      "Benjamin K. Smith (BenCreating)",
+      "bluecarrot16",
+      "Sander Frenken (castelonia)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-weapons"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Machado de guerra"
+    ]
+  },
+  {
+    "path": "weapon/magic/simple",
+    "authors": [
+      "bluecarrot16",
+      "Dr. Jamgo"
+    ],
+    "licenses": [
+      "CC0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-simple-staff"
+    ],
+    "notes": "original by DrJamgo, hands switched and split into to layers by bluecarrot16",
+    "usedBy": [
+      "Cajado"
+    ]
+  },
+  {
+    "path": "weapon/polearm/halberd",
+    "authors": [
+      "Benjamin K. Smith (BenCreating)",
+      "bluecarrot16",
+      "Sander Frenken (castelonia)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-weapons"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Alabarda"
+    ]
+  },
+  {
+    "path": "weapon/polearm/spear",
+    "authors": [
+      "Pierre Vigier (pvigier)",
+      "Johannes Sjölund (wulax)",
+      "Inboxninja"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-spear-and-shovel-reworked"
+    ],
+    "notes": "original by wulax, walk animations redone by pvigier, split into layers and tweaked for v3 character bases by bluecarrot16",
+    "usedBy": [
+      "Lança"
+    ]
+  },
+  {
+    "path": "weapon/ranged/crossbow",
+    "authors": [
+      "bluecarrot16",
+      "drjamgo@hotmail.com"
+    ],
+    "licenses": [
+      "CC0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-crossbow-final"
+    ],
+    "notes": "original by drjamgo, modified for v3 character bases and split into layers by bluecarrot16",
+    "usedBy": [
+      "Besta"
+    ]
+  },
+  {
+    "path": "weapon/sword/arming",
+    "authors": [
+      "ElizaWy; walk and down by JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Props/Sword%2001%20-%20Arming%20Sword",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Espada"
+    ]
+  },
+  {
+    "path": "weapon/sword/dagger",
+    "authors": [
+      "bluecarrot16",
+      "Johannes Sjölund (wulax)",
+      "Matthew Krohn (makrohn)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-extended-weapon-animations"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Adaga"
+    ]
+  },
+  {
+    "path": "weapon/sword/longsword",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-extended-weapon-animations"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Espada longa"
+    ]
+  },
+  {
+    "path": "weapon/sword/rapier",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-extended-weapon-animations"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Florete"
+    ]
+  },
+  {
+    "path": "weapon/sword/saber",
+    "authors": [
+      "Daniel Eddeland (daneeklu)",
+      "Johannes Sjölund (wulax)",
+      "gr3yh47",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-extended-weapon-animations"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Sabre"
+    ]
+  }
+]

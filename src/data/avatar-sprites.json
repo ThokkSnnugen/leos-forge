@@ -1,0 +1,3174 @@
+{
+  "frame": 64,
+  "metrics": {
+    "male": {
+      "top": 15,
+      "bottom": 61,
+      "left": 17,
+      "right": 46
+    },
+    "muscular": {
+      "top": 15,
+      "bottom": 61,
+      "left": 16,
+      "right": 47
+    },
+    "teen": {
+      "top": 15,
+      "bottom": 61,
+      "left": 18,
+      "right": 45
+    }
+  },
+  "parts": [
+    {
+      "id": "corpo",
+      "slot": "corpo",
+      "label": "Corpo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/body/bodies/male.png",
+            "z": 10,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/body/bodies/muscular.png",
+            "z": 10,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/body/bodies/teen.png",
+            "z": 10,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-homem",
+      "slot": "cabeca",
+      "label": "Homem",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/male.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/male.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/male.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-homem-magro",
+      "slot": "cabeca",
+      "label": "Homem magro",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/male_gaunt.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/male_gaunt.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/male_gaunt.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-homem-rechonchudo",
+      "slot": "cabeca",
+      "label": "Homem rechonchudo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/male_plump.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/male_plump.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/male_plump.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-homem-velho",
+      "slot": "cabeca",
+      "label": "Homem idoso",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/male_elderly.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/male_elderly.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/male_elderly.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-homem-jovem",
+      "slot": "cabeca",
+      "label": "Homem jovem",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/male_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/male_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/male_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-mulher",
+      "slot": "cabeca",
+      "label": "Mulher",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/female.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/female.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/female.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-mulher-jovem",
+      "slot": "cabeca",
+      "label": "Mulher jovem",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/female_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/female_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/female_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-mulher-velha",
+      "slot": "cabeca",
+      "label": "Mulher idosa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/female_elderly.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/female_elderly.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/female_elderly.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabeca-idoso-miudo",
+      "slot": "cabeca",
+      "label": "Idoso miúdo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/head/heads/human/elderly_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/head/heads/human/elderly_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/elderly_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-liso",
+      "slot": "cabelo",
+      "label": "Liso curto",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/plain/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/plain/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/plain/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-desgrenhado",
+      "slot": "cabelo",
+      "label": "Desgrenhado",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/messy1/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/messy1/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/messy1/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-repartido",
+      "slot": "cabelo",
+      "label": "Repartido",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/parted/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/parted/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/parted/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-tigela",
+      "slot": "cabelo",
+      "label": "Tigela",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/page/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/page/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/page/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-desarrumado",
+      "slot": "cabelo",
+      "label": "Desarrumado",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/unkempt/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/unkempt/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/unkempt/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-joaozinho",
+      "slot": "cabelo",
+      "label": "Joãozinho",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/pixie/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/pixie/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/pixie/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-cacheado-curto",
+      "slot": "cabelo",
+      "label": "Cacheado curto",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/curly_short/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/curly_short/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/curly_short/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-cacheado-longo",
+      "slot": "cabelo",
+      "label": "Cacheado longo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/curly_long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/curly_long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/curly_long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-longo",
+      "slot": "cabelo",
+      "label": "Longo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-solto",
+      "slot": "cabelo",
+      "label": "Solto",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/loose/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/loose/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/loose/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-ondulado",
+      "slot": "cabelo",
+      "label": "Ondulado",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/wavy/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/wavy/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/wavy/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-muito-longo",
+      "slot": "cabelo",
+      "label": "Muito longo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/xlong/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/hair/xlong/adult/bg.png",
+            "z": 9,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/xlong/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/hair/xlong/adult/bg.png",
+            "z": 9,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/xlong/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/hair/xlong/adult/bg.png",
+            "z": 9,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-rabo",
+      "slot": "cabelo",
+      "label": "Rabo de cavalo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/ponytail/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/ponytail/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/ponytail/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-tranca",
+      "slot": "cabelo",
+      "label": "Trança",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/braid/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/braid/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/braid/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-coque",
+      "slot": "cabelo",
+      "label": "Coque",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/bangs_bun/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/bangs_bun/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/bangs_bun/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-chanel",
+      "slot": "cabelo",
+      "label": "Chanel",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/bob/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/bob/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/bob/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-raspado",
+      "slot": "cabelo",
+      "label": "Raspado",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/buzzcut/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/buzzcut/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/buzzcut/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-calvo",
+      "slot": "cabelo",
+      "label": "Calvície",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/balding/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/balding/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/balding/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-moicano",
+      "slot": "cabelo",
+      "label": "Moicano",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/shorthawk/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/shorthawk/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/shorthawk/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-espetado",
+      "slot": "cabelo",
+      "label": "Espetado",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/spiked/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/spiked/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/spiked/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-afro",
+      "slot": "cabelo",
+      "label": "Black power",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/afro/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/afro/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/afro/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabelo-dreads",
+      "slot": "cabelo",
+      "label": "Dreads",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hair/dreadlocks_long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hair/dreadlocks_long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hair/dreadlocks_long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barba-cheia",
+      "slot": "barba",
+      "label": "Barba cheia",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/beard/basic.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/beard/basic.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/beard/basic.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barba-media",
+      "slot": "barba",
+      "label": "Barba média",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/beard/medium.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/beard/medium.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/beard/medium.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barba-aparada",
+      "slot": "barba",
+      "label": "Barba aparada",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/beard/trimmed.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/beard/trimmed.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/beard/trimmed.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barba-longa",
+      "slot": "barba",
+      "label": "Barba longa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/beard/winter/male.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/beard/winter/male.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/beard/winter/female.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barba-por-fazer",
+      "slot": "barba",
+      "label": "Barba por fazer",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/beard/5oclock_shadow.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/beard/5oclock_shadow.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/beard/5oclock_shadow.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bigode",
+      "slot": "barba",
+      "label": "Bigode",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/mustache/basic.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/mustache/basic.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/basic.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bigodao",
+      "slot": "barba",
+      "label": "Bigodão",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/mustache/bigstache.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/mustache/bigstache.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/bigstache.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bigode-guidao",
+      "slot": "barba",
+      "label": "Bigode guidão",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/mustache/handlebar.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/mustache/handlebar.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/handlebar.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bigode-ferradura",
+      "slot": "barba",
+      "label": "Bigode ferradura",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/mustache/horseshoe.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/mustache/horseshoe.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/horseshoe.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bigode-morsa",
+      "slot": "barba",
+      "label": "Bigode de morsa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/mustache/walrus.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/mustache/walrus.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/walrus.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bigode-frances",
+      "slot": "barba",
+      "label": "Bigode francês",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/beards/mustache/french.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/beards/mustache/french.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/french.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "camisa",
+      "slot": "tronco",
+      "label": "Camisa de manga longa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/clothes/longsleeve/longsleeve/male.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/clothes/longsleeve/longsleeve/male.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/clothes/longsleeve/longsleeve/teen.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "camisa-curta",
+      "slot": "tronco",
+      "label": "Camisa de manga curta",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/clothes/shortsleeve/shortsleeve/male.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/clothes/shortsleeve/shortsleeve/male.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/clothes/shortsleeve/shortsleeve/teen.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "regata",
+      "slot": "tronco",
+      "label": "Sem mangas",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/clothes/sleeveless/sleeveless2/male.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/clothes/sleeveless/sleeveless2/male.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/clothes/sleeveless/sleeveless2/teen.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "calca",
+      "slot": "pernas",
+      "label": "Calça",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/legs/pants/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/legs/pants/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/legs/pants/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bombacha",
+      "slot": "pernas",
+      "label": "Bombacha",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/legs/pantaloons/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/legs/pantaloons/muscular.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/legs/pantaloons/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "botas",
+      "slot": "pes",
+      "label": "Botas",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/feet/boots/basic/male.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:leather"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/feet/boots/basic/male.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:leather"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/feet/boots/basic/thin.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:leather"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sapatos",
+      "slot": "pes",
+      "label": "Sapatos",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/feet/shoes/basic/male.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:brown"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/feet/shoes/basic/male.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:brown"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/feet/shoes/basic/thin.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:brown"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "elmo-nasal",
+      "slot": "elmo",
+      "label": "Elmo nasal",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/helmet/nasal/adult.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/helmet/nasal/adult.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/helmet/nasal/adult.png",
+            "z": 130,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "elmo-malha",
+      "slot": "elmo",
+      "label": "Coifa de malha",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/helmet/mail/adult.png",
+            "z": 125,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/helmet/mail/adult.png",
+            "z": 125,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/helmet/mail/adult.png",
+            "z": 125,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "elmo-chapeu",
+      "slot": "elmo",
+      "label": "Chapéu de ferro",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/helmet/kettle/adult.png",
+            "z": 135,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/helmet/kettle/adult.png",
+            "z": 135,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/helmet/kettle/adult.png",
+            "z": 135,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "elmo-barbaro",
+      "slot": "elmo",
+      "label": "Elmo bárbaro",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/helmet/barbarian_viking/adult.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/helmet/barbarian_viking/adult.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/helmet/barbarian_viking/adult.png",
+            "z": 130,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "armadura-couro",
+      "slot": "armadura",
+      "label": "Armadura de couro",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/armour/leather/male.png",
+            "z": 60,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/armour/leather/male.png",
+            "z": 60,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/armour/leather/teen.png",
+            "z": 60,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "armadura-malha",
+      "slot": "armadura",
+      "label": "Cota de malha",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/chainmail/male.png",
+            "z": 50,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/chainmail/male.png",
+            "z": 50,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/chainmail/female.png",
+            "z": 50,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "armadura-legiao",
+      "slot": "armadura",
+      "label": "Placas segmentadas",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/armour/legion/male.png",
+            "z": 60,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/armour/legion/male.png",
+            "z": 60,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/armour/legion/teen.png",
+            "z": 60,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "armadura-placas",
+      "slot": "armadura",
+      "label": "Peitoral de placas",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/armour/plate/male.png",
+            "z": 60,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/armour/plate/male.png",
+            "z": 60,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/armour/plate/teen.png",
+            "z": 60,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "armadura-pernas",
+      "slot": "armadura",
+      "label": "Grevas de placas",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/legs/armour/plate/male.png",
+            "z": 20,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/legs/armour/plate/male.png",
+            "z": 20,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/legs/armour/plate/thin.png",
+            "z": 20,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "armadura-pes",
+      "slot": "armadura",
+      "label": "Escarpes de placas",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/feet/armour/plate/male.png",
+            "z": 15,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/feet/armour/plate/male.png",
+            "z": 15,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/feet/armour/plate/thin.png",
+            "z": 15,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "escudo-redondo",
+      "slot": "escudo",
+      "label": "Escudo redondo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/shield/round/brown.png",
+            "z": 110,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/shield/round/brown.png",
+            "z": 110,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/shield/round/brown.png",
+            "z": 110,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "escudo-heater",
+      "slot": "escudo",
+      "label": "Escudo heater",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/shield/heater/revised/wood/fg.png",
+            "z": 110,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/shield/heater/revised/trim/fg.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/shield/heater/revised/wood/fg.png",
+            "z": 110,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/shield/heater/revised/trim/fg.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/shield/heater/revised/wood/fg.png",
+            "z": 110,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/shield/heater/revised/trim/fg.png",
+            "z": 115,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "escudo-pipa",
+      "slot": "escudo",
+      "label": "Escudo pipa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/shield/kite/male/kite_gray.png",
+            "z": 110,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/shield/kite/male/kite_gray.png",
+            "z": 110,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/shield/kite/male/kite_gray.png",
+            "z": 110,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-adaga",
+      "slot": "arma",
+      "label": "Adaga",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/sword/dagger/dagger.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/sword/dagger/dagger.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/sword/dagger/dagger.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-espada",
+      "slot": "arma",
+      "label": "Espada",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/sword/arming/universal/fg/steel.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/sword/arming/universal/fg/steel.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/sword/arming/universal/fg/steel.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-florete",
+      "slot": "arma",
+      "label": "Florete",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/sword/rapier/rapier.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/sword/rapier/rapier.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/sword/rapier/rapier.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-sabre",
+      "slot": "arma",
+      "label": "Sabre",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/sword/saber/saber.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/sword/saber/saber.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/sword/saber/saber.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-espada-longa",
+      "slot": "arma",
+      "label": "Espada longa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/sword/longsword/longsword.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/sword/longsword/longsword.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/sword/longsword/longsword.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-machado",
+      "slot": "arma",
+      "label": "Machado",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/tools/axe/male.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/tools/axe/male.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/tools/axe/thin.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-machado-guerra",
+      "slot": "arma",
+      "label": "Machado de guerra",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/blunt/waraxe/behind/waraxe.png",
+            "z": 9,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/blunt/waraxe/waraxe.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/blunt/waraxe/behind/waraxe.png",
+            "z": 9,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/blunt/waraxe/waraxe.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/blunt/waraxe/behind/waraxe.png",
+            "z": 9,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/blunt/waraxe/waraxe.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-maca",
+      "slot": "arma",
+      "label": "Maça",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/blunt/mace/mace.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/blunt/mace/mace.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/blunt/mace/mace.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-martelo",
+      "slot": "arma",
+      "label": "Martelo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/tools/hammer/male.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/tools/hammer/male.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/tools/hammer/thin.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-mangual",
+      "slot": "arma",
+      "label": "Mangual",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/blunt/flail/flail.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/blunt/flail/flail.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/blunt/flail/flail.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-lanca",
+      "slot": "arma",
+      "label": "Lança",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/polearm/spear/foreground/medium.png",
+            "z": 140,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/polearm/spear/background/medium.png",
+            "z": 9,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/polearm/spear/foreground/medium.png",
+            "z": 140,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/polearm/spear/background/medium.png",
+            "z": 9,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/polearm/spear/foreground/medium.png",
+            "z": 140,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/polearm/spear/background/medium.png",
+            "z": 9,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-cajado",
+      "slot": "arma",
+      "label": "Cajado",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/magic/simple/foreground/simple.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/magic/simple/foreground/simple.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/magic/simple/foreground/simple.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-alabarda",
+      "slot": "arma",
+      "label": "Alabarda",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/polearm/halberd/behind/halberd.png",
+            "z": 8,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/polearm/halberd/halberd.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/polearm/halberd/behind/halberd.png",
+            "z": 8,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/polearm/halberd/halberd.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/polearm/halberd/behind/halberd.png",
+            "z": 8,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/polearm/halberd/halberd.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "arma-besta",
+      "slot": "arma",
+      "label": "Besta",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/weapon/ranged/crossbow/foreground/crossbow.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/weapon/ranged/crossbow/foreground/crossbow.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/weapon/ranged/crossbow/foreground/crossbow.png",
+            "z": 140,
+            "recolor": []
+          }
+        ]
+      }
+    }
+  ]
+}
