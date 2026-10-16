@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useId, useState, type KeyboardEvent } from 'react';
 import { ColorControl, FineTune, PresetGrid } from '../../avatar/AvatarControls';
 import { HeightStage } from '../../avatar/HeightStage';
 import { numberOrNull } from '../../format';
@@ -7,9 +7,25 @@ import type { StepProps } from '../types';
 
 type Tab = 'prontas' | 'ajuste';
 
+const TABS: { id: Tab; label: string }[] = [
+  { id: 'prontas', label: 'Cabeças prontas' },
+  { id: 'ajuste', label: 'Ajuste fino' },
+];
+
 export function AppearanceStep({ character, update }: StepProps) {
   const { identity } = character;
   const [tab, setTab] = useState<Tab>('prontas');
+  const baseId = useId();
+  const tabId = (t: Tab) => `${baseId}-aba-${t}`;
+  const panelId = `${baseId}-painel`;
+  // Com duas abas, ← e → alternam entre elas e levam o foco junto.
+  const onTabKey = (event: KeyboardEvent<HTMLButtonElement>) => {
+    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+    event.preventDefault();
+    const next: Tab = tab === 'prontas' ? 'ajuste' : 'prontas';
+    setTab(next);
+    document.getElementById(tabId(next))?.focus();
+  };
   return (
     <section className="step">
       <StepHeader
@@ -20,14 +36,23 @@ export function AppearanceStep({ character, update }: StepProps) {
         <HeightStage source={character} heightCm={identity.heightCm} name={identity.name} />
         <div className="appearance-controls">
           <div className="tabs" role="tablist" aria-label="Modo de escolha">
-            <button type="button" role="tab" aria-selected={tab === 'prontas'} onClick={() => setTab('prontas')}>
-              Cabeças prontas
-            </button>
-            <button type="button" role="tab" aria-selected={tab === 'ajuste'} onClick={() => setTab('ajuste')}>
-              Ajuste fino
-            </button>
+            {TABS.map((t) => (
+              <button
+                key={t.id}
+                type="button"
+                role="tab"
+                id={tabId(t.id)}
+                aria-selected={tab === t.id}
+                aria-controls={panelId}
+                tabIndex={tab === t.id ? 0 : -1}
+                onClick={() => setTab(t.id)}
+                onKeyDown={onTabKey}
+              >
+                {t.label}
+              </button>
+            ))}
           </div>
-          <div role="tabpanel" aria-label={tab === 'prontas' ? 'Cabeças prontas' : 'Ajuste fino'}>
+          <div role="tabpanel" id={panelId} aria-labelledby={tabId(tab)}>
             {tab === 'prontas' ? (
               <PresetGrid character={character} update={update} />
             ) : (

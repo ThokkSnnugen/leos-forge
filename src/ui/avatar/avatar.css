@@ -8,10 +8,9 @@
 .character-card-head .avatar-image { background: var(--panel-2); border-radius: var(--radius); }
 
 /* Aparência */
-.appearance { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 20px; align-items: start; margin-bottom: 16px; }
-@media (max-width: 1180px) { .appearance { grid-template-columns: minmax(0, 1fr); } .height-stage { overflow-x: auto; } }
-.appearance-controls { min-width: 0; }
-.height-stage { margin: 0; }
+.appearance { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; margin-bottom: 16px; }
+.appearance-controls { flex: 1 1 320px; min-width: 0; }
+.height-stage { margin: 0; max-width: 100%; overflow-x: auto; }
 .height-stage-area { position: relative; overflow: hidden; background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--radius); }
 .ruler { position: absolute; left: 0; top: 0; }
 .ruler line { stroke: var(--line-strong); }

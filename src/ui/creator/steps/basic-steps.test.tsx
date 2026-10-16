@@ -84,6 +84,21 @@ describe('AppearanceStep', () => {
     expect(current().avatar.layers.barba).toBe('nenhum');
   });
 
+  it('abas seguem o padrão de teclado: setas trocam a aba e o painel tem o nome dela', async () => {
+    const user = userEvent.setup();
+    renderStep(AppearanceStep);
+    const prontas = screen.getByRole('tab', { name: 'Cabeças prontas' });
+    expect(prontas).toHaveAttribute('tabindex', '0');
+    expect(screen.getByRole('tab', { name: 'Ajuste fino' })).toHaveAttribute('tabindex', '-1');
+    expect(screen.getByRole('tabpanel', { name: 'Cabeças prontas' })).toBeInTheDocument();
+    prontas.focus();
+    await user.keyboard('{ArrowRight}');
+    const ajuste = screen.getByRole('tab', { name: 'Ajuste fino' });
+    expect(ajuste).toHaveAttribute('aria-selected', 'true');
+    expect(ajuste).toHaveFocus();
+    expect(screen.getByRole('tabpanel', { name: 'Ajuste fino' })).toBeInTheDocument();
+  });
+
   it('pele, camisa e calça ficam visíveis nas duas abas', async () => {
     const user = userEvent.setup();
     const { current } = renderStep(AppearanceStep);
