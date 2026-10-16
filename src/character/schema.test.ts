@@ -29,6 +29,23 @@ describe('migrateCharacter', () => {
     expect(migrateCharacter(JSON.parse(JSON.stringify(c)))).toEqual({ ok: true, character: c });
   });
 
+  it('abre personagem salvo antes das cores do avatar com as cores padrão', () => {
+    const old = JSON.parse(JSON.stringify(createCharacter()));
+    old.avatar = { presetId: null, layers: {}, skinTone: 'olive' };
+    const result = migrateCharacter(old);
+    expect(result.ok).toBe(true);
+    if (result.ok) {
+      expect(result.character.avatar).toEqual({
+        presetId: null,
+        layers: {},
+        skinTone: 'olive',
+        hairColor: 'dark_brown',
+        clothColor: 'tan',
+        legsColor: 'brown',
+      });
+    }
+  });
+
   it('recusa o que não é objeto', () => {
     expect(migrateCharacter(null)).toEqual({ ok: false, error: 'O arquivo não contém um personagem.' });
   });

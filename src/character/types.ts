@@ -92,9 +92,15 @@ export interface Character {
     parryOverrides: Record<string, number | null>;
   };
   avatar: {
+    /** Cabeça pronta escolhida; null = a padrão da raça. */
     presetId: string | null;
+    /** Peças trocadas no ajuste fino; valem mais que a cabeça pronta. `nenhum` tira a peça. */
     layers: Partial<Record<AvatarSlot, string>>;
+    /** Variantes das paletas do LPC: pele (body), cabelo e barba (hair), camisa e calça (cloth). */
     skinTone: string;
+    hairColor: string;
+    clothColor: string;
+    legsColor: string;
   };
   play: {
     hpCurrent: number | null;

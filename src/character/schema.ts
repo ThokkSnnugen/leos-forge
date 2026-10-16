@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { DEFAULT_AVATAR_COLORS } from './factory';
 
 const skillAttr = z.enum(['ST', 'DX', 'IQ', 'HT', 'Will', 'Per']);
 const difficulty = z.enum(['F', 'M', 'D', 'MD']);
@@ -41,6 +42,10 @@ export const characterSchema = z.object({
     presetId: z.string().nullable(),
     layers: z.record(z.string()),
     skinTone: z.string(),
+    // Personagens salvos antes do avatar LPC não têm estas cores.
+    hairColor: z.string().default(DEFAULT_AVATAR_COLORS.hairColor),
+    clothColor: z.string().default(DEFAULT_AVATAR_COLORS.clothColor),
+    legsColor: z.string().default(DEFAULT_AVATAR_COLORS.legsColor),
   }),
   play: z.object({
     hpCurrent: z.number().nullable(),
