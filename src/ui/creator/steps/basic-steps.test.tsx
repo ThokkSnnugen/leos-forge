@@ -51,6 +51,57 @@ describe('RaceStep ao trocar de raça (revisão final)', () => {
 });
 
 describe('AppearanceStep', () => {
+  it('escolhe uma cabeça pronta da raça', async () => {
+    const user = userEvent.setup();
+    const { current } = renderStep(AppearanceStep);
+    const grid = screen.getByRole('group', { name: 'Cabeças prontas' });
+    expect(within(grid).getAllByRole('button')).toHaveLength(24);
+    expect(within(grid).getByRole('button', { name: 'Jovem de cabelo liso' })).toHaveAttribute('aria-pressed', 'true');
+    await user.click(within(grid).getByRole('button', { name: 'Sábio' }));
+    expect(current().avatar).toMatchObject({ presetId: 'h07', hairColor: 'white' });
+    expect(within(grid).getByRole('button', { name: 'Sábio' })).toHaveAttribute('aria-pressed', 'true');
+  });
+
+  it('Anão vê só as 12 cabeças com barba', () => {
+    const c = createCharacter();
+    c.raceId = 'anao';
+    renderStep(AppearanceStep, c);
+    expect(within(screen.getByRole('group', { name: 'Cabeças prontas' })).getAllByRole('button')).toHaveLength(12);
+  });
+
+  it('ajuste fino troca peças e a cor do cabelo', async () => {
+    const user = userEvent.setup();
+    const { current } = renderStep(AppearanceStep);
+    await user.click(screen.getByRole('tab', { name: 'Ajuste fino' }));
+    expect(screen.getByLabelText('Cabelo')).toHaveValue('cabelo-liso');
+    await user.selectOptions(screen.getByLabelText('Cabelo'), 'cabelo-afro');
+    await user.selectOptions(screen.getByLabelText('Barba'), 'Barba cheia');
+    await user.selectOptions(screen.getByLabelText('Elmo'), 'Elmo nasal');
+    await user.click(within(screen.getByRole('group', { name: 'Cabelo e barba' })).getByRole('radio', { name: 'Ruivo' }));
+    expect(current().avatar.layers).toEqual({ cabelo: 'cabelo-afro', barba: 'barba-cheia', elmo: 'elmo-nasal' });
+    expect(current().avatar.hairColor).toBe('ginger');
+    await user.selectOptions(screen.getByLabelText('Barba'), 'Sem barba');
+    expect(current().avatar.layers.barba).toBe('nenhum');
+  });
+
+  it('pele, camisa e calça ficam visíveis nas duas abas', async () => {
+    const user = userEvent.setup();
+    const { current } = renderStep(AppearanceStep);
+    await user.click(within(screen.getByRole('group', { name: 'Pele' })).getByRole('radio', { name: 'Bronze' }));
+    await user.click(within(screen.getByRole('group', { name: 'Camisa' })).getByRole('radio', { name: 'Azul' }));
+    await user.click(within(screen.getByRole('group', { name: 'Calça' })).getByRole('radio', { name: 'Preto' }));
+    expect(current().avatar).toMatchObject({ skinTone: 'bronze', clothColor: 'blue', legsColor: 'black' });
+    expect(within(screen.getByRole('group', { name: 'Pele' })).getByRole('radio', { name: 'Bronze' })).toBeChecked();
+  });
+
+  it('a altura digitada atualiza o boneco na régua', async () => {
+    const user = userEvent.setup();
+    renderStep(AppearanceStep);
+    expect(screen.getByText(/Informe a altura/)).toBeInTheDocument();
+    await user.type(screen.getByLabelText('Altura (cm)'), '160');
+    expect(screen.getByText('1,60 m ao lado de um humano de 1,75 m.')).toBeInTheDocument();
+  });
+
   it('guarda números e campo vazio vira null', async () => {
     const user = userEvent.setup();
     const { current } = renderStep(AppearanceStep);
