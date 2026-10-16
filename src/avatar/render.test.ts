@@ -1,5 +1,5 @@
 import type { ComposedLayer } from './compose';
-import { canRenderAvatars, drawAvatar, layersKey, type CanvasLike, type Context2D, type PixelData, type RenderDeps } from './render';
+import { canRenderAvatars, drawAvatar, layersKey, renderAvatar, type CanvasLike, type Context2D, type PixelData, type RenderDeps } from './render';
 
 interface FakeCanvas extends CanvasLike {
   calls: string[];
@@ -31,8 +31,9 @@ const layer = (file: string, recolor: ComposedLayer['recolor'] = []): ComposedLa
 describe('drawAvatar', () => {
   it('desenha as camadas na ordem recebida e devolve um PNG', async () => {
     const deps = fakeDeps();
-    const url = await drawAvatar([layer('a.png'), layer('b.png')], deps);
+    const { url, missing } = await drawAvatar([layer('a.png'), layer('b.png')], deps);
     expect(url).toBe('data:image/png;base64,FAKE');
+    expect(missing).toEqual([]);
     expect(deps.canvases[0].calls).toEqual(['draw /a.png', 'draw /b.png']);
   });
 
@@ -45,15 +46,37 @@ describe('drawAvatar', () => {
 
   it('pula a camada cuja imagem não carrega', async () => {
     const deps = fakeDeps(['quebrada.png']);
-    const url = await drawAvatar([layer('quebrada.png'), layer('ok.png')], deps);
-    expect(url).not.toBeNull();
+    const result = await drawAvatar([layer('quebrada.png'), layer('ok.png')], deps);
+    expect(result.url).not.toBeNull();
+    expect(result.missing).toEqual(['quebrada.png']);
     expect(deps.canvases[0].calls).toEqual(['draw /ok.png']);
   });
 
   it('sem canvas devolve null', async () => {
     const deps: RenderDeps = { createCanvas: () => null, loadImage: () => Promise.resolve('x') };
-    expect(await drawAvatar([layer('a.png')], deps)).toBeNull();
+    expect(await drawAvatar([layer('a.png')], deps)).toEqual({ url: null, missing: [] });
     expect(canRenderAvatars(deps)).toBe(false);
+  });
+});
+
+describe('renderAvatar', () => {
+  it('guarda no cache o desenho completo', async () => {
+    const deps = fakeDeps();
+    const load = vi.spyOn(deps, 'loadImage');
+    await renderAvatar([layer('cache-ok.png')], deps);
+    await renderAvatar([layer('cache-ok.png')], deps);
+    expect(load).toHaveBeenCalledTimes(1);
+  });
+
+  it('não guarda desenho com camada que falhou e avisa no console', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const deps = fakeDeps(['cache-quebrada.png']);
+    const load = vi.spyOn(deps, 'loadImage');
+    await renderAvatar([layer('cache-quebrada.png')], deps);
+    await renderAvatar([layer('cache-quebrada.png')], deps);
+    expect(load).toHaveBeenCalledTimes(2);
+    expect(warn).toHaveBeenCalledWith(expect.stringContaining('cache-quebrada.png'));
+    warn.mockRestore();
   });
 });
 

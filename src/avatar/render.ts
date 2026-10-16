@@ -63,19 +63,30 @@ export function layersKey(layers: readonly ComposedLayer[]): string {
   return layers.map((l) => `${l.file}#${l.recolor.map((m) => m.target.join(',')).join('/')}`).join('|');
 }
 
+export interface DrawResult {
+  /** PNG em `data:`; null quando não há canvas. */
+  url: string | null;
+  /** Arquivos que não carregaram (camadas puladas). */
+  missing: string[];
+}
+
 /**
  * Desenha as camadas num quadro 64×64 e devolve um `data:` PNG.
- * Camada cuja imagem não carrega é pulada; sem canvas, devolve null.
+ * Camada cuja imagem não carrega é pulada e listada em `missing`; sem canvas, `url` é null.
  */
-export async function drawAvatar(layers: readonly ComposedLayer[], deps: RenderDeps = browserDeps): Promise<string | null> {
+export async function drawAvatar(layers: readonly ComposedLayer[], deps: RenderDeps = browserDeps): Promise<DrawResult> {
   const canvas = deps.createCanvas(FRAME);
   const ctx = canvas?.getContext('2d');
-  if (!canvas || !ctx) return null;
+  if (!canvas || !ctx) return { url: null, missing: [] };
   ctx.imageSmoothingEnabled = false;
   const images = await Promise.all(layers.map((l) => deps.loadImage(assetUrl(l.file)).catch(() => null)));
+  const missing: string[] = [];
   layers.forEach((layer, i) => {
     const image = images[i];
-    if (image === null) return;
+    if (image === null) {
+      missing.push(layer.file);
+      return;
+    }
     const pairs = layer.recolor.flatMap((m) => buildColorPairs(m.source, m.target));
     if (pairs.length === 0) {
       ctx.drawImage(image, 0, 0);
@@ -90,18 +101,31 @@ export async function drawAvatar(layers: readonly ComposedLayer[], deps: RenderD
     sctx.putImageData(pixels, 0, 0);
     ctx.drawImage(scratch, 0, 0);
   });
-  return canvas.toDataURL('image/png');
+  return { url: canvas.toDataURL('image/png'), missing };
 }
 
 const CACHE_LIMIT = 120;
 const cache = new Map<string, Promise<string | null>>();
 
-/** `drawAvatar` com cache: a mesma combinação de camadas é desenhada uma vez só. */
-export function renderAvatar(layers: readonly ComposedLayer[]): Promise<string | null> {
+/** `drawAvatar` com cache. Desenho incompleto (imagem que não carregou) ou com erro não fica no cache. */
+export function renderAvatar(layers: readonly ComposedLayer[], deps: RenderDeps = browserDeps): Promise<string | null> {
   const key = layersKey(layers);
   const hit = cache.get(key);
   if (hit) return hit;
-  const pending = drawAvatar(layers);
+  const pending = drawAvatar(layers, deps).then(
+    ({ url, missing }) => {
+      if (missing.length > 0) {
+        cache.delete(key);
+        console.warn(`Avatar: não carregou ${missing.join(', ')}`);
+      }
+      return url;
+    },
+    (error: unknown) => {
+      cache.delete(key);
+      console.warn('Avatar: falha ao desenhar', error);
+      return null;
+    },
+  );
   cache.set(key, pending);
   if (cache.size > CACHE_LIMIT) cache.delete(cache.keys().next().value as string);
   return pending;
