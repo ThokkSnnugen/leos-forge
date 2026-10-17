@@ -84,6 +84,20 @@ describe('CreatorScreen', () => {
     expect(within(panel).getByRole('img', { name: 'Avatar de Kael' }).dataset.parts).toContain('escudo-heater');
   });
 
+  it('sugestões por estilo acompanham as etapas e aplicam no personagem', async () => {
+    const user = userEvent.setup();
+    const id = useCharacters.getState().createCharacter();
+    openCreator(id);
+    const guide = screen.getByRole('region', { name: 'Sugestões' });
+    await user.click(within(guide).getByRole('button', { name: /Prefere acertar os inimigos de longe/ }));
+    expect(useCharacters.getState().characters[id].archetypeId).toBe('atirador');
+    await user.click(screen.getByRole('link', { name: /Perícias/ }));
+    const skills = await screen.findByRole('list', { name: 'Sugestões de Perícias' });
+    await user.click(within(skills).getByRole('button', { name: 'Adicionar Arco' }));
+    expect(useCharacters.getState().characters[id].skills).toEqual([{ id: 'arco', points: 8 }]);
+    expect(within(screen.getByRole('region', { name: 'Assistente' })).getByText(/Atirador: faltam 3 sugestões/)).toBeInTheDocument();
+  });
+
   it('personagem inexistente mostra aviso', () => {
     openCreator('nao-existe');
     expect(screen.getByRole('heading', { name: 'Personagem não encontrado.' })).toBeInTheDocument();

@@ -188,6 +188,23 @@ a { color: var(--accent); }
 .attack-table td { padding: 6px; border-bottom: 1px solid var(--line); }
 .attack-table input { width: 5em; font: inherit; color: var(--ink); background: var(--panel-2); border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 4px 6px; }
 
+/* Sugestões por estilo */
+.guide { margin-bottom: 16px; }
+.guide h3 { color: var(--ink); }
+.guide-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.guide-choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin-bottom: 8px; }
+.guide-choice { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; text-align: left; background: var(--panel-2); border: 1px solid var(--line-strong); border-radius: var(--radius); color: var(--ink); font: inherit; cursor: pointer; }
+.guide-choice:hover { border-color: var(--accent); }
+.guide-choice[aria-pressed='true'] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.guide-choice small { color: var(--muted); }
+.guide-list { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-direction: column; gap: 6px; }
+.guide-item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel-2); }
+.guide-item > div { min-width: 0; }
+.guide-item small { display: block; color: var(--muted); }
+.guide-item.is-done { opacity: 0.75; }
+.guide-cost { margin-left: 8px; font-weight: 700; color: var(--accent); }
+.guide-race { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+
 /* Revisão */
 .issue-list { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-direction: column; gap: 6px; }
 .issue { padding: 8px 12px; border-radius: var(--radius); border-left: 4px solid var(--warn); background: var(--panel); }

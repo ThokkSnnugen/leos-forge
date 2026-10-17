@@ -7,6 +7,7 @@ import { applyPatch, usePreview } from '../../store/preview';
 import { NotFound } from '../components/NotFound';
 import { navigate } from '../router';
 import { SidePanel } from './SidePanel';
+import { StepGuide } from './StepGuide';
 import { StepNav } from './StepNav';
 import { AppearanceStep } from './steps/AppearanceStep';
 import { AttributesStep } from './steps/AttributesStep';
@@ -57,6 +58,7 @@ export function CreatorScreen({ id, step }: { id: string; step: StepId }) {
     <div className="creator">
       <StepNav character={character} sheet={sheet} current={step} />
       <div className="creator-main">
+        <StepGuide character={character} step={step} update={update} />
         <Step character={character} sheet={sheet} update={update} />
         <nav className="step-footer" aria-label="Navegação entre etapas">
           {previous ? (
