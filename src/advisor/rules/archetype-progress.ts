@@ -21,7 +21,7 @@ export const archetypeProgress: AdvisorRule = {
     if (!isGuideStep(step)) return [];
     const pending = guideItems(character, archetype, step, data).filter((item) => !item.done);
     if (pending.length > 0) {
-      const names = pending.slice(0, 3).map((item) => item.label).join(', ');
+      const names = pending.slice(0, 3).map((item) => item.label).join(', ') + (pending.length > 3 ? '…' : '');
       return [
         {
           id: `estilo-${step}`,

@@ -83,15 +83,15 @@ describe('guideItems', () => {
 
   it('vantagens e desvantagens: pegar não duplica', () => {
     const c = createCharacter();
-    c.advantages = [{ id: 'alto-limiar-dor' }];
+    c.advantages = [{ id: 'robustez-1' }];
     const items = guideItems(c, guerreiro, 'vantagens', GAME_DATA);
     expect(items.map((i) => [i.label, i.cost, i.done])).toEqual([
-      ['Alto Limiar de Dor', 0, true],
+      ['Robustez (RD Natural 1)', 0, true],
       ['Reflexos em Combate', 15, false],
     ]);
     applyItems(c, items);
     applyItems(c, items);
-    expect(c.advantages).toEqual([{ id: 'alto-limiar-dor' }, { id: 'reflexos-combate' }]);
+    expect(c.advantages).toEqual([{ id: 'robustez-1' }, { id: 'reflexos-combate' }]);
     expect(guideItems(c, guerreiro, 'desvantagens', GAME_DATA).map((i) => i.cost)).toEqual([-10, -5]);
   });
 
@@ -110,6 +110,20 @@ describe('guideItems', () => {
       'Faca',
       'Couro',
     ]);
+  });
+
+  it('equipamento: armadura ou escudo melhor que o sugerido conta como feito e não é trocado', () => {
+    const c = createCharacter();
+    c.equipment.armorId = 'placas-completas';
+    c.equipment.shieldId = 'escudo-grande';
+    const items = guideItems(c, guerreiro, 'equipamento', GAME_DATA);
+    expect(items.map((i) => [i.label, i.done])).toEqual([
+      ['Espada Larga', false],
+      ['Cota de malha', true],
+      ['Escudo médio', true],
+    ]);
+    applyItems(c, items);
+    expect(c.equipment).toMatchObject({ weaponIds: ['espada-larga'], armorId: 'placas-completas', shieldId: 'escudo-grande' });
   });
 
   it('ignora o que não existe mais nos dados', () => {

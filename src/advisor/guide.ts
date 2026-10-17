@@ -139,27 +139,36 @@ export function guideItems(character: Character, archetype: ArchetypeDef, step: 
       });
       const armor = findById(data.armors, armorId);
       if (armor && armor.dr > 0) {
+        const armorDr = (id: string) => findById(data.armors, id)?.dr ?? 0;
         items.push({
           key: `armadura-${armorId}`,
           label: armor.name,
           detail: `Armadura (RD ${armor.dr})`,
           cost: null,
-          done: character.equipment.armorId === armorId,
+          // Armadura igual ou melhor já serve; aplicar nunca troca por uma pior.
+          done: armorDr(character.equipment.armorId) >= armor.dr,
           apply: (d: Character) => {
-            d.equipment.armorId = armorId;
+            if (armorDr(d.equipment.armorId) < armor.dr) d.equipment.armorId = armorId;
           },
         });
       }
       const shield = findById(data.shields, shieldId);
       if (shield && shield.blockMod !== null) {
+        const target = shield.blockMod;
+        const blockOf = (id: string) => findById(data.shields, id)?.blockMod ?? null;
+        const isAsGood = (id: string) => {
+          const block = blockOf(id);
+          return block !== null && block >= target;
+        };
         items.push({
           key: `escudo-${shieldId}`,
           label: shield.name,
           detail: 'Escudo',
           cost: null,
-          done: character.equipment.shieldId === shieldId,
+          // Escudo igual ou melhor já serve; aplicar nunca troca por um pior.
+          done: isAsGood(character.equipment.shieldId),
           apply: (d: Character) => {
-            d.equipment.shieldId = shieldId;
+            if (!isAsGood(d.equipment.shieldId)) d.equipment.shieldId = shieldId;
           },
         });
       }

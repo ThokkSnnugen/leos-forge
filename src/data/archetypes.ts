@@ -35,7 +35,7 @@ export const ARCHETYPES: ArchetypeDef[] = [
     summary: 'Fica na linha de frente, aguenta pancada e protege o grupo: espada para atacar, escudo para bloquear.',
     attributes: { ST: 12, DX: 12, HT: 12 },
     secondary: {},
-    advantages: ['alto-limiar-dor', 'reflexos-combate'],
+    advantages: ['robustez-1', 'reflexos-combate'],
     disadvantages: ['codigo-honra-soldado', 'senso-dever-grupo'],
     skills: [
       { id: 'lamina-larga', points: 4 },
@@ -46,7 +46,7 @@ export const ARCHETYPES: ArchetypeDef[] = [
     tips: {
       atributos: 'DX acerta e defende, ST aumenta o dano da espada e HT segura a pancada. Equilibre os três em 12.',
       secundarias: 'Com ST e HT em 12 você já tem PV e PF suficientes. Guarde os pontos para as perícias.',
-      vantagens: 'Reflexos em Combate melhora todas as defesas; Alto Limiar de Dor evita perder o ataque quando você se machuca.',
+      vantagens: 'Reflexos em Combate melhora todas as defesas; Robustez dá RD 1 que soma com a armadura e reduz todo dano recebido.',
       desvantagens: 'Código de Honra e Senso de Dever combinam com quem protege o grupo e dão pontos sem atrapalhar a luta.',
       pericias: 'A espada é o seu ataque e o Escudo é a sua melhor defesa. Primeiros Socorros ajuda depois da batalha.',
       equipamento: 'Espada Larga com escudo médio e cota de malha: bom dano, Bloqueio e RD 4.',
@@ -59,7 +59,7 @@ export const ARCHETYPES: ArchetypeDef[] = [
     summary: 'Força bruta: arma pesada de duas mãos, muito dano e muitos PV. Defende pouco e confia na armadura.',
     attributes: { ST: 14, DX: 11, HT: 12 },
     secondary: { HP: 2 },
-    advantages: ['alto-limiar-dor'],
+    advantages: ['robustez-1'],
     disadvantages: ['mau-humor', 'sede-sangue', 'excesso-confianca'],
     skills: [
       { id: 'machado-maca', points: 8 },
@@ -69,7 +69,7 @@ export const ARCHETYPES: ArchetypeDef[] = [
     tips: {
       atributos: 'ST é o seu dano: em 14 o Machado de Batalha bate muito forte. DX 11 basta para acertar e HT 12 aguenta a troca de golpes.',
       secundarias: '+2 PV deixam você de pé por mais tempo, e PV é barato (2 pontos cada).',
-      vantagens: 'Alto Limiar de Dor: você não perde o próximo ataque quando leva dano.',
+      vantagens: 'Robustez dá RD 1 que soma com a armadura: cada golpe que acerta tira 1 PV a menos.',
       desvantagens: 'Mau Humor, Sede de Sangue e Excesso de Confiança combinam com o estilo e rendem 25 pontos.',
       pericias: 'Treine bem a perícia da sua arma pesada. Intimidação ajuda a resolver brigas antes de começarem.',
       equipamento: 'Machado de Batalha com as duas mãos e couro reforçado. Sem escudo: a defesa é aparar e a armadura.',
@@ -147,7 +147,7 @@ export const ARCHETYPES: ArchetypeDef[] = [
     tips: {
       atributos: 'IQ alimenta todas as perícias sociais, além de Vontade e Percepção. DX 11 garante um mínimo com o florete.',
       secundarias: 'Seu IQ alto já sobe Vontade e Percepção. Não precisa comprar secundárias.',
-      vantagens: 'Ser rico abre portas, compra informação e paga o equipamento do grupo.',
+      vantagens: 'Ser rico dobra o dinheiro inicial: equipamento e roupas melhores desde a primeira sessão.',
       desvantagens: 'Senso de Dever e Excesso de Confiança combinam com quem fala pelo grupo.',
       pericias: 'Diplomacia e Persuasão são o centro. Etiqueta, Comerciar e Liderança completam; o florete é para emergências.',
       equipamento: 'Florete e roupas reforçadas: elegante e leve para os salões.',
@@ -175,7 +175,7 @@ export const ARCHETYPES: ArchetypeDef[] = [
     tips: {
       atributos: 'IQ sustenta as perícias de viagem e de cura; HT aguenta marchas longas e o frio.',
       secundarias: '+2 PF deixam você andar e trabalhar mais antes de cansar.',
-      vantagens: 'Recuperação Rápida devolve PV mais depressa entre as lutas.',
+      vantagens: 'Recuperação Rápida dá +5 no teste de HT para recuperar PV com descanso: você volta mais rápido para a estrada.',
       desvantagens: 'Senso de Dever e Curiosidade combinam com quem cuida do grupo e explora o desconhecido.',
       pericias: 'Sobrevivência, Navegação e Primeiros Socorros são o coração do estilo. O bordão apara muito bem (+2).',
       equipamento: 'Bordão para aparar e couro para as viagens.',

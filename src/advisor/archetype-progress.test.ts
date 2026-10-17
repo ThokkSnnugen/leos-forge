@@ -41,4 +41,11 @@ describe('archetypeProgress', () => {
     }
     expect(tipIds(archetypeProgress, c, 'equipamento')).toEqual([]);
   });
+
+  it('lista no máximo três sugestões e indica que há mais', () => {
+    const c = createCharacter();
+    c.archetypeId = 'explorador';
+    const [tip] = archetypeProgress.evaluate(contextFor(c, 'pericias'));
+    expect(tip.text).toBe('Explorador e curandeiro: faltam 7 sugestões nesta etapa (Sobrevivência, Navegação, Primeiros Socorros…).');
+  });
 });
