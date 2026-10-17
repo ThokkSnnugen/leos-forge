@@ -24,7 +24,11 @@ describe('RaceStep', () => {
   it('Anão não custa pontos nem traz bônus, e pode ser escolhido', async () => {
     const user = userEvent.setup();
     const { current } = renderStep(RaceStep);
-    expect(screen.getByText('A raça muda a aparência e a estatura do boneco; não custa pontos nem dá bônus. Os traços você escolhe nas próximas etapas.')).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        'A raça muda a aparência do boneco; a estatura vem da altura que você informa em Aparência. Não custa pontos nem dá bônus: os traços você escolhe nas próximas etapas.',
+      ),
+    ).toBeInTheDocument();
     const anao = screen.getByRole('article', { name: 'Anão' });
     expect(within(anao).getByText('0')).toBeInTheDocument();
     expect(within(anao).queryByText('Provisório')).not.toBeInTheDocument();
@@ -122,8 +126,8 @@ describe('AppearanceStep', () => {
     const user = userEvent.setup();
     const { current } = renderStep(AppearanceStep);
     await user.click(within(screen.getByRole('group', { name: 'Pele' })).getByRole('radio', { name: 'Bronze' }));
-    await user.click(within(screen.getByRole('group', { name: 'Camisa' })).getByRole('radio', { name: 'Azul' }));
-    await user.click(within(screen.getByRole('group', { name: 'Calça' })).getByRole('radio', { name: 'Preto' }));
+    await user.click(within(screen.getByRole('group', { name: 'Cor da camisa' })).getByRole('radio', { name: 'Azul' }));
+    await user.click(within(screen.getByRole('group', { name: 'Cor da calça' })).getByRole('radio', { name: 'Preto' }));
     expect(current().avatar).toMatchObject({ skinTone: 'bronze', clothColor: 'blue', legsColor: 'black' });
     expect(within(screen.getByRole('group', { name: 'Pele' })).getByRole('radio', { name: 'Bronze' })).toBeChecked();
   });

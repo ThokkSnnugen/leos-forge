@@ -119,7 +119,7 @@ export const PARTS: ManifestPart[] = [
   {
     id: 'escudo-heater',
     slot: 'escudo',
-    label: 'Escudo heater',
+    label: 'Escudo heráldico',
     sources: [
       { definition: 'weapons/shields/heater/shield_heater_revised_wood.json' },
       { definition: 'weapons/shields/heater/shield_heater_revised_trim.json' },

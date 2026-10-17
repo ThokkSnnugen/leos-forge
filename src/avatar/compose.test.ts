@@ -51,6 +51,13 @@ describe('selectedParts', () => {
     c.equipment = { weaponIds: ['arco-curto', 'arma-inventada'], armorId: 'armadura-inventada', shieldId: 'x', parryOverrides: {} };
     expect(ids(c)).toEqual(['corpo', 'calca', 'botas', 'camisa', 'cabeca-homem', 'cabelo-liso']);
   });
+
+  it('ids de equipamento iguais a nomes do JavaScript (constructor, toString) não quebram', () => {
+    const c = createCharacter();
+    c.equipment = { weaponIds: ['constructor'], armorId: 'toString', shieldId: '__proto__', parryOverrides: {} };
+    expect(() => composeAvatar(c)).not.toThrow();
+    expect(ids(c)).toEqual(['corpo', 'calca', 'botas', 'camisa', 'cabeca-homem', 'cabelo-liso']);
+  });
 });
 
 describe('composeAvatar', () => {

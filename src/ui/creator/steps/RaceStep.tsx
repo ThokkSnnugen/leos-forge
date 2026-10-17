@@ -45,7 +45,7 @@ export function RaceStep({ character, update }: StepProps) {
     <section className="step">
       <StepHeader
         title="Escolha a raça"
-        hint="A raça muda a aparência e a estatura do boneco; não custa pontos nem dá bônus. Os traços você escolhe nas próximas etapas."
+        hint="A raça muda a aparência do boneco; a estatura vem da altura que você informa em Aparência. Não custa pontos nem dá bônus: os traços você escolhe nas próximas etapas."
       />
       <div className="card-grid">
         {GAME_DATA.races.map((race) => {

@@ -21,7 +21,7 @@ const CONFIG = {
   },
   desvantagens: {
     title: 'Desvantagens',
-    hint: 'Defeitos que devolvem pontos. O limite da mesa é −40; traços da raça e peculiaridades não contam.',
+    hint: 'Defeitos que devolvem pontos. O limite da mesa é −40; peculiaridades não contam.',
     picks: 'disadvantages',
     custom: 'customDisadvantages',
     singular: 'desvantagem',

@@ -5,6 +5,9 @@ import type { RaceId } from './types';
 /** Etapas do Criador em que os estilos sugerem compras. */
 export type GuideStep = 'atributos' | 'secundarias' | 'vantagens' | 'desvantagens' | 'pericias' | 'equipamento';
 
+/** Valor de `archetypeId` quando o jogador escolhe montar sem sugestões. */
+export const NO_ARCHETYPE = 'nenhum';
+
 /**
  * Estilo de personagem: um guia de compras, não uma classe. Escolher um estilo não muda nenhuma regra;
  * ele só mostra, em cada etapa, o que comprar e por quê. Todos os pacotes cabem em 100 pontos.

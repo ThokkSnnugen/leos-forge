@@ -204,8 +204,8 @@ export const CHANNEL_MATERIAL = {
 export const COLOR_LABEL: Record<ColorChannel, string> = {
   skin: 'Pele',
   hair: 'Cabelo e barba',
-  cloth: 'Camisa',
-  legs: 'Calça',
+  cloth: 'Cor da camisa',
+  legs: 'Cor da calça',
 };
 
 /** Peças que o ajuste fino deixa trocar, na ordem da tela. */

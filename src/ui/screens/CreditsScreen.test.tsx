@@ -26,8 +26,8 @@ describe('Créditos', () => {
     const first = CREDITS[0];
     expect(items[0]).toHaveTextContent(`Autores: ${first.authors.join(', ')}`);
     expect(items[0]).toHaveTextContent(`Licença: ${first.licenses.join(' ou ')}`);
-    expect(within(items[0]).getAllByRole('link')[0]).toHaveAttribute('href', first.urls[0]);
-    expect(screen.getByRole('link', { name: 'CC-BY-SA 3.0' })).toHaveAttribute('href', expect.stringContaining('by-sa/3.0'));
+    expect(within(items[0]).getByRole('link', { name: first.urls[0] })).toHaveAttribute('href', first.urls[0]);
+    expect(screen.getAllByRole('link', { name: 'CC-BY-SA 3.0' })[0]).toHaveAttribute('href', expect.stringContaining('by-sa/3.0'));
   });
 
   it('mostra cada link uma vez só, mesmo quando o LPC repete o endereço', () => {
@@ -36,6 +36,19 @@ describe('Créditos', () => {
     const credit = CREDITS.find((c) => new Set(c.urls).size < c.urls.length);
     expect(credit).toBeDefined();
     const item = screen.getByText(credit!.path).closest('li');
-    expect(within(item!).getAllByRole('link')).toHaveLength(new Set(credit!.urls).size);
+    expect(within(item!).getAllByRole('link', { name: /^https?:/ })).toHaveLength(new Set(credit!.urls).size);
+  });
+
+  it('cada licença é um link e crédito sem link aponta para o repositório do LPC', () => {
+    window.location.hash = '#/creditos';
+    render(<App />);
+    expect(screen.getAllByRole('link', { name: 'CC-BY 4.0' })[0]).toHaveAttribute('href', expect.stringContaining('/by/4.0/'));
+    const credit = CREDITS.find((c) => c.urls.length === 0);
+    expect(credit).toBeDefined();
+    const item = screen.getByText(credit!.path).closest('li');
+    expect(within(item!).getByRole('link', { name: 'Arquivos no repositório do LPC' })).toHaveAttribute(
+      'href',
+      expect.stringContaining(credit!.path),
+    );
   });
 });

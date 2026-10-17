@@ -1,4 +1,5 @@
 import { stepLabel } from '../../character/steps';
+import { NO_ARCHETYPE } from '../../data/archetypes';
 import { GUIDE_STEPS, findArchetype, guideItems, isGuideStep } from '../guide';
 import type { AdvisorRule } from '../types';
 
@@ -7,6 +8,7 @@ export const archetypeProgress: AdvisorRule = {
   id: 'estilo',
   steps: 'todas',
   evaluate: ({ character, step, data }) => {
+    if (character.archetypeId === NO_ARCHETYPE) return [];
     const archetype = findArchetype(character.archetypeId);
     if (!archetype) {
       if (step !== 'identidade' && step !== 'atributos' && step !== 'pericias') return [];
@@ -19,6 +21,7 @@ export const archetypeProgress: AdvisorRule = {
       ];
     }
     if (!isGuideStep(step)) {
+      if (step === 'revisao') return [];
       const firstPending = GUIDE_STEPS.find((s) => guideItems(character, archetype, s, data).some((item) => !item.done));
       if (!firstPending) return [];
       return [

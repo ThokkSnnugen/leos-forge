@@ -53,6 +53,13 @@ describe('archetypeProgress', () => {
     expect(tipIds(archetypeProgress, c, 'revisao')).toEqual([]);
   });
 
+  it('quem escolheu montar sem sugestões não recebe dicas de estilo; em Revisão o Bram não insiste', () => {
+    const c = createCharacter();
+    c.archetypeId = 'nenhum';
+    for (const step of ['identidade', 'atributos', 'pericias'] as const) expect(tipIds(archetypeProgress, c, step)).toEqual([]);
+    expect(tipIds(archetypeProgress, withStyle(), 'revisao')).toEqual([]);
+  });
+
   it('lista no máximo três sugestões e indica que há mais', () => {
     const c = createCharacter();
     c.archetypeId = 'explorador';

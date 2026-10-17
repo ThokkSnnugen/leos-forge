@@ -35,6 +35,7 @@ describe('drawAvatar', () => {
     expect(url).toBe('data:image/png;base64,FAKE');
     expect(missing).toEqual([]);
     expect(deps.canvases[0].calls).toEqual(['draw /a.png', 'draw /b.png']);
+    expect(deps.canvases[0].getContext('2d')?.imageSmoothingEnabled).toBe(false);
   });
 
   it('troca a paleta numa tela separada antes de desenhar', async () => {

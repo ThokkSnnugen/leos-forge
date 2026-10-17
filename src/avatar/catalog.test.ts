@@ -57,7 +57,7 @@ describe('arquivos gerados pelo pipeline LPC', () => {
     for (const credit of CREDITS) {
       expect(credit.authors.length, credit.path).toBeGreaterThan(0);
       expect(credit.licenses.length, credit.path).toBeGreaterThan(0);
-      expect(credit.licenses.every((l) => /^(CC0|CC-BY|OGA-BY)/i.test(l)), credit.path).toBe(true);
+      expect(credit.licenses.every((l) => /^(CC0|CC-BY-SA|CC-BY|OGA-BY)(?=\s|-?\d|$)/i.test(l)), credit.path).toBe(true);
     }
   });
 });

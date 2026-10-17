@@ -2,7 +2,7 @@ import { applyItems, findArchetype, guideItems, isGuideStep, raceTraitItems, typ
 import { stepLabel, type StepId } from '../../character/steps';
 import type { Character, CharacterRecipe } from '../../character/types';
 import { GAME_DATA } from '../../data';
-import { ARCHETYPES, RACE_TRAIT_SUGGESTIONS, type GuideStep } from '../../data/archetypes';
+import { ARCHETYPES, NO_ARCHETYPE, RACE_TRAIT_SUGGESTIONS, type GuideStep } from '../../data/archetypes';
 import { usePreview } from '../../store/preview';
 import { formatCost } from '../format';
 
@@ -34,11 +34,24 @@ const ALL_LABEL: Record<GuideStep, string> = {
 export function StepGuide({ character, step, update }: Props) {
   const guideStep = isGuideStep(step) ? step : null;
   if (step !== 'identidade' && !guideStep) return null;
+  const optedOut = character.archetypeId === NO_ARCHETYPE;
   const archetype = findArchetype(character.archetypeId);
   const choose = (id: string | null) =>
     update((d) => {
       d.archetypeId = id;
     });
+  if (optedOut && guideStep) {
+    return (
+      <section className="panel guide guide-off" aria-label="Sugestões">
+        <p className="hint">
+          Você está montando sem sugestões.{' '}
+          <button type="button" className="btn btn-ghost" onClick={() => choose(null)}>
+            Ver sugestões por estilo
+          </button>
+        </p>
+      </section>
+    );
+  }
   const styleItems = archetype && guideStep ? guideItems(character, archetype, guideStep, GAME_DATA) : [];
   const styleKeys = new Set(styleItems.map((item) => item.key));
   // Traço que o estilo já sugere não aparece de novo no bloco da raça.
@@ -107,11 +120,14 @@ function ArchetypeChooser({
           </button>
         ))}
       </div>
-      {current && (
-        <button type="button" className="btn btn-ghost" onClick={() => onChoose(null)}>
-          Montar sem sugestões
-        </button>
-      )}
+      <button
+        type="button"
+        className="btn btn-ghost"
+        aria-pressed={current === NO_ARCHETYPE}
+        onClick={() => onChoose(NO_ARCHETYPE)}
+      >
+        Montar sem sugestões
+      </button>
     </div>
   );
 }

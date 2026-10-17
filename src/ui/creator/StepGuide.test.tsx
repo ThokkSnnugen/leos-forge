@@ -43,7 +43,16 @@ describe('StepGuide', () => {
     expect(current().archetypeId).toBe('brutamontes');
     expect(within(styles).getByRole('button', { name: /Quer um porradeiro/ })).toHaveAttribute('aria-pressed', 'true');
     await user.click(screen.getByRole('button', { name: 'Montar sem sugestões' }));
+    expect(current().archetypeId).toBe('nenhum');
+  });
+
+  it('montar sem sugestões esconde a escolha nas etapas de compra e dá para voltar', async () => {
+    const user = userEvent.setup();
+    const { current } = renderGuide('pericias', styled('nenhum'));
+    expect(screen.queryByRole('group', { name: 'Estilos' })).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Ver sugestões por estilo' }));
     expect(current().archetypeId).toBeNull();
+    expect(screen.getByRole('group', { name: 'Estilos' })).toBeInTheDocument();
   });
 
   it('sem estilo, as etapas de compra também oferecem a escolha', () => {

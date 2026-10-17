@@ -70,31 +70,32 @@ function meters(cm: number): string {
 /** Posiciona a régua, a silhueta de 1,75 m e o boneco com os pés na mesma linha do chão. */
 export function stageLayout(heightCm: number | null, body: FigureMetrics, reference: FigureMetrics): StageLayout {
   const perCm = pixelsPerCm(reference);
-  const groundY = Math.round(PADDING_TOP + RULER_MAX_CM * perCm);
-  const place = (scale: number, m: FigureMetrics, figureLeft: number): FigurePlacement => ({
-    scale,
-    size: FRAME * scale,
-    left: figureLeft - m.left * scale,
-    top: groundY - (m.bottom + 1) * scale,
-  });
+  const maxScale = avatarScale(MAX_DRAW_HEIGHT_CM, body, reference);
+  // O chão fica baixo o bastante para caber o quadro inteiro (armas longas, cabelo alto) até na maior altura.
+  const groundY = Math.ceil(Math.max(PADDING_TOP + RULER_MAX_CM * perCm, (body.bottom + 1) * maxScale));
   const referenceLeft = RULER_WIDTH + GAP;
   const referenceWidth = (reference.right - reference.left + 1) * REFERENCE_SCALE;
   const scale = avatarScale(heightCm, body, reference);
+  // O boneco entra pelo quadro inteiro de 64 px, não só pela caixa do corpo: armas e escudos saem dela.
   const avatarLeft = referenceLeft + referenceWidth + GAP;
-  const avatarWidth = (body.right - body.left + 1) * scale;
   const ticks: RulerTick[] = [];
   for (let cm = 0; cm <= RULER_MAX_CM; cm += 10) {
     const major = cm % 50 === 0;
     ticks.push({ cm, y: groundY - cm * perCm, major, label: major && cm > 0 ? meters(cm) : null });
   }
   return {
-    width: Math.ceil(avatarLeft + avatarWidth + GAP),
+    width: Math.ceil(avatarLeft + FRAME * scale + GAP),
     height: groundY + PADDING_BOTTOM,
     groundY,
     rulerWidth: RULER_WIDTH,
     ticks,
-    reference: place(REFERENCE_SCALE, reference, referenceLeft),
-    avatar: place(scale, body, avatarLeft),
+    reference: {
+      scale: REFERENCE_SCALE,
+      size: FRAME * REFERENCE_SCALE,
+      left: referenceLeft - reference.left * REFERENCE_SCALE,
+      top: groundY - (reference.bottom + 1) * REFERENCE_SCALE,
+    },
+    avatar: { scale, size: FRAME * scale, left: avatarLeft, top: groundY - (body.bottom + 1) * scale },
     toScale: heightCm !== null,
   };
 }

@@ -54,4 +54,13 @@ describe('stageLayout', () => {
     expect(layout.avatar.top + male.top * layout.avatar.scale).toBeGreaterThanOrEqual(0);
     expect(layout.avatar.left + (male.right + 1) * layout.avatar.scale).toBeLessThanOrEqual(layout.width);
   });
+
+  it('o quadro inteiro do boneco (armas longas, cabelo alto) cabe no palco em qualquer altura', () => {
+    for (const height of [null, 0, 50, 135, 175, 250, 9999]) {
+      const layout = stageLayout(height, muscular, male);
+      expect(layout.avatar.top, String(height)).toBeGreaterThanOrEqual(0);
+      expect(layout.avatar.left + layout.avatar.size, String(height)).toBeLessThanOrEqual(layout.width);
+      expect(layout.avatar.left, String(height)).toBeGreaterThanOrEqual(layout.reference.left + (male.right + 1) * layout.reference.scale);
+    }
+  });
 });

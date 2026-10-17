@@ -1,4 +1,5 @@
 import { CREDITS } from '../../avatar/catalog';
+import { licenseUrl, lpcSourceUrl } from '../../avatar/licenses';
 
 const LPC_URL = 'https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator';
 const CC_BY_SA_URL = 'https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br';
@@ -36,20 +37,41 @@ export function CreditsScreen() {
               <strong>Autores:</strong> {credit.authors.join(', ')}
             </p>
             <p>
-              <strong>Licença:</strong> {credit.licenses.join(' ou ')}
+              <strong>Licença:</strong>{' '}
+              {credit.licenses.map((license, index) => {
+                const url = licenseUrl(license);
+                return (
+                  <span key={license}>
+                    {index > 0 && ' ou '}
+                    {url ? (
+                      <a href={url} target="_blank" rel="noreferrer">
+                        {license}
+                      </a>
+                    ) : (
+                      license
+                    )}
+                  </span>
+                );
+              })}
             </p>
             {credit.notes && <p className="hint">{credit.notes}</p>}
-            {credit.urls.length > 0 && (
-              <ul className="credit-links">
-                {[...new Set(credit.urls)].map((url) => (
+            <ul className="credit-links">
+              {credit.urls.length > 0 ? (
+                [...new Set(credit.urls)].map((url) => (
                   <li key={url}>
                     <a href={url} target="_blank" rel="noreferrer">
                       {url}
                     </a>
                   </li>
-                ))}
-              </ul>
-            )}
+                ))
+              ) : (
+                <li>
+                  <a href={lpcSourceUrl(credit.path)} target="_blank" rel="noreferrer">
+                    Arquivos no repositório do LPC
+                  </a>
+                </li>
+              )}
+            </ul>
           </li>
         ))}
       </ul>

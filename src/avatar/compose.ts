@@ -80,18 +80,20 @@ export function selectedParts(source: AvatarSource, sprites: SpriteIndex = SPRIT
     if (chosen === NO_PART) return undefined;
     return usable(chosen) ? chosen : fallback;
   };
-  const weapon = source.equipment.weaponIds.map((id) => WEAPON_PARTS[id]).find(usable);
+  // Só chaves próprias: "constructor" ou "toString" vindos de um arquivo importado não podem virar peça.
+  const own = <T,>(table: Record<string, T>, id: string): T | undefined => (Object.hasOwn(table, id) ? table[id] : undefined);
+  const weapon = source.equipment.weaponIds.map((id) => own(WEAPON_PARTS, id)).find(usable);
   const picked: Record<AvatarSlot, (string | null | undefined)[]> = {
     corpo: ['corpo'],
     pernas: [look('pernas', DEFAULT_OUTFIT.pernas)],
     pes: [look('pes', DEFAULT_OUTFIT.pes)],
     tronco: [look('tronco', DEFAULT_OUTFIT.tronco)],
-    armadura: ARMOR_PARTS[source.equipment.armorId] ?? [],
+    armadura: own(ARMOR_PARTS, source.equipment.armorId) ?? [],
     cabeca: [look('cabeca', preset?.cabeca) ?? 'cabeca-homem'],
     barba: [look('barba', preset?.barba)],
     cabelo: [look('cabelo', preset?.cabelo)],
     elmo: [look('elmo', undefined)],
-    escudo: [SHIELD_PARTS[source.equipment.shieldId]],
+    escudo: [own(SHIELD_PARTS, source.equipment.shieldId)],
     arma: [weapon],
   };
   return SLOT_ORDER.flatMap((slot) => picked[slot].filter(usable).map((partId) => ({ slot, partId })));
