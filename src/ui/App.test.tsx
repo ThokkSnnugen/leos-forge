@@ -10,13 +10,13 @@ beforeEach(() => {
 test('abre na lista de personagens', () => {
   render(<App />);
   expect(screen.getByRole('heading', { name: 'Seus personagens' })).toBeInTheDocument();
-  expect(screen.getByRole('link', { name: 'Montador GURPS' })).toHaveAttribute('href', '#/');
+  expect(screen.getByRole('link', { name: "Leo's Forge" })).toHaveAttribute('href', '#/');
 });
 
 test('rodapé mostra o autor e o aviso de projeto não oficial', () => {
   render(<App />);
   const footer = screen.getByRole('contentinfo');
-  expect(footer).toHaveTextContent('Montador GURPS, criado por Leonam. © 2026 Leonam. Todos os direitos reservados.');
+  expect(footer).toHaveTextContent("Leo's Forge, criado por Leonam. © 2026 Leonam. Todos os direitos reservados.");
   expect(footer).toHaveTextContent('Projeto de fã, não oficial');
   expect(within(footer).getByRole('link', { name: 'GURPS' })).toHaveAttribute('href', 'https://www.sjgames.com/gurps/');
 });

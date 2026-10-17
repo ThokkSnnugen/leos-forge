@@ -1,6 +1,6 @@
 # Pedido de autorização à Steve Jackson Games
 
-A política online da Steve Jackson Games (https://www.sjgames.com/general/online_policy.html, atualizada em 12/08/2026) responde assim à pergunta "Create a character generator or other game aid?": "Only for yourself. You may not release it into the wild." Para distribuir o Montador GURPS, mesmo de graça, é preciso autorização por escrito. A própria página manda escrever ao Director of Licensing, no endereço licensing@sjgames.com.
+A política online da Steve Jackson Games (https://www.sjgames.com/general/online_policy.html, atualizada em 12/08/2026) responde assim à pergunta "Create a character generator or other game aid?": "Only for yourself. You may not release it into the wild." Para distribuir o Leo's Forge, mesmo de graça, é preciso autorização por escrito. A própria página manda escrever ao Director of Licensing, no endereço licensing@sjgames.com.
 
 Antes de enviar:
 
@@ -16,7 +16,7 @@ Antes de enviar:
 
 Dear Director of Licensing,
 
-My name is [seu nome completo], and I play GURPS 4th Edition with a home group in Brazil. I built a small web app, "Montador GURPS", to help our players create characters for our campaign. I read your online policy and understand that character generators may be made only for personal use, so I am writing to ask for permission before sharing it with anyone.
+My name is [seu nome completo], and I play GURPS 4th Edition with a home group in Brazil. I built a small Windows app, "Leo's Forge", to help our players create characters for our campaign. I read your online policy and understand that character generators may be made only for personal use, so I am writing to ask for your permission to share it.
 
 About the app:
 
@@ -29,7 +29,7 @@ About the app:
 
 What I would like to do, in order of preference:
 
-1. Share a link with the players of my group only (about [número] people), on a page that is not listed or promoted anywhere.
+1. Share the installer privately with the players of my group only (about [número] people), with no public download page.
 2. If you allow it, publish it openly and free of charge for other Portuguese-speaking GURPS players.
 
 I am happy to change the notice text, remove any content you consider a problem, add links to your products, or take the app down at any time if you ask. Screenshots are attached.

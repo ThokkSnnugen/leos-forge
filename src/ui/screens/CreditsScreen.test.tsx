@@ -21,9 +21,17 @@ describe('Créditos', () => {
     window.location.hash = '#/creditos';
     render(<App />);
     const authorship = screen.getByRole('region', { name: 'Autoria' });
-    expect(authorship).toHaveTextContent('O Montador GURPS é um projeto de Leonam.');
+    expect(authorship).toHaveTextContent("O Leo's Forge é um projeto de Leonam.");
     expect(authorship).toHaveTextContent('© 2026 Leonam. Todos os direitos reservados.');
     expect(authorship).toHaveTextContent('não é aprovado pela Steve Jackson Games');
+  });
+
+  it('credita as fontes de letra embutidas no app', () => {
+    window.location.hash = '#/creditos';
+    render(<App />);
+    const fonts = screen.getByRole('region', { name: 'Fontes de letra' });
+    for (const name of ['Pixelify Sans', 'Inter', 'JetBrains Mono']) expect(fonts).toHaveTextContent(name);
+    expect(within(fonts).getByRole('link', { name: 'SIL Open Font License 1.1' })).toHaveAttribute('href', 'https://openfontlicense.org');
   });
 
   it('lista autores, licença e links de cada peça usada', () => {

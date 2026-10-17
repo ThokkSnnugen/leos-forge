@@ -1,8 +1,8 @@
-Montador GURPS
+Leo's Forge
 Copyright (c) 2026 Leonam. Todos os direitos reservados.
 
-O código-fonte, os textos, o design e a organização do Montador GURPS são
-obra original de Leonam. Nenhuma permissão de uso, cópia, modificação,
+O código-fonte, os textos, o design, o ícone e a organização do Leo's Forge
+são obra original de Leonam. Nenhuma permissão de uso, cópia, modificação,
 distribuição ou venda deste projeto, no todo ou em parte, é concedida sem
 autorização prévia e por escrito do autor.
 
@@ -19,24 +19,28 @@ originais, que prevalecem sobre o aviso acima no que se refere a eles:
   listados em src/data/avatar-credits.json e na tela Créditos do app. As
   versões recortadas e recoloridas dessas imagens seguem as mesmas licenças
   dos originais.
-- Bibliotecas listadas em package.json: cada uma segue a própria licença.
+- Fontes de letra Pixelify Sans, Inter e JetBrains Mono: SIL Open Font
+  License 1.1. O texto da licença vai junto com o app de desktop, na pasta
+  resources\licenses.
+- Electron e bibliotecas listadas em package.json: cada um segue a própria
+  licença.
 
 GURPS
 -----
 
 GURPS é marca registrada da Steve Jackson Games, e as regras de GURPS são
-protegidas por direitos autorais da Steve Jackson Games. O Montador GURPS é
-um projeto de fã, gratuito e não oficial: não tem vínculo com a Steve Jackson
+protegidas por direitos autorais da Steve Jackson Games. O Leo's Forge é um
+projeto de fã, gratuito e não oficial: não tem vínculo com a Steve Jackson
 Games e não é aprovado por ela.
 
 -------------------------------------------------------------------------------
 
 English
 
-Montador GURPS
+Leo's Forge
 Copyright (c) 2026 Leonam. All rights reserved.
 
-The source code, text, design and structure of Montador GURPS are the
+The source code, text, design, icon and structure of Leo's Forge are the
 original work of Leonam. No permission to use, copy, modify, distribute or
 sell this project, in whole or in part, is granted without the author's prior
 written consent.
@@ -46,8 +50,10 @@ public/assets/lpc/ comes from the Universal LPC Spritesheet Character
 Generator (Liberated Pixel Cup), each piece under its own license (CC0, CC-BY,
 CC-BY-SA or OGA-BY) as listed in src/data/avatar-credits.json and on the app's
 Credits screen; the cropped and recolored versions keep the original
-licenses. Libraries listed in package.json keep their own licenses.
+licenses. The Pixelify Sans, Inter and JetBrains Mono fonts are under the SIL
+Open Font License 1.1. Electron and the libraries listed in package.json keep
+their own licenses.
 
 GURPS is a registered trademark of Steve Jackson Games, and the GURPS rules
-are copyrighted by Steve Jackson Games. Montador GURPS is an unofficial, free
+are copyrighted by Steve Jackson Games. Leo's Forge is an unofficial, free
 fan project, not affiliated with or endorsed by Steve Jackson Games.

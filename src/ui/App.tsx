@@ -1,5 +1,5 @@
 import { useCharacters } from '../store/characters';
-import { AUTHOR, COPYRIGHT, GURPS_URL } from './about';
+import { APP_NAME, AUTHOR, COPYRIGHT, GURPS_URL } from './about';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { StorageBanner } from './components/StorageBanner';
 import { ThemeToggle } from './components/ThemeToggle';
@@ -29,7 +29,7 @@ export function App() {
     <div className="app">
       <header className="app-header">
         <a className="brand" href="#/">
-          Montador GURPS
+          {APP_NAME}
         </a>
         <nav className="app-nav" aria-label="Geral">
           <a href={toHash({ name: 'creditos' })}>Créditos</a>
@@ -44,7 +44,7 @@ export function App() {
       </main>
       <footer className="app-footer">
         <p>
-          Montador GURPS, criado por {AUTHOR}. {COPYRIGHT}
+          {APP_NAME}, criado por {AUTHOR}. {COPYRIGHT}
         </p>
         <p>
           <a href={GURPS_URL} target="_blank" rel="noreferrer">

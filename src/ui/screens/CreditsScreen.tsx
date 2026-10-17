@@ -1,10 +1,17 @@
 import { CREDITS } from '../../avatar/catalog';
 import { licenseUrl, lpcSourceUrl } from '../../avatar/licenses';
-import { AUTHOR, COPYRIGHT, GURPS_URL } from '../about';
+import { APP_NAME, AUTHOR, COPYRIGHT, GURPS_URL } from '../about';
 
 const LPC_URL = 'https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator';
 const CC_BY_SA_URL = 'https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br';
 const OGA_BY_URL = 'https://static.opengameart.org/OGA-BY-3.0.txt';
+const OFL_URL = 'https://openfontlicense.org';
+
+const FONTS = [
+  { name: 'Pixelify Sans', authors: 'The Pixelify Sans Project Authors', url: 'https://github.com/eifetx/Pixelify-Sans' },
+  { name: 'Inter', authors: 'The Inter Project Authors', url: 'https://github.com/rsms/inter' },
+  { name: 'JetBrains Mono', authors: 'The JetBrains Mono Project Authors', url: 'https://github.com/JetBrains/JetBrainsMono' },
+];
 
 export function CreditsScreen() {
   return (
@@ -13,8 +20,8 @@ export function CreditsScreen() {
       <section aria-labelledby="credits-authorship">
         <h3 id="credits-authorship">Autoria</h3>
         <p>
-          O Montador GURPS é um projeto de {AUTHOR}. {COPYRIGHT} A arte do avatar é de terceiros e segue as licenças
-          listadas abaixo.
+          O {APP_NAME} é um projeto de {AUTHOR}. {COPYRIGHT} A arte do avatar e as fontes de letra são de terceiros e
+          seguem as licenças listadas abaixo.
         </p>
         <p>
           <a href={GURPS_URL} target="_blank" rel="noreferrer">
@@ -23,6 +30,26 @@ export function CreditsScreen() {
           é marca registrada da Steve Jackson Games, e suas regras pertencem a ela. Este é um projeto de fã, não oficial:
           não tem vínculo com a Steve Jackson Games e não é aprovado pela Steve Jackson Games.
         </p>
+      </section>
+      <section aria-labelledby="credits-fonts">
+        <h3 id="credits-fonts">Fontes de letra</h3>
+        <p>
+          As fontes vêm junto com o app e são usadas sob a{' '}
+          <a href={OFL_URL} target="_blank" rel="noreferrer">
+            SIL Open Font License 1.1
+          </a>
+          .
+        </p>
+        <ul>
+          {FONTS.map((font) => (
+            <li key={font.name}>
+              <a href={font.url} target="_blank" rel="noreferrer">
+                {font.name}
+              </a>
+              , © {font.authors}
+            </li>
+          ))}
+        </ul>
       </section>
       <h3>Arte do avatar</h3>
       <p>

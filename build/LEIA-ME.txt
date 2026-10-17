@@ -1,0 +1,37 @@
+Leo's Forge - forja de personagens para GURPS 4ª edição
+Criado por Leonam. © 2026 Leonam. Todos os direitos reservados.
+
+
+COMO INSTALAR
+
+1. Extraia este arquivo .rar (botão direito > Extrair tudo, ou "Extrair aqui" no WinRAR).
+2. Dê dois cliques em LeosForge-Setup.exe.
+3. Se aparecer "O Windows protegeu o computador", clique em "Mais informações" e depois em
+   "Executar assim mesmo". O aviso aparece porque o instalador não tem assinatura digital
+   paga. O app não usa internet e não pede permissão de administrador.
+4. Siga o instalador. No fim, o Leo's Forge fica no Menu Iniciar e na área de trabalho.
+
+
+ONDE FICAM OS PERSONAGENS
+
+Os personagens ficam salvos no seu computador, dentro do app.
+Para guardar uma cópia ou mandar um personagem ao mestre, clique em "Exportar" no cartão do
+personagem. O app gera um arquivo .gurps.json.
+Para abrir o arquivo de outra pessoa, use "Importar arquivo" na tela inicial.
+Desinstalar o app não apaga os personagens. Mesmo assim, exporte uma cópia de vez em quando.
+
+
+COMO DESINSTALAR
+
+Configurações do Windows > Aplicativos > Aplicativos instalados > Leo's Forge > Desinstalar.
+
+
+AVISOS
+
+GURPS é marca registrada da Steve Jackson Games. O Leo's Forge é um projeto de fã, gratuito e
+não oficial, sem vínculo com a Steve Jackson Games e não aprovado por ela. Não venda nem
+republique este app.
+
+A arte do avatar vem do projeto Liberated Pixel Cup, e as fontes de letra usam a SIL Open
+Font License 1.1. Os autores e as licenças estão na tela Créditos do app e na pasta de
+instalação, em resources\licenses.

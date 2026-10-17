@@ -5,9 +5,11 @@
 
 node_modules/
 dist/
+release/
 coverage/
 playwright-report/
 test-results/
 .vite/
 .cache/
 spikes-out/
+/build/license.txt

@@ -1,6 +1,6 @@
-# Montador GURPS
+# Leo's Forge
 
-Montador de personagens para GURPS 4ª edição, feito para a mesa com as regras de casa "Combate Lite". O jogador monta o personagem em etapas, com custos calculados na hora, dicas do assistente (Bram), sugestões por estilo de personagem e um avatar em pixel art que segue a aparência e a altura escolhidas.
+Forja de personagens para GURPS 4ª edição, feita para a mesa com as regras de casa "Combate Lite". O jogador monta o personagem em etapas, com custos calculados na hora, dicas do assistente (Bram), sugestões por estilo de personagem e um avatar em pixel art que segue a aparência e a altura escolhidas. Roda como app de desktop no Windows e também no navegador.
 
 **Autor:** Leonam. © 2026 Leonam. Todos os direitos reservados (veja [LICENSE](LICENSE)).
 
@@ -12,6 +12,7 @@ Montador de personagens para GURPS 4ª edição, feito para a mesa com as regras
 - Avatar montado com a arte do Liberated Pixel Cup, com cores e palco de altura.
 - Ficha própria para imprimir ou salvar em PDF.
 - Backup e troca de personagens por arquivo `.gurps.json` (exportar e importar).
+- Funciona sem internet: fontes e imagens vão junto com o app.
 
 ## Rodar no computador
 
@@ -29,21 +30,28 @@ O app abre em `http://localhost:5173`.
 | `npm test` | Roda todos os testes |
 | `npm run typecheck` | Confere os tipos do app e dos scripts |
 | `npm run build` | Gera o site pronto na pasta `dist/` |
-| `npm run preview` | Serve a pasta `dist/` para conferir o build |
+| `npm run desktop` | Gera o build e abre o app de desktop (Electron) |
+| `npm run dist:win` | Gera o instalador do Windows em `release/` |
+| `npm run icon` | Regera o ícone do app (`build/icon.png`) |
 | `npm run lpc` | Regera a arte do avatar a partir de uma cópia local do repositório do LPC em `.cache/lpc-repo` |
+
+## App de desktop (Windows)
+
+`npm run dist:win` gera `release/LeosForge-Setup-<versão>.exe`: um instalador por usuário, sem pedir administrador, que cria atalhos no Menu Iniciar e na área de trabalho e mostra a licença antes de instalar. O app abre o build de `dist/` pelo protocolo interno `app://forge`, sem servidor e sem internet.
+
+Para mandar aos amigos, junte o instalador e `build/LEIA-ME.txt` num arquivo `.rar`. O LEIA-ME explica a instalação, o aviso do Windows SmartScreen (o instalador não tem assinatura digital) e como exportar e importar personagens.
 
 ## Onde ficam os personagens
 
-Cada pessoa salva os personagens no próprio navegador. Nada vai para um servidor. Para mandar um personagem ao mestre ou guardar uma cópia, use "Exportar backup" e envie o arquivo `.gurps.json`. Limpar os dados do navegador ou trocar de navegador apaga os personagens que não tiverem backup.
+No app de desktop, os personagens ficam salvos no computador, na pasta de dados do app (`%APPDATA%\Leo's Forge`). No navegador, ficam no próprio navegador. Nada vai para um servidor. Para mandar um personagem ao mestre ou guardar uma cópia, use "Exportar" e envie o arquivo `.gurps.json`. Personagens criados no navegador passam para o app de desktop por "Exportar" e "Importar arquivo".
 
-## Publicação
+## Distribuição e GURPS
 
-O build é um site estático: a pasta `dist/` funciona em qualquer hospedagem de arquivos (Netlify, Cloudflare Pages, GitHub Pages), em qualquer endereço, porque o app usa caminhos relativos e rotas com `#`.
-
-**Antes de publicar, leia isto.** A política online da Steve Jackson Games (atualizada em 12/08/2026, https://www.sjgames.com/general/online_policy.html) diz que geradores de personagem e outros auxílios de jogo podem ser feitos "only for yourself", sem distribuição. Por isso o projeto não deve ser publicado em endereço aberto sem autorização por escrito da Steve Jackson Games. O rascunho do pedido de autorização está em [docs/pedido-licenca-sjg.md](docs/pedido-licenca-sjg.md).
+A política online da Steve Jackson Games (atualizada em 12/08/2026, https://www.sjgames.com/general/online_policy.html) diz que geradores de personagem e outros auxílios de jogo podem ser feitos "only for yourself". O app é compartilhado só com os jogadores da mesa, de graça, sem publicação aberta. O rascunho de um pedido de autorização para distribuir mais amplamente está em [docs/pedido-licenca-sjg.md](docs/pedido-licenca-sjg.md).
 
 ## Licença e créditos
 
-- Código, textos e design: © 2026 Leonam, todos os direitos reservados. Detalhes em [LICENSE](LICENSE).
+- Código, textos, design e ícone: © 2026 Leonam, todos os direitos reservados. Detalhes em [LICENSE](LICENSE).
 - Arte do avatar: Universal LPC Spritesheet Character Generator (Liberated Pixel Cup), com autores e licença de cada peça em `src/data/avatar-credits.json` e na tela Créditos do app.
+- Fontes de letra: Pixelify Sans, Inter e JetBrains Mono, sob a SIL Open Font License 1.1.
 - GURPS é marca registrada da Steve Jackson Games. Este é um projeto de fã, não oficial, sem vínculo com a Steve Jackson Games e não aprovado por ela.

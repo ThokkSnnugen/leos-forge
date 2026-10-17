@@ -66,7 +66,7 @@ export function HomeScreen() {
       <header className="home-head">
         <div>
           <h2>Seus personagens</h2>
-          <p className="hint">Tudo fica salvo neste navegador. Exporte o arquivo .json para guardar ou mandar ao mestre.</p>
+          <p className="hint">Tudo fica salvo neste computador. Exporte o arquivo .json para guardar ou mandar ao mestre.</p>
         </div>
         <div className="toolbar">
           <button type="button" className="btn btn-primary" onClick={onNew}>
