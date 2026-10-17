@@ -2,10 +2,20 @@ Leo's Forge - forja de personagens para GURPS 4ª edição
 Criado por Leonam. © 2026 Leonam. Todos os direitos reservados.
 
 
+NOVIDADES DA VERSÃO 0.2.0
+
+- Corpo masculino ou feminino, e 14 cabeças prontas femininas novas (8 humanas e 6 anãs).
+- Vestidos, saias, blusas, espartilho, túnica e manto.
+- Chapéus de mago, de bruxa, de estrelas e de lua, cartola, tiara, coroa, capuz e outros.
+- Capas, acessórios (colar, brincos, óculos, tapa-olho, cachecol) e mais calçados.
+- Cor própria para o calçado, o chapéu e a capa, e seis cores novas de roupa.
+- Quem já tem a versão 0.1.0 pode instalar por cima: os personagens continuam lá.
+
+
 COMO INSTALAR
 
 1. Extraia este arquivo .rar (botão direito > Extrair tudo, ou "Extrair aqui" no WinRAR).
-2. Dê dois cliques em LeosForge-Setup.exe.
+2. Dê dois cliques no instalador LeosForge-Setup (o arquivo .exe).
 3. Se aparecer "O Windows protegeu o computador", clique em "Mais informações" e depois em
    "Executar assim mesmo". O aviso aparece porque o instalador não tem assinatura digital
    paga. O app não usa internet e não pede permissão de administrador.
