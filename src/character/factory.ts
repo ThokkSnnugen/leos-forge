@@ -1,7 +1,15 @@
 import type { Character } from './types';
 
 /** Cores do avatar de um personagem novo (variantes das paletas ulpc do LPC). */
-export const DEFAULT_AVATAR_COLORS = { skinTone: 'light', hairColor: 'dark_brown', clothColor: 'tan', legsColor: 'brown' } as const;
+export const DEFAULT_AVATAR_COLORS = {
+  skinTone: 'light',
+  hairColor: 'dark_brown',
+  clothColor: 'tan',
+  legsColor: 'brown',
+  feetColor: 'leather',
+  hatColor: 'black',
+  capeColor: 'maroon',
+} as const;
 
 export function newId(): string {
   if (typeof globalThis.crypto?.randomUUID === 'function') return globalThis.crypto.randomUUID();
@@ -42,7 +50,7 @@ export function createCharacter(): Character {
     skills: [],
     customSkills: [],
     equipment: { weaponIds: [], armorId: 'nenhuma', shieldId: 'nenhum', parryOverrides: {} },
-    avatar: { presetId: null, layers: {}, ...DEFAULT_AVATAR_COLORS },
+    avatar: { presetId: null, layers: {}, bodyShape: 'masculino', ...DEFAULT_AVATAR_COLORS },
     play: {
       hpCurrent: null,
       fpCurrent: null,

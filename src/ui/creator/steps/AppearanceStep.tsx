@@ -1,5 +1,5 @@
 import { useId, useState, type KeyboardEvent } from 'react';
-import { ColorControl, FineTune, PresetGrid } from '../../avatar/AvatarControls';
+import { BodyShapeControl, FineTune, OutfitColors, PresetGrid } from '../../avatar/AvatarControls';
 import { HeightStage } from '../../avatar/HeightStage';
 import { numberOrNull } from '../../format';
 import { StepHeader } from '../StepHeader';
@@ -30,11 +30,12 @@ export function AppearanceStep({ character, update }: StepProps) {
     <section className="step">
       <StepHeader
         title="Aparência"
-        hint="Escolha uma cabeça pronta ou ajuste peça por peça. Armadura, arma e escudo do Equipamento aparecem sozinhos no boneco."
+        hint="Escolha o corpo e uma cabeça pronta, ou ajuste peça por peça: roupas, vestidos, chapéus, capa e acessório. Armadura, arma e escudo do Equipamento aparecem sozinhos no boneco."
       />
       <div className="appearance">
         <HeightStage source={character} heightCm={identity.heightCm} name={identity.name} />
         <div className="appearance-controls">
+          <BodyShapeControl character={character} update={update} />
           <div className="tabs" role="tablist" aria-label="Modo de escolha">
             {TABS.map((t) => (
               <button
@@ -59,9 +60,7 @@ export function AppearanceStep({ character, update }: StepProps) {
               <FineTune character={character} update={update} />
             )}
           </div>
-          <ColorControl character={character} update={update} channel="skin" />
-          <ColorControl character={character} update={update} channel="cloth" />
-          <ColorControl character={character} update={update} channel="legs" />
+          <OutfitColors character={character} update={update} />
         </div>
       </div>
       <div className="form-grid">

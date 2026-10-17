@@ -1,4 +1,4 @@
-import type { AvatarSlot, Character } from '../character/types';
+import type { AvatarSlot, BodyShape, Character } from '../character/types';
 import { DEFAULT_AVATAR_COLORS } from '../character/factory';
 import {
   ARMOR_PARTS,
@@ -14,7 +14,7 @@ import {
 } from '../data/avatar';
 import type { RaceId } from '../data/types';
 import { PALETTES, SPRITES } from './catalog';
-import type { BodyType, ColorChannel, ColorRole, PaletteIndex, SpriteIndex, SpriteRecolor } from './types';
+import type { BodyType, ColorChannel, ColorRole, PaletteIndex, SpriteIndex, SpriteLayer, SpriteRecolor } from './types';
 
 /** O que o desenho precisa saber do personagem. */
 export interface AvatarSource {
@@ -43,16 +43,24 @@ export const SLOT_ORDER: readonly AvatarSlot[] = [
   'pes',
   'tronco',
   'armadura',
+  'capa',
   'cabeca',
   'barba',
   'cabelo',
   'elmo',
+  'acessorio',
   'escudo',
   'arma',
 ];
 
-export function bodyTypeFor(raceId: RaceId): BodyType {
+/** Corpo LPC do boneco: o feminino é o mesmo em qualquer raça; o masculino depende da raça. */
+export function bodyTypeFor(raceId: RaceId, shape: BodyShape = 'masculino'): BodyType {
+  if (shape === 'feminino') return 'female';
   return RACE_BODY[raceId] ?? 'male';
+}
+
+export function sourceBody(source: Pick<AvatarSource, 'raceId' | 'avatar'>): BodyType {
+  return bodyTypeFor(source.raceId, source.avatar.bodyShape);
 }
 
 export function findPreset(id: string | null): AvatarPreset | undefined {
@@ -69,9 +77,13 @@ export interface SelectedPart {
   partId: string;
 }
 
-/** Peças do boneco, na ordem de SLOT_ORDER, já sem `nenhum` e sem ids que não existem no índice. */
+/**
+ * Peças do boneco, na ordem de SLOT_ORDER, já sem `nenhum` e sem ids que não existem no índice
+ * ou que o LPC não desenha no corpo do boneco (vestido em corpo masculino volta para a camisa).
+ */
 export function selectedParts(source: AvatarSource, sprites: SpriteIndex = SPRITES): SelectedPart[] {
-  const known = new Set(sprites.parts.map((p) => p.id));
+  const body = sourceBody(source);
+  const known = new Set(sprites.parts.filter((p) => p.layers[body]).map((p) => p.id));
   const usable = (id: string | null | undefined): id is string => typeof id === 'string' && id !== NO_PART && known.has(id);
   const preset = activePreset(source);
   // Escolha do ajuste fino; `nenhum` tira a peça; id que não existe mais volta para o padrão.
@@ -89,10 +101,12 @@ export function selectedParts(source: AvatarSource, sprites: SpriteIndex = SPRIT
     pes: [look('pes', DEFAULT_OUTFIT.pes)],
     tronco: [look('tronco', DEFAULT_OUTFIT.tronco)],
     armadura: own(ARMOR_PARTS, source.equipment.armorId) ?? [],
+    capa: [look('capa', undefined)],
     cabeca: [look('cabeca', preset?.cabeca) ?? 'cabeca-homem'],
     barba: [look('barba', preset?.barba)],
     cabelo: [look('cabelo', preset?.cabelo)],
     elmo: [look('elmo', undefined)],
+    acessorio: [look('acessorio', undefined)],
     escudo: [own(SHIELD_PARTS, source.equipment.shieldId)],
     arma: [weapon],
   };
@@ -121,13 +135,21 @@ function mappingFor(recolor: SpriteRecolor, source: AvatarSource, palettes: Pale
   return { source: from, target: to };
 }
 
+/** Arquivo de uma camada em cores prontas: o da cor escolhida, o da cor padrão ou o reserva. */
+function layerFile(sprite: SpriteLayer, source: AvatarSource): string {
+  if (!sprite.colors) return sprite.file;
+  const { channel, files } = sprite.colors;
+  const own = (color: string) => (Object.hasOwn(files, color) ? files[color] : undefined);
+  return own(colorVariant(source, channel)) ?? own(DEFAULT_AVATAR_COLORS[COLOR_FIELD[channel]]) ?? sprite.file;
+}
+
 /** Camadas do boneco em ordem de desenho (de trás para a frente). Nunca lança exceção. */
 export function composeAvatar(
   source: AvatarSource,
   sprites: SpriteIndex = SPRITES,
   palettes: PaletteIndex = PALETTES,
 ): ComposedLayer[] {
-  const body = bodyTypeFor(source.raceId);
+  const body = sourceBody(source);
   const layers: ComposedLayer[] = [];
   for (const { slot, partId } of selectedParts(source, sprites)) {
     const part = sprites.parts.find((p) => p.id === partId);
@@ -135,9 +157,25 @@ export function composeAvatar(
       const recolor = sprite.recolor
         .map((r) => mappingFor(r, source, palettes))
         .filter((m): m is ColorMapping => m !== null);
-      layers.push({ partId, slot, file: sprite.file, z: sprite.z, recolor });
+      layers.push({ partId, slot, file: layerFile(sprite, source), z: sprite.z, recolor });
     }
   }
   // sort é estável: empates de z mantêm a ordem de SLOT_ORDER.
   return layers.sort((a, b) => a.z - b.z);
+}
+
+const CHANNEL_ORDER: readonly ColorChannel[] = ['skin', 'hair', 'cloth', 'legs', 'feet', 'hat', 'cape'];
+
+/** Cores que as peças do boneco usam agora (para a Aparência mostrar só essas). */
+export function colorChannelsInUse(source: AvatarSource, sprites: SpriteIndex = SPRITES): ColorChannel[] {
+  const body = sourceBody(source);
+  const used = new Set<ColorRole>();
+  for (const { partId } of selectedParts(source, sprites)) {
+    const part = sprites.parts.find((p) => p.id === partId);
+    for (const sprite of part?.layers[body] ?? []) {
+      for (const r of sprite.recolor) used.add(r.role);
+      if (sprite.colors) used.add(sprite.colors.channel);
+    }
+  }
+  return CHANNEL_ORDER.filter((channel) => used.has(channel));
 }

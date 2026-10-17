@@ -51,12 +51,16 @@ export type AvatarSlot =
   | 'pes'
   | 'tronco'
   | 'armadura'
+  | 'capa'
   | 'cabeca'
   | 'barba'
   | 'cabelo'
   | 'elmo'
+  | 'acessorio'
   | 'escudo'
   | 'arma';
+
+export type BodyShape = 'masculino' | 'feminino';
 
 export interface Character {
   schemaVersion: 1;
@@ -98,11 +102,16 @@ export interface Character {
     presetId: string | null;
     /** Peças trocadas no ajuste fino; valem mais que a cabeça pronta. `nenhum` tira a peça. */
     layers: Partial<Record<AvatarSlot, string>>;
-    /** Variantes das paletas do LPC: pele (body), cabelo e barba (hair), camisa e calça (cloth). */
+    /** Corpo do boneco; o Anão masculino usa o corpo largo. */
+    bodyShape: BodyShape;
+    /** Variantes das paletas do LPC: pele (body), cabelo e barba (hair), roupas, calçado, chapéu e capa (cloth). */
     skinTone: string;
     hairColor: string;
     clothColor: string;
     legsColor: string;
+    feetColor: string;
+    hatColor: string;
+    capeColor: string;
   };
   play: {
     hpCurrent: number | null;

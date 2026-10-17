@@ -1,15 +1,21 @@
 import type { BodyType, ColorChannel, PaletteMaterial } from '../avatar/types';
-import type { AvatarSlot } from '../character/types';
+import type { AvatarSlot, BodyShape } from '../character/types';
 import type { RaceId } from './types';
 
 /** Valor de peça que tira a peça (careca, sem barba, sem camisa...). */
 export const NO_PART = 'nenhum';
 
 /**
- * Corpo LPC de cada raça. O Anão usa `muscular` (mais largo); camisas e armaduras,
+ * Corpo LPC masculino de cada raça. O Anão usa `muscular` (mais largo); camisas e armaduras,
  * que o LPC não desenha para esse corpo, vêm do corpo `male` (ver scripts/lpc/manifest.ts).
+ * O corpo feminino é o `female` do LPC em qualquer raça: o LPC não tem um feminino largo.
  */
 export const RACE_BODY: Record<RaceId, BodyType> = { humano: 'male', anao: 'muscular' };
+
+export const BODY_SHAPES: { id: BodyShape; label: string }[] = [
+  { id: 'masculino', label: 'Masculino' },
+  { id: 'feminino', label: 'Feminino' },
+];
 
 export interface AvatarPreset {
   id: string;
@@ -19,6 +25,8 @@ export interface AvatarPreset {
   cabelo: string;
   barba: string;
   hairColor: string;
+  /** Corpo que a cabeça pronta escolhe junto. */
+  body: BodyShape;
 }
 
 function preset(
@@ -29,14 +37,16 @@ function preset(
   cabelo: string,
   barba: string,
   hairColor: string,
+  body: BodyShape = 'masculino',
 ): AvatarPreset {
-  return { id, label, races, cabeca, cabelo, barba, hairColor };
+  return { id, label, races, cabeca, cabelo, barba, hairColor, body };
 }
 
 const H: RaceId[] = ['humano'];
 const A: RaceId[] = ['anao'];
+const F: BodyShape = 'feminino';
 
-/** Cabeças prontas: 24 para Humano e 12 com barba para Anão. */
+/** Cabeças prontas: 32 para Humano (16 de corpo feminino) e 18 para Anão (6 de corpo feminino). */
 export const AVATAR_PRESETS: AvatarPreset[] = [
   preset('h01', 'Jovem de cabelo liso', H, 'cabeca-homem', 'cabelo-liso', NO_PART, 'dark_brown'),
   preset('h02', 'Mercenário de barba', H, 'cabeca-homem', 'cabelo-raspado', 'barba-cheia', 'black'),
@@ -54,14 +64,22 @@ export const AVATAR_PRESETS: AvatarPreset[] = [
   preset('h14', 'Monge', H, 'cabeca-homem', 'cabelo-raspado', NO_PART, 'black'),
   preset('h15', 'Bardo', H, 'cabeca-homem', 'cabelo-ondulado', 'bigode-frances', 'light_brown'),
   preset('h16', 'Guerreiro de dreads', H, 'cabeca-homem', 'cabelo-dreads', 'barba-media', 'black'),
-  preset('h17', 'Caçadora', H, 'cabeca-mulher', 'cabelo-rabo', NO_PART, 'dark_brown'),
-  preset('h18', 'Dama nobre', H, 'cabeca-mulher', 'cabelo-coque', NO_PART, 'blonde'),
-  preset('h19', 'Ruiva', H, 'cabeca-mulher', 'cabelo-cacheado-longo', NO_PART, 'red'),
-  preset('h20', 'Guerreira de trança', H, 'cabeca-mulher', 'cabelo-tranca', NO_PART, 'black'),
-  preset('h21', 'Curandeira', H, 'cabeca-mulher-velha', 'cabelo-coque', NO_PART, 'gray'),
-  preset('h22', 'Ladina', H, 'cabeca-mulher-jovem', 'cabelo-joaozinho', NO_PART, 'raven'),
-  preset('h23', 'Viajante', H, 'cabeca-mulher', 'cabelo-afro', NO_PART, 'black'),
-  preset('h24', 'Mística', H, 'cabeca-mulher', 'cabelo-muito-longo', NO_PART, 'platinum'),
+  preset('h17', 'Caçadora', H, 'cabeca-mulher', 'cabelo-rabo', NO_PART, 'dark_brown', F),
+  preset('h18', 'Dama nobre', H, 'cabeca-mulher', 'cabelo-coque', NO_PART, 'blonde', F),
+  preset('h19', 'Ruiva', H, 'cabeca-mulher', 'cabelo-cacheado-longo', NO_PART, 'red', F),
+  preset('h20', 'Guerreira de trança', H, 'cabeca-mulher', 'cabelo-tranca', NO_PART, 'black', F),
+  preset('h21', 'Curandeira', H, 'cabeca-mulher-velha', 'cabelo-coque', NO_PART, 'gray', F),
+  preset('h22', 'Ladina', H, 'cabeca-mulher-jovem', 'cabelo-joaozinho', NO_PART, 'raven', F),
+  preset('h23', 'Viajante', H, 'cabeca-mulher', 'cabelo-afro', NO_PART, 'black', F),
+  preset('h24', 'Mística', H, 'cabeca-mulher', 'cabelo-muito-longo', NO_PART, 'platinum', F),
+  preset('h25', 'Bruxa da floresta', H, 'cabeca-mulher-velha', 'cabelo-solto', NO_PART, 'gray', F),
+  preset('h26', 'Princesa', H, 'cabeca-mulher-jovem', 'cabelo-longo', NO_PART, 'blonde', F),
+  preset('h27', 'Camponesa', H, 'cabeca-mulher', 'cabelo-chanel', NO_PART, 'chestnut', F),
+  preset('h28', 'Barda', H, 'cabeca-mulher', 'cabelo-ondulado', NO_PART, 'ginger', F),
+  preset('h29', 'Pirata', H, 'cabeca-mulher', 'cabelo-desgrenhado', NO_PART, 'black', F),
+  preset('h30', 'Sacerdotisa', H, 'cabeca-mulher', 'cabelo-liso', NO_PART, 'white', F),
+  preset('h31', 'Aventureira', H, 'cabeca-mulher-jovem', 'cabelo-rabo', NO_PART, 'sandy', F),
+  preset('h32', 'Matrona', H, 'cabeca-mulher-velha', 'cabelo-cacheado-curto', NO_PART, 'ash', F),
   preset('a01', 'Ferreiro', A, 'cabeca-homem', 'cabelo-raspado', 'barba-cheia', 'chestnut'),
   preset('a02', 'Ancião', A, 'cabeca-homem-velho', 'cabelo-calvo', 'barba-longa', 'white'),
   preset('a03', 'Guerreiro ruivo', A, 'cabeca-homem', 'cabelo-desgrenhado', 'barba-longa', 'ginger'),
@@ -74,6 +92,12 @@ export const AVATAR_PRESETS: AvatarPreset[] = [
   preset('a10', 'Guarda da montanha', A, 'cabeca-homem', 'cabelo-tranca', 'barba-longa', 'sandy'),
   preset('a11', 'Batedor', A, 'cabeca-homem-jovem', 'cabelo-desarrumado', 'barba-aparada', 'chestnut'),
   preset('a12', 'Rei da montanha', A, 'cabeca-homem-velho', 'cabelo-muito-longo', 'barba-longa', 'platinum'),
+  preset('a13', 'Ferreira', A, 'cabeca-mulher', 'cabelo-tranca', NO_PART, 'ginger', F),
+  preset('a14', 'Guardiã das tranças', A, 'cabeca-mulher', 'cabelo-muito-longo', NO_PART, 'chestnut', F),
+  preset('a15', 'Matriarca', A, 'cabeca-mulher-velha', 'cabelo-coque', NO_PART, 'white', F),
+  preset('a16', 'Anã barbuda', A, 'cabeca-mulher', 'cabelo-tranca', 'barba-aparada', 'red', F),
+  preset('a17', 'Mineradora', A, 'cabeca-mulher', 'cabelo-rabo', NO_PART, 'black', F),
+  preset('a18', 'Cervejeira', A, 'cabeca-mulher-jovem', 'cabelo-cacheado-longo', NO_PART, 'gold', F),
 ];
 
 /** Cabeça pronta usada enquanto o jogador não escolhe nenhuma. */
@@ -137,14 +161,20 @@ const CLOTH_CHOICES: ColorChoice[] = [
   { id: 'white', label: 'Branco' },
   { id: 'tan', label: 'Bege' },
   { id: 'yellow', label: 'Amarelo' },
+  { id: 'orange', label: 'Laranja' },
   { id: 'leather', label: 'Couro' },
   { id: 'brown', label: 'Marrom' },
   { id: 'walnut', label: 'Nogueira' },
   { id: 'maroon', label: 'Vinho' },
   { id: 'red', label: 'Vermelho' },
+  { id: 'rose', label: 'Rosé' },
+  { id: 'pink', label: 'Rosa' },
+  { id: 'lavender', label: 'Lavanda' },
   { id: 'purple', label: 'Roxo' },
   { id: 'blue', label: 'Azul' },
   { id: 'navy', label: 'Marinho' },
+  { id: 'sky', label: 'Celeste' },
+  { id: 'bluegray', label: 'Azul-acinzentado' },
   { id: 'teal', label: 'Petróleo' },
   { id: 'forest', label: 'Floresta' },
   { id: 'green', label: 'Verde' },
@@ -183,6 +213,9 @@ export const COLOR_CHOICES: Record<ColorChannel, ColorChoice[]> = {
   ],
   cloth: CLOTH_CHOICES,
   legs: CLOTH_CHOICES,
+  feet: CLOTH_CHOICES,
+  hat: CLOTH_CHOICES,
+  cape: CLOTH_CHOICES,
 };
 
 /** Campo de `Character.avatar` que guarda cada cor. */
@@ -191,6 +224,9 @@ export const COLOR_FIELD = {
   hair: 'hairColor',
   cloth: 'clothColor',
   legs: 'legsColor',
+  feet: 'feetColor',
+  hat: 'hatColor',
+  cape: 'capeColor',
 } as const satisfies Record<ColorChannel, string>;
 
 /** Paleta do LPC usada por cada cor escolhida. */
@@ -199,13 +235,19 @@ export const CHANNEL_MATERIAL = {
   hair: 'hair',
   cloth: 'cloth',
   legs: 'cloth',
+  feet: 'cloth',
+  hat: 'cloth',
+  cape: 'cloth',
 } as const satisfies Record<ColorChannel, PaletteMaterial>;
 
 export const COLOR_LABEL: Record<ColorChannel, string> = {
   skin: 'Pele',
   hair: 'Cabelo e barba',
-  cloth: 'Cor da camisa',
-  legs: 'Cor da calça',
+  cloth: 'Cor da roupa de cima',
+  legs: 'Cor da roupa de baixo',
+  feet: 'Cor do calçado',
+  hat: 'Cor do chapéu',
+  cape: 'Cor da capa',
 };
 
 /** Peças que o ajuste fino deixa trocar, na ordem da tela. */
@@ -213,8 +255,10 @@ export const FINE_TUNE_SLOTS: { slot: AvatarSlot; label: string; noneLabel: stri
   { slot: 'cabeca', label: 'Rosto', noneLabel: null },
   { slot: 'cabelo', label: 'Cabelo', noneLabel: 'Careca' },
   { slot: 'barba', label: 'Barba', noneLabel: 'Sem barba' },
-  { slot: 'elmo', label: 'Elmo', noneLabel: 'Sem elmo' },
-  { slot: 'tronco', label: 'Camisa', noneLabel: 'Sem camisa' },
-  { slot: 'pernas', label: 'Calça', noneLabel: null },
+  { slot: 'elmo', label: 'Chapéu ou elmo', noneLabel: 'Nada na cabeça' },
+  { slot: 'tronco', label: 'Roupa de cima', noneLabel: 'Sem camisa' },
+  { slot: 'pernas', label: 'Roupa de baixo', noneLabel: null },
   { slot: 'pes', label: 'Calçado', noneLabel: 'Descalço' },
+  { slot: 'capa', label: 'Capa', noneLabel: 'Sem capa' },
+  { slot: 'acessorio', label: 'Acessório', noneLabel: 'Sem acessório' },
 ];

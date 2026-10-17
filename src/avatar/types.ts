@@ -1,13 +1,13 @@
 import type { AvatarSlot } from '../character/types';
 
 /** Tipos de corpo do LPC que o app usa. */
-export type BodyType = 'male' | 'muscular' | 'teen';
+export type BodyType = 'male' | 'muscular' | 'teen' | 'female';
 
 /** Materiais de paleta do LPC (pasta `palette_definitions/<material>`). */
 export type PaletteMaterial = 'body' | 'hair' | 'cloth' | 'metal' | 'wood' | 'eye';
 
 /** Cor que o jogador escolhe na Aparência. */
-export type ColorChannel = 'skin' | 'hair' | 'cloth' | 'legs';
+export type ColorChannel = 'skin' | 'hair' | 'cloth' | 'legs' | 'feet' | 'hat' | 'cape';
 
 /** De onde vem a cor-alvo de uma troca de paleta: uma escolha do jogador ou uma variante fixa. */
 export type ColorRole = ColorChannel | `fixed:${string}`;
@@ -25,6 +25,11 @@ export interface SpriteLayer {
   /** Ordem de desenho do LPC (`zPos`): menor fica atrás. */
   z: number;
   recolor: SpriteRecolor[];
+  /**
+   * Peças que o LPC desenha em várias cores prontas (vestidos, chapéus): um arquivo por cor.
+   * A cor escolhida no canal decide o arquivo; `file` fica como reserva.
+   */
+  colors?: { channel: ColorChannel; files: Record<string, string> };
 }
 
 export interface AvatarPartData {

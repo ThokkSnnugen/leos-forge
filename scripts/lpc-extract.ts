@@ -15,6 +15,7 @@ import type {
   AvatarCredit,
   AvatarPartData,
   BodyType,
+  ColorChannel,
   FigureMetrics,
   PaletteIndex,
   PaletteMaterial,
@@ -37,6 +38,7 @@ import {
   type CreditDef,
   type SheetDefinition,
 } from './lpc/lib.ts';
+import { COLOR_CHOICES } from '../src/data/avatar.ts';
 import { BODY_CHAINS, BODY_TYPES, DEFAULT_ROLES, MATERIALS, METRICS_PARTS, PARTS } from './lpc/manifest.ts';
 
 const REPO = process.env.LPC_REPO ?? '.cache/lpc-repo';
@@ -68,6 +70,8 @@ interface PlannedLayer {
   spritePath: string;
   z: number;
   recolor: SpriteRecolor[];
+  /** Peças em cores prontas: canal da cor e cor → imagem. */
+  colors?: { channel: ColorChannel; paths: Record<string, string> };
 }
 
 const tracked = new Set(
@@ -95,6 +99,26 @@ for (const part of PARTS) {
       const role = part.tint?.[material] ?? DEFAULT_ROLES[material];
       if (role) recolor.push({ material, base: r.base ?? paletteBase.get(material)!, role });
     }
+    // Registra a imagem para baixar, recortar e creditar. Falso quando ela não pode ser usada.
+    const register = (spritePath: string, body: BodyType): boolean => {
+      if (!tracked.has(spritePath)) {
+        warnings.push(`${part.id} (${body}): ${spritePath} não existe no LPC`);
+        return false;
+      }
+      const credit = pickCredit(def.credits ?? [], spritePath);
+      if (!credit) {
+        errors.push(`${part.id}: sem crédito para ${spritePath}`);
+        return false;
+      }
+      if (acceptedLicenses(credit.licenses).length === 0) {
+        errors.push(`${part.id}: ${spritePath} só tem licenças não aceitas (${credit.licenses.join(', ')})`);
+        return false;
+      }
+      const use = creditUses.get(spritePath) ?? { credit, labels: new Set<string>() };
+      use.labels.add(part.label);
+      creditUses.set(spritePath, use);
+      return true;
+    };
     for (const body of BODY_TYPES) {
       for (const layer of listLayers(def)) {
         const resolved = resolveBasePath(layer, BODY_CHAINS[body]);
@@ -106,23 +130,17 @@ for (const part of PARTS) {
           errors.push(`${part.id}: ${(error as Error).message}`);
           continue;
         }
-        if (!tracked.has(spritePath)) {
-          warnings.push(`${part.id} (${body}): ${spritePath} não existe no LPC`);
-          continue;
+        if (!register(spritePath, body)) continue;
+        const planned: PlannedLayer = { spritePath, z: layer.zPos, recolor };
+        if (source.colors) {
+          planned.colors = { channel: source.colors, paths: {} };
+          for (const choice of COLOR_CHOICES[source.colors]) {
+            if (!def.variants?.includes(choice.id)) continue;
+            const colorPath = walkSpritePath(resolved.basePath, def, choice.id);
+            if (tracked.has(colorPath) && register(colorPath, body)) planned.colors.paths[choice.id] = colorPath;
+          }
         }
-        const credit = pickCredit(def.credits ?? [], spritePath);
-        if (!credit) {
-          errors.push(`${part.id}: sem crédito para ${spritePath}`);
-          continue;
-        }
-        if (acceptedLicenses(credit.licenses).length === 0) {
-          errors.push(`${part.id}: ${spritePath} só tem licenças não aceitas (${credit.licenses.join(', ')})`);
-          continue;
-        }
-        (perBody[body] ??= []).push({ spritePath, z: layer.zPos, recolor });
-        const use = creditUses.get(spritePath) ?? { credit, labels: new Set<string>() };
-        use.labels.add(part.label);
-        creditUses.set(spritePath, use);
+        (perBody[body] ??= []).push(planned);
       }
     }
   }
@@ -157,11 +175,20 @@ const parts: AvatarPartData[] = PARTS.map((part) => {
   for (const body of BODY_TYPES) {
     const kept = (planned.get(part.id)?.[body] ?? [])
       .filter((l) => frames.has(l.spritePath))
-      .map((l) => ({ file: outputFileFor(l.spritePath), z: l.z, recolor: l.recolor }));
+      .map((l) => {
+        const layer: SpriteLayer = { file: outputFileFor(l.spritePath), z: l.z, recolor: l.recolor };
+        const files = Object.fromEntries(
+          Object.entries(l.colors?.paths ?? {})
+            .filter(([, path]) => frames.has(path))
+            .map(([color, path]) => [color, outputFileFor(path)]),
+        );
+        if (l.colors && Object.keys(files).length > 0) layer.colors = { channel: l.colors.channel, files };
+        return layer;
+      });
     if (kept.length > 0) layers[body] = kept;
-    else if (body === 'male') errors.push(`${part.id}: nenhuma camada desenhada para o corpo male`);
     else warnings.push(`${part.id}: sem desenho para o corpo ${body}`);
   }
+  if (Object.keys(layers).length === 0) errors.push(`${part.id}: nenhuma camada desenhada em nenhum corpo`);
   return { id: part.id, slot: part.slot, label: part.label, layers };
 });
 

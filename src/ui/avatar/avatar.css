@@ -26,6 +26,13 @@
 .preset-btn:hover { border-color: var(--line-strong); }
 .preset-btn[aria-pressed='true'] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); color: var(--ink); }
 .preset-name { text-align: center; line-height: 1.2; }
+.body-shape { border: none; padding: 0; margin: 0 0 12px; }
+.body-shape legend { padding: 0; margin-bottom: 4px; font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.body-shape-options { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden; }
+.body-shape-option { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; cursor: pointer; font-weight: 600; }
+.body-shape-option + .body-shape-option { border-left: 1px solid var(--line-strong); }
+.body-shape-option input { accent-color: var(--accent); margin: 0; }
+.body-shape-option:has(input:checked) { background: var(--panel-2); color: var(--accent); }
 .color-picker { border: none; padding: 0; margin: 0 0 12px; }
 .color-picker legend { padding: 0; margin-bottom: 4px; font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
 .swatches { display: flex; flex-wrap: wrap; gap: 6px; }

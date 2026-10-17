@@ -1,10 +1,19 @@
 import { z } from 'zod';
+import { AVATAR_PRESETS } from '../data/avatar';
 import { DEFAULT_AVATAR_COLORS } from './factory';
 
 const skillAttr = z.enum(['ST', 'DX', 'IQ', 'HT', 'Will', 'Per']);
 const difficulty = z.enum(['F', 'M', 'D', 'MD']);
 const int = z.number().int();
 const customTrait = z.object({ id: z.string(), name: z.string(), cost: z.number() });
+
+/** Personagens salvos antes da escolha de corpo: quem usa cabeça pronta feminina ganha o corpo feminino. */
+function withBodyShape(avatar: unknown): unknown {
+  if (typeof avatar !== 'object' || avatar === null || 'bodyShape' in avatar) return avatar;
+  const presetId = (avatar as { presetId?: unknown }).presetId;
+  const preset = AVATAR_PRESETS.find((p) => p.id === presetId);
+  return { ...avatar, bodyShape: preset?.body ?? 'masculino' };
+}
 
 export const characterSchema = z.object({
   schemaVersion: z.literal(1),
@@ -40,15 +49,22 @@ export const characterSchema = z.object({
     shieldId: z.string(),
     parryOverrides: z.record(z.number().nullable()),
   }),
-  avatar: z.object({
-    presetId: z.string().nullable(),
-    layers: z.record(z.string()),
-    skinTone: z.string(),
-    // Personagens salvos antes do avatar LPC não têm estas cores.
-    hairColor: z.string().default(DEFAULT_AVATAR_COLORS.hairColor),
-    clothColor: z.string().default(DEFAULT_AVATAR_COLORS.clothColor),
-    legsColor: z.string().default(DEFAULT_AVATAR_COLORS.legsColor),
-  }),
+  avatar: z.preprocess(
+    withBodyShape,
+    z.object({
+      presetId: z.string().nullable(),
+      layers: z.record(z.string()),
+      bodyShape: z.enum(['masculino', 'feminino']),
+      skinTone: z.string(),
+      // Personagens salvos antes do avatar LPC, ou antes do calçado, chapéu e capa coloridos, não têm estas cores.
+      hairColor: z.string().default(DEFAULT_AVATAR_COLORS.hairColor),
+      clothColor: z.string().default(DEFAULT_AVATAR_COLORS.clothColor),
+      legsColor: z.string().default(DEFAULT_AVATAR_COLORS.legsColor),
+      feetColor: z.string().default(DEFAULT_AVATAR_COLORS.feetColor),
+      hatColor: z.string().default(DEFAULT_AVATAR_COLORS.hatColor),
+      capeColor: z.string().default(DEFAULT_AVATAR_COLORS.capeColor),
+    }),
+  ),
   play: z.object({
     hpCurrent: z.number().nullable(),
     fpCurrent: z.number().nullable(),

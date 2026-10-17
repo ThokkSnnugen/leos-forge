@@ -1,10 +1,11 @@
-import { partsForSlot, swatchColor } from '../../avatar/catalog';
-import { activePreset, selectedParts, type AvatarSource } from '../../avatar/compose';
-import { applyPreset, setColor, setPart, withPreset } from '../../avatar/edit';
-import type { ColorChannel } from '../../avatar/types';
+import { SPRITES, partsForSlot, swatchColor } from '../../avatar/catalog';
+import { activePreset, colorChannelsInUse, selectedParts, sourceBody, type AvatarSource } from '../../avatar/compose';
+import { applyPreset, setBodyShape, setColor, setPart, withPreset } from '../../avatar/edit';
+import type { AvatarPartData, ColorChannel } from '../../avatar/types';
 import type { AvatarSlot, Character, CharacterRecipe } from '../../character/types';
 import {
   AVATAR_PRESETS,
+  BODY_SHAPES,
   CHANNEL_MATERIAL,
   COLOR_CHOICES,
   COLOR_FIELD,
@@ -28,6 +29,28 @@ function headPreview(character: Character, preset: AvatarPreset): AvatarSource {
     avatar: { ...avatar, layers: { ...avatar.layers, elmo: NO_PART } },
     equipment: { weaponIds: [], armorId: 'nenhuma', shieldId: 'nenhum' },
   };
+}
+
+export function BodyShapeControl({ character, update }: ControlProps) {
+  return (
+    <fieldset className="body-shape">
+      <legend>Corpo</legend>
+      <div className="body-shape-options">
+        {BODY_SHAPES.map((shape) => (
+          <label key={shape.id} className="body-shape-option">
+            <input
+              type="radio"
+              name="corpo"
+              value={shape.id}
+              checked={character.avatar.bodyShape === shape.id}
+              onChange={() => update((d) => setBodyShape(d, shape.id))}
+            />
+            {shape.label}
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  );
 }
 
 export function PresetGrid({ character, update }: ControlProps) {
@@ -96,9 +119,31 @@ export function ColorControl({ character, update, channel }: ControlProps & { ch
   );
 }
 
+function partOptions(parts: AvatarPartData[]) {
+  return parts.map((part) => (
+    <option key={part.id} value={part.id}>
+      {part.label}
+    </option>
+  ));
+}
+
+/** Cores das peças que o boneco usa agora, menos a do cabelo (que fica no ajuste fino). */
+export function OutfitColors({ character, update }: ControlProps) {
+  return (
+    <>
+      {colorChannelsInUse(character)
+        .filter((channel) => channel !== 'hair')
+        .map((channel) => (
+          <ColorControl key={channel} character={character} update={update} channel={channel} />
+        ))}
+    </>
+  );
+}
+
 export function FineTune({ character, update }: ControlProps) {
   const current: Partial<Record<AvatarSlot, string>> = {};
   for (const { slot, partId } of selectedParts(character)) current[slot] ??= partId;
+  const body = sourceBody(character);
   return (
     <div className="fine-tune">
       <div className="form-grid">
@@ -107,11 +152,18 @@ export function FineTune({ character, update }: ControlProps) {
             {label}
             <select value={current[slot] ?? NO_PART} onChange={(e) => update((d) => setPart(d, slot, e.target.value))}>
               {noneLabel && <option value={NO_PART}>{noneLabel}</option>}
-              {partsForSlot(slot).map((part) => (
-                <option key={part.id} value={part.id}>
-                  {part.label}
-                </option>
-              ))}
+              {slot === 'elmo' ? (
+                <>
+                  <optgroup label="Chapéus">
+                    {partOptions(partsForSlot(slot, SPRITES, body).filter((p) => !p.id.startsWith('elmo-')))}
+                  </optgroup>
+                  <optgroup label="Elmos">
+                    {partOptions(partsForSlot(slot, SPRITES, body).filter((p) => p.id.startsWith('elmo-')))}
+                  </optgroup>
+                </>
+              ) : (
+                partOptions(partsForSlot(slot, SPRITES, body))
+              )}
             </select>
           </label>
         ))}

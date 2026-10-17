@@ -1,6 +1,6 @@
 import { createCharacter } from '../character/factory';
 import { AVATAR_PRESETS } from '../data/avatar';
-import { applyPreset, avatarForRace, setColor, setPart } from './edit';
+import { applyPreset, avatarForRace, setBodyShape, setColor, setPart } from './edit';
 
 const sabio = AVATAR_PRESETS.find((p) => p.id === 'h07')!;
 
@@ -11,6 +11,23 @@ describe('edição do avatar', () => {
     applyPreset(c, sabio);
     expect(c.avatar).toMatchObject({ presetId: 'h07', hairColor: 'white', layers: { elmo: 'elmo-nasal', tronco: 'regata' } });
     expect(c.avatar.layers).toEqual({ elmo: 'elmo-nasal', tronco: 'regata' });
+  });
+
+  it('cabeça pronta escolhe o corpo junto', () => {
+    const c = createCharacter();
+    applyPreset(c, AVATAR_PRESETS.find((p) => p.id === 'h18')!);
+    expect(c.avatar.bodyShape).toBe('feminino');
+    applyPreset(c, sabio);
+    expect(c.avatar.bodyShape).toBe('masculino');
+  });
+
+  it('troca o corpo e as cores novas pelos campos certos', () => {
+    const c = createCharacter();
+    setBodyShape(c, 'feminino');
+    setColor(c, 'feet', 'black');
+    setColor(c, 'hat', 'purple');
+    setColor(c, 'cape', 'navy');
+    expect(c.avatar).toMatchObject({ bodyShape: 'feminino', feetColor: 'black', hatColor: 'purple', capeColor: 'navy' });
   });
 
   it('troca peça e cor pelos campos certos', () => {

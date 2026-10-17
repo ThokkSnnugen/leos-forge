@@ -18,6 +18,12 @@
       "bottom": 61,
       "left": 18,
       "right": 45
+    },
+    "female": {
+      "top": 15,
+      "bottom": 61,
+      "left": 18,
+      "right": 45
     }
   },
   "parts": [
@@ -64,6 +70,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/body/bodies/female.png",
+            "z": 10,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
         ]
       }
     },
@@ -99,6 +118,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/male.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/head/heads/human/male.png",
             "z": 100,
@@ -156,6 +188,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/head/heads/human/male_gaunt.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
         ]
       }
     },
@@ -191,6 +236,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/male_plump.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/head/heads/human/male_plump.png",
             "z": 100,
@@ -248,6 +306,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/head/heads/human/male_elderly.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
         ]
       }
     },
@@ -283,6 +354,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/male_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/head/heads/human/male_small.png",
             "z": 100,
@@ -340,6 +424,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/head/heads/human/female.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
         ]
       }
     },
@@ -375,6 +472,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/female_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/head/heads/human/female_small.png",
             "z": 100,
@@ -432,6 +542,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/head/heads/human/female_elderly.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
         ]
       }
     },
@@ -467,6 +590,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/head/heads/human/elderly_small.png",
+            "z": 100,
+            "recolor": [
+              {
+                "material": "body",
+                "base": "light",
+                "role": "skin"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/head/heads/human/elderly_small.png",
             "z": 100,
@@ -524,6 +660,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/plain/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -559,6 +708,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/messy1/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/messy1/adult.png",
             "z": 120,
@@ -616,6 +778,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/parted/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -651,6 +826,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/page/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/page/adult.png",
             "z": 120,
@@ -708,6 +896,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/unkempt/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -743,6 +944,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/pixie/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/pixie/adult.png",
             "z": 120,
@@ -800,6 +1014,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/curly_short/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -835,6 +1062,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/curly_long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/curly_long/adult.png",
             "z": 120,
@@ -892,6 +1132,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -938,6 +1191,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/loose/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -973,6 +1239,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/wavy/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/wavy/adult/fg.png",
             "z": 120,
@@ -1063,6 +1342,30 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/xlong/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/hair/xlong/adult/bg.png",
+            "z": 9,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1098,6 +1401,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/ponytail/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/ponytail/adult/fg.png",
             "z": 120,
@@ -1155,6 +1471,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/braid/adult/fg.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1190,6 +1519,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/bangs_bun/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/bangs_bun/adult.png",
             "z": 120,
@@ -1247,6 +1589,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/bob/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1282,6 +1637,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/buzzcut/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/buzzcut/adult.png",
             "z": 120,
@@ -1339,6 +1707,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/balding/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1374,6 +1755,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/shorthawk/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/shorthawk/adult.png",
             "z": 120,
@@ -1431,6 +1825,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/spiked/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1466,6 +1873,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hair/afro/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hair/afro/adult.png",
             "z": 120,
@@ -1523,6 +1943,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hair/dreadlocks_long/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1558,6 +1991,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/beards/beard/basic.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/beards/beard/basic.png",
             "z": 110,
@@ -1615,6 +2061,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/beards/beard/medium.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1650,6 +2109,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/beards/beard/trimmed.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/beards/beard/trimmed.png",
             "z": 110,
@@ -1707,6 +2179,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/beards/beard/winter/female.png",
+            "z": 110,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1742,6 +2227,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/beards/beard/5oclock_shadow.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/beards/beard/5oclock_shadow.png",
             "z": 111,
@@ -1799,6 +2297,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/beards/mustache/basic.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1834,6 +2345,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/bigstache.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/beards/mustache/bigstache.png",
             "z": 111,
@@ -1891,6 +2415,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/beards/mustache/handlebar.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -1926,6 +2463,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/horseshoe.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/beards/mustache/horseshoe.png",
             "z": 111,
@@ -1983,6 +2533,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/beards/mustache/walrus.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
         ]
       }
     },
@@ -2018,6 +2581,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/beards/mustache/french.png",
+            "z": 111,
+            "recolor": [
+              {
+                "material": "hair",
+                "base": "orange",
+                "role": "hair"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/beards/mustache/french.png",
             "z": 111,
@@ -2075,6 +2651,19 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/longsleeve/longsleeve/female.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
         ]
       }
     },
@@ -2112,6 +2701,19 @@
         "teen": [
           {
             "file": "assets/lpc/torso/clothes/shortsleeve/shortsleeve/teen.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/shortsleeve/shortsleeve/female.png",
             "z": 35,
             "recolor": [
               {
@@ -2167,6 +2769,619 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/sleeveless/sleeveless2/female.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "camisa-decote",
+      "slot": "tronco",
+      "label": "Camisa com decote",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/clothes/longsleeve/scoop/male.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/clothes/longsleeve/scoop/male.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/clothes/longsleeve/scoop/female.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/longsleeve/scoop/female.png",
+            "z": 35,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cloth"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "colete",
+      "slot": "tronco",
+      "label": "Colete",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/torso/clothes/vest/male/gray_striped.png",
+            "z": 45,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/vest/male/white.png",
+                "tan": "assets/lpc/torso/clothes/vest/male/tan.png",
+                "yellow": "assets/lpc/torso/clothes/vest/male/yellow.png",
+                "orange": "assets/lpc/torso/clothes/vest/male/orange.png",
+                "leather": "assets/lpc/torso/clothes/vest/male/leather.png",
+                "brown": "assets/lpc/torso/clothes/vest/male/brown.png",
+                "walnut": "assets/lpc/torso/clothes/vest/male/walnut.png",
+                "maroon": "assets/lpc/torso/clothes/vest/male/maroon.png",
+                "red": "assets/lpc/torso/clothes/vest/male/red.png",
+                "rose": "assets/lpc/torso/clothes/vest/male/rose.png",
+                "pink": "assets/lpc/torso/clothes/vest/male/pink.png",
+                "lavender": "assets/lpc/torso/clothes/vest/male/lavender.png",
+                "purple": "assets/lpc/torso/clothes/vest/male/purple.png",
+                "blue": "assets/lpc/torso/clothes/vest/male/blue.png",
+                "navy": "assets/lpc/torso/clothes/vest/male/navy.png",
+                "sky": "assets/lpc/torso/clothes/vest/male/sky.png",
+                "bluegray": "assets/lpc/torso/clothes/vest/male/bluegray.png",
+                "teal": "assets/lpc/torso/clothes/vest/male/teal.png",
+                "forest": "assets/lpc/torso/clothes/vest/male/forest.png",
+                "green": "assets/lpc/torso/clothes/vest/male/green.png",
+                "gray": "assets/lpc/torso/clothes/vest/male/gray.png",
+                "slate": "assets/lpc/torso/clothes/vest/male/slate.png",
+                "charcoal": "assets/lpc/torso/clothes/vest/male/charcoal.png",
+                "black": "assets/lpc/torso/clothes/vest/male/black.png"
+              }
+            }
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/torso/clothes/vest/male/gray_striped.png",
+            "z": 45,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/vest/male/white.png",
+                "tan": "assets/lpc/torso/clothes/vest/male/tan.png",
+                "yellow": "assets/lpc/torso/clothes/vest/male/yellow.png",
+                "orange": "assets/lpc/torso/clothes/vest/male/orange.png",
+                "leather": "assets/lpc/torso/clothes/vest/male/leather.png",
+                "brown": "assets/lpc/torso/clothes/vest/male/brown.png",
+                "walnut": "assets/lpc/torso/clothes/vest/male/walnut.png",
+                "maroon": "assets/lpc/torso/clothes/vest/male/maroon.png",
+                "red": "assets/lpc/torso/clothes/vest/male/red.png",
+                "rose": "assets/lpc/torso/clothes/vest/male/rose.png",
+                "pink": "assets/lpc/torso/clothes/vest/male/pink.png",
+                "lavender": "assets/lpc/torso/clothes/vest/male/lavender.png",
+                "purple": "assets/lpc/torso/clothes/vest/male/purple.png",
+                "blue": "assets/lpc/torso/clothes/vest/male/blue.png",
+                "navy": "assets/lpc/torso/clothes/vest/male/navy.png",
+                "sky": "assets/lpc/torso/clothes/vest/male/sky.png",
+                "bluegray": "assets/lpc/torso/clothes/vest/male/bluegray.png",
+                "teal": "assets/lpc/torso/clothes/vest/male/teal.png",
+                "forest": "assets/lpc/torso/clothes/vest/male/forest.png",
+                "green": "assets/lpc/torso/clothes/vest/male/green.png",
+                "gray": "assets/lpc/torso/clothes/vest/male/gray.png",
+                "slate": "assets/lpc/torso/clothes/vest/male/slate.png",
+                "charcoal": "assets/lpc/torso/clothes/vest/male/charcoal.png",
+                "black": "assets/lpc/torso/clothes/vest/male/black.png"
+              }
+            }
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/torso/clothes/vest/male/gray_striped.png",
+            "z": 45,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/vest/male/white.png",
+                "tan": "assets/lpc/torso/clothes/vest/male/tan.png",
+                "yellow": "assets/lpc/torso/clothes/vest/male/yellow.png",
+                "orange": "assets/lpc/torso/clothes/vest/male/orange.png",
+                "leather": "assets/lpc/torso/clothes/vest/male/leather.png",
+                "brown": "assets/lpc/torso/clothes/vest/male/brown.png",
+                "walnut": "assets/lpc/torso/clothes/vest/male/walnut.png",
+                "maroon": "assets/lpc/torso/clothes/vest/male/maroon.png",
+                "red": "assets/lpc/torso/clothes/vest/male/red.png",
+                "rose": "assets/lpc/torso/clothes/vest/male/rose.png",
+                "pink": "assets/lpc/torso/clothes/vest/male/pink.png",
+                "lavender": "assets/lpc/torso/clothes/vest/male/lavender.png",
+                "purple": "assets/lpc/torso/clothes/vest/male/purple.png",
+                "blue": "assets/lpc/torso/clothes/vest/male/blue.png",
+                "navy": "assets/lpc/torso/clothes/vest/male/navy.png",
+                "sky": "assets/lpc/torso/clothes/vest/male/sky.png",
+                "bluegray": "assets/lpc/torso/clothes/vest/male/bluegray.png",
+                "teal": "assets/lpc/torso/clothes/vest/male/teal.png",
+                "forest": "assets/lpc/torso/clothes/vest/male/forest.png",
+                "green": "assets/lpc/torso/clothes/vest/male/green.png",
+                "gray": "assets/lpc/torso/clothes/vest/male/gray.png",
+                "slate": "assets/lpc/torso/clothes/vest/male/slate.png",
+                "charcoal": "assets/lpc/torso/clothes/vest/male/charcoal.png",
+                "black": "assets/lpc/torso/clothes/vest/male/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/vest/male/gray_striped.png",
+            "z": 45,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/vest/male/white.png",
+                "tan": "assets/lpc/torso/clothes/vest/male/tan.png",
+                "yellow": "assets/lpc/torso/clothes/vest/male/yellow.png",
+                "orange": "assets/lpc/torso/clothes/vest/male/orange.png",
+                "leather": "assets/lpc/torso/clothes/vest/male/leather.png",
+                "brown": "assets/lpc/torso/clothes/vest/male/brown.png",
+                "walnut": "assets/lpc/torso/clothes/vest/male/walnut.png",
+                "maroon": "assets/lpc/torso/clothes/vest/male/maroon.png",
+                "red": "assets/lpc/torso/clothes/vest/male/red.png",
+                "rose": "assets/lpc/torso/clothes/vest/male/rose.png",
+                "pink": "assets/lpc/torso/clothes/vest/male/pink.png",
+                "lavender": "assets/lpc/torso/clothes/vest/male/lavender.png",
+                "purple": "assets/lpc/torso/clothes/vest/male/purple.png",
+                "blue": "assets/lpc/torso/clothes/vest/male/blue.png",
+                "navy": "assets/lpc/torso/clothes/vest/male/navy.png",
+                "sky": "assets/lpc/torso/clothes/vest/male/sky.png",
+                "bluegray": "assets/lpc/torso/clothes/vest/male/bluegray.png",
+                "teal": "assets/lpc/torso/clothes/vest/male/teal.png",
+                "forest": "assets/lpc/torso/clothes/vest/male/forest.png",
+                "green": "assets/lpc/torso/clothes/vest/male/green.png",
+                "gray": "assets/lpc/torso/clothes/vest/male/gray.png",
+                "slate": "assets/lpc/torso/clothes/vest/male/slate.png",
+                "charcoal": "assets/lpc/torso/clothes/vest/male/charcoal.png",
+                "black": "assets/lpc/torso/clothes/vest/male/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "blusa",
+      "slot": "tronco",
+      "label": "Blusa",
+      "layers": {
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/blouse/female/black.png",
+            "z": 35,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/blouse/female/white.png",
+                "tan": "assets/lpc/torso/clothes/blouse/female/tan.png",
+                "yellow": "assets/lpc/torso/clothes/blouse/female/yellow.png",
+                "orange": "assets/lpc/torso/clothes/blouse/female/orange.png",
+                "leather": "assets/lpc/torso/clothes/blouse/female/leather.png",
+                "walnut": "assets/lpc/torso/clothes/blouse/female/walnut.png",
+                "maroon": "assets/lpc/torso/clothes/blouse/female/maroon.png",
+                "red": "assets/lpc/torso/clothes/blouse/female/red.png",
+                "pink": "assets/lpc/torso/clothes/blouse/female/pink.png",
+                "lavender": "assets/lpc/torso/clothes/blouse/female/lavender.png",
+                "purple": "assets/lpc/torso/clothes/blouse/female/purple.png",
+                "blue": "assets/lpc/torso/clothes/blouse/female/blue.png",
+                "navy": "assets/lpc/torso/clothes/blouse/female/navy.png",
+                "sky": "assets/lpc/torso/clothes/blouse/female/sky.png",
+                "teal": "assets/lpc/torso/clothes/blouse/female/teal.png",
+                "forest": "assets/lpc/torso/clothes/blouse/female/forest.png",
+                "green": "assets/lpc/torso/clothes/blouse/female/green.png",
+                "gray": "assets/lpc/torso/clothes/blouse/female/gray.png",
+                "black": "assets/lpc/torso/clothes/blouse/female/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "blusa-longa",
+      "slot": "tronco",
+      "label": "Blusa de manga longa",
+      "layers": {
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/blouse_longsleeve/female/black.png",
+            "z": 35,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/blouse_longsleeve/female/white.png",
+                "tan": "assets/lpc/torso/clothes/blouse_longsleeve/female/tan.png",
+                "yellow": "assets/lpc/torso/clothes/blouse_longsleeve/female/yellow.png",
+                "orange": "assets/lpc/torso/clothes/blouse_longsleeve/female/orange.png",
+                "leather": "assets/lpc/torso/clothes/blouse_longsleeve/female/leather.png",
+                "walnut": "assets/lpc/torso/clothes/blouse_longsleeve/female/walnut.png",
+                "maroon": "assets/lpc/torso/clothes/blouse_longsleeve/female/maroon.png",
+                "red": "assets/lpc/torso/clothes/blouse_longsleeve/female/red.png",
+                "pink": "assets/lpc/torso/clothes/blouse_longsleeve/female/pink.png",
+                "lavender": "assets/lpc/torso/clothes/blouse_longsleeve/female/lavender.png",
+                "purple": "assets/lpc/torso/clothes/blouse_longsleeve/female/purple.png",
+                "blue": "assets/lpc/torso/clothes/blouse_longsleeve/female/blue.png",
+                "navy": "assets/lpc/torso/clothes/blouse_longsleeve/female/navy.png",
+                "sky": "assets/lpc/torso/clothes/blouse_longsleeve/female/sky.png",
+                "teal": "assets/lpc/torso/clothes/blouse_longsleeve/female/teal.png",
+                "forest": "assets/lpc/torso/clothes/blouse_longsleeve/female/forest.png",
+                "green": "assets/lpc/torso/clothes/blouse_longsleeve/female/green.png",
+                "gray": "assets/lpc/torso/clothes/blouse_longsleeve/female/gray.png",
+                "black": "assets/lpc/torso/clothes/blouse_longsleeve/female/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "espartilho",
+      "slot": "tronco",
+      "label": "Espartilho",
+      "layers": {
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/corset/female/black.png",
+            "z": 45,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/corset/female/white.png",
+                "tan": "assets/lpc/torso/clothes/corset/female/tan.png",
+                "yellow": "assets/lpc/torso/clothes/corset/female/yellow.png",
+                "orange": "assets/lpc/torso/clothes/corset/female/orange.png",
+                "leather": "assets/lpc/torso/clothes/corset/female/leather.png",
+                "walnut": "assets/lpc/torso/clothes/corset/female/walnut.png",
+                "maroon": "assets/lpc/torso/clothes/corset/female/maroon.png",
+                "red": "assets/lpc/torso/clothes/corset/female/red.png",
+                "pink": "assets/lpc/torso/clothes/corset/female/pink.png",
+                "lavender": "assets/lpc/torso/clothes/corset/female/lavender.png",
+                "purple": "assets/lpc/torso/clothes/corset/female/purple.png",
+                "blue": "assets/lpc/torso/clothes/corset/female/blue.png",
+                "navy": "assets/lpc/torso/clothes/corset/female/navy.png",
+                "sky": "assets/lpc/torso/clothes/corset/female/sky.png",
+                "teal": "assets/lpc/torso/clothes/corset/female/teal.png",
+                "forest": "assets/lpc/torso/clothes/corset/female/forest.png",
+                "green": "assets/lpc/torso/clothes/corset/female/green.png",
+                "gray": "assets/lpc/torso/clothes/corset/female/gray.png",
+                "black": "assets/lpc/torso/clothes/corset/female/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tunica",
+      "slot": "tronco",
+      "label": "Túnica",
+      "layers": {
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/tunic/female/black.png",
+            "z": 35,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/tunic/female/white.png",
+                "tan": "assets/lpc/torso/clothes/tunic/female/tan.png",
+                "yellow": "assets/lpc/torso/clothes/tunic/female/yellow.png",
+                "orange": "assets/lpc/torso/clothes/tunic/female/orange.png",
+                "leather": "assets/lpc/torso/clothes/tunic/female/leather.png",
+                "brown": "assets/lpc/torso/clothes/tunic/female/brown.png",
+                "walnut": "assets/lpc/torso/clothes/tunic/female/walnut.png",
+                "maroon": "assets/lpc/torso/clothes/tunic/female/maroon.png",
+                "red": "assets/lpc/torso/clothes/tunic/female/red.png",
+                "rose": "assets/lpc/torso/clothes/tunic/female/rose.png",
+                "pink": "assets/lpc/torso/clothes/tunic/female/pink.png",
+                "lavender": "assets/lpc/torso/clothes/tunic/female/lavender.png",
+                "purple": "assets/lpc/torso/clothes/tunic/female/purple.png",
+                "blue": "assets/lpc/torso/clothes/tunic/female/blue.png",
+                "navy": "assets/lpc/torso/clothes/tunic/female/navy.png",
+                "sky": "assets/lpc/torso/clothes/tunic/female/sky.png",
+                "bluegray": "assets/lpc/torso/clothes/tunic/female/bluegray.png",
+                "teal": "assets/lpc/torso/clothes/tunic/female/teal.png",
+                "forest": "assets/lpc/torso/clothes/tunic/female/forest.png",
+                "green": "assets/lpc/torso/clothes/tunic/female/green.png",
+                "gray": "assets/lpc/torso/clothes/tunic/female/gray.png",
+                "slate": "assets/lpc/torso/clothes/tunic/female/slate.png",
+                "charcoal": "assets/lpc/torso/clothes/tunic/female/charcoal.png",
+                "black": "assets/lpc/torso/clothes/tunic/female/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "manto",
+      "slot": "tronco",
+      "label": "Manto",
+      "layers": {
+        "female": [
+          {
+            "file": "assets/lpc/torso/clothes/robe/female/black.png",
+            "z": 35,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/torso/clothes/robe/female/white.png",
+                "brown": "assets/lpc/torso/clothes/robe/female/brown.png",
+                "red": "assets/lpc/torso/clothes/robe/female/red.png",
+                "purple": "assets/lpc/torso/clothes/robe/female/purple.png",
+                "blue": "assets/lpc/torso/clothes/robe/female/blue.png",
+                "black": "assets/lpc/torso/clothes/robe/female/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "vestido-faixa",
+      "slot": "tronco",
+      "label": "Vestido com faixa",
+      "layers": {
+        "female": [
+          {
+            "file": "assets/lpc/dress/sash/female/black.png",
+            "z": 30,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/dress/sash/female/white.png",
+                "tan": "assets/lpc/dress/sash/female/tan.png",
+                "yellow": "assets/lpc/dress/sash/female/yellow.png",
+                "orange": "assets/lpc/dress/sash/female/orange.png",
+                "leather": "assets/lpc/dress/sash/female/leather.png",
+                "brown": "assets/lpc/dress/sash/female/brown.png",
+                "walnut": "assets/lpc/dress/sash/female/walnut.png",
+                "maroon": "assets/lpc/dress/sash/female/maroon.png",
+                "red": "assets/lpc/dress/sash/female/red.png",
+                "rose": "assets/lpc/dress/sash/female/rose.png",
+                "pink": "assets/lpc/dress/sash/female/pink.png",
+                "lavender": "assets/lpc/dress/sash/female/lavender.png",
+                "purple": "assets/lpc/dress/sash/female/purple.png",
+                "blue": "assets/lpc/dress/sash/female/blue.png",
+                "navy": "assets/lpc/dress/sash/female/navy.png",
+                "sky": "assets/lpc/dress/sash/female/sky.png",
+                "bluegray": "assets/lpc/dress/sash/female/bluegray.png",
+                "teal": "assets/lpc/dress/sash/female/teal.png",
+                "forest": "assets/lpc/dress/sash/female/forest.png",
+                "green": "assets/lpc/dress/sash/female/green.png",
+                "gray": "assets/lpc/dress/sash/female/gray.png",
+                "slate": "assets/lpc/dress/sash/female/slate.png",
+                "charcoal": "assets/lpc/dress/sash/female/charcoal.png",
+                "black": "assets/lpc/dress/sash/female/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "vestido-fenda",
+      "slot": "tronco",
+      "label": "Vestido com fenda",
+      "layers": {
+        "female": [
+          {
+            "file": "assets/lpc/dress/slit/female/black.png",
+            "z": 30,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/dress/slit/female/white.png",
+                "tan": "assets/lpc/dress/slit/female/tan.png",
+                "yellow": "assets/lpc/dress/slit/female/yellow.png",
+                "orange": "assets/lpc/dress/slit/female/orange.png",
+                "leather": "assets/lpc/dress/slit/female/leather.png",
+                "brown": "assets/lpc/dress/slit/female/brown.png",
+                "walnut": "assets/lpc/dress/slit/female/walnut.png",
+                "maroon": "assets/lpc/dress/slit/female/maroon.png",
+                "red": "assets/lpc/dress/slit/female/red.png",
+                "rose": "assets/lpc/dress/slit/female/rose.png",
+                "pink": "assets/lpc/dress/slit/female/pink.png",
+                "lavender": "assets/lpc/dress/slit/female/lavender.png",
+                "purple": "assets/lpc/dress/slit/female/purple.png",
+                "blue": "assets/lpc/dress/slit/female/blue.png",
+                "navy": "assets/lpc/dress/slit/female/navy.png",
+                "sky": "assets/lpc/dress/slit/female/sky.png",
+                "bluegray": "assets/lpc/dress/slit/female/bluegray.png",
+                "teal": "assets/lpc/dress/slit/female/teal.png",
+                "forest": "assets/lpc/dress/slit/female/forest.png",
+                "green": "assets/lpc/dress/slit/female/green.png",
+                "gray": "assets/lpc/dress/slit/female/gray.png",
+                "slate": "assets/lpc/dress/slit/female/slate.png",
+                "charcoal": "assets/lpc/dress/slit/female/charcoal.png",
+                "black": "assets/lpc/dress/slit/female/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "vestido-corpete",
+      "slot": "tronco",
+      "label": "Vestido de corpete",
+      "layers": {
+        "female": [
+          {
+            "file": "assets/lpc/dress/bodice/female/black.png",
+            "z": 45,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/dress/bodice/female/white.png",
+                "tan": "assets/lpc/dress/bodice/female/tan.png",
+                "yellow": "assets/lpc/dress/bodice/female/yellow.png",
+                "orange": "assets/lpc/dress/bodice/female/orange.png",
+                "leather": "assets/lpc/dress/bodice/female/leather.png",
+                "brown": "assets/lpc/dress/bodice/female/brown.png",
+                "walnut": "assets/lpc/dress/bodice/female/walnut.png",
+                "maroon": "assets/lpc/dress/bodice/female/maroon.png",
+                "red": "assets/lpc/dress/bodice/female/red.png",
+                "rose": "assets/lpc/dress/bodice/female/rose.png",
+                "pink": "assets/lpc/dress/bodice/female/pink.png",
+                "lavender": "assets/lpc/dress/bodice/female/lavender.png",
+                "purple": "assets/lpc/dress/bodice/female/purple.png",
+                "blue": "assets/lpc/dress/bodice/female/blue.png",
+                "navy": "assets/lpc/dress/bodice/female/navy.png",
+                "sky": "assets/lpc/dress/bodice/female/sky.png",
+                "bluegray": "assets/lpc/dress/bodice/female/bluegray.png",
+                "teal": "assets/lpc/dress/bodice/female/teal.png",
+                "forest": "assets/lpc/dress/bodice/female/forest.png",
+                "green": "assets/lpc/dress/bodice/female/green.png",
+                "gray": "assets/lpc/dress/bodice/female/gray.png",
+                "slate": "assets/lpc/dress/bodice/female/slate.png",
+                "charcoal": "assets/lpc/dress/bodice/female/charcoal.png",
+                "black": "assets/lpc/dress/bodice/female/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "quimono",
+      "slot": "tronco",
+      "label": "Quimono",
+      "layers": {
+        "teen": [
+          {
+            "file": "assets/lpc/dress/kimono/normal/universal/female/black.png",
+            "z": 30,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/dress/kimono/normal/universal/female/white.png",
+                "tan": "assets/lpc/dress/kimono/normal/universal/female/tan.png",
+                "yellow": "assets/lpc/dress/kimono/normal/universal/female/yellow.png",
+                "orange": "assets/lpc/dress/kimono/normal/universal/female/orange.png",
+                "leather": "assets/lpc/dress/kimono/normal/universal/female/leather.png",
+                "brown": "assets/lpc/dress/kimono/normal/universal/female/brown.png",
+                "walnut": "assets/lpc/dress/kimono/normal/universal/female/walnut.png",
+                "maroon": "assets/lpc/dress/kimono/normal/universal/female/maroon.png",
+                "red": "assets/lpc/dress/kimono/normal/universal/female/red.png",
+                "rose": "assets/lpc/dress/kimono/normal/universal/female/rose.png",
+                "pink": "assets/lpc/dress/kimono/normal/universal/female/pink.png",
+                "lavender": "assets/lpc/dress/kimono/normal/universal/female/lavender.png",
+                "purple": "assets/lpc/dress/kimono/normal/universal/female/purple.png",
+                "blue": "assets/lpc/dress/kimono/normal/universal/female/blue.png",
+                "navy": "assets/lpc/dress/kimono/normal/universal/female/navy.png",
+                "sky": "assets/lpc/dress/kimono/normal/universal/female/sky.png",
+                "bluegray": "assets/lpc/dress/kimono/normal/universal/female/bluegray.png",
+                "teal": "assets/lpc/dress/kimono/normal/universal/female/teal.png",
+                "forest": "assets/lpc/dress/kimono/normal/universal/female/forest.png",
+                "green": "assets/lpc/dress/kimono/normal/universal/female/green.png",
+                "gray": "assets/lpc/dress/kimono/normal/universal/female/gray.png",
+                "slate": "assets/lpc/dress/kimono/normal/universal/female/slate.png",
+                "charcoal": "assets/lpc/dress/kimono/normal/universal/female/charcoal.png",
+                "black": "assets/lpc/dress/kimono/normal/universal/female/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/dress/kimono/normal/universal/female/black.png",
+            "z": 30,
+            "recolor": [],
+            "colors": {
+              "channel": "cloth",
+              "files": {
+                "white": "assets/lpc/dress/kimono/normal/universal/female/white.png",
+                "tan": "assets/lpc/dress/kimono/normal/universal/female/tan.png",
+                "yellow": "assets/lpc/dress/kimono/normal/universal/female/yellow.png",
+                "orange": "assets/lpc/dress/kimono/normal/universal/female/orange.png",
+                "leather": "assets/lpc/dress/kimono/normal/universal/female/leather.png",
+                "brown": "assets/lpc/dress/kimono/normal/universal/female/brown.png",
+                "walnut": "assets/lpc/dress/kimono/normal/universal/female/walnut.png",
+                "maroon": "assets/lpc/dress/kimono/normal/universal/female/maroon.png",
+                "red": "assets/lpc/dress/kimono/normal/universal/female/red.png",
+                "rose": "assets/lpc/dress/kimono/normal/universal/female/rose.png",
+                "pink": "assets/lpc/dress/kimono/normal/universal/female/pink.png",
+                "lavender": "assets/lpc/dress/kimono/normal/universal/female/lavender.png",
+                "purple": "assets/lpc/dress/kimono/normal/universal/female/purple.png",
+                "blue": "assets/lpc/dress/kimono/normal/universal/female/blue.png",
+                "navy": "assets/lpc/dress/kimono/normal/universal/female/navy.png",
+                "sky": "assets/lpc/dress/kimono/normal/universal/female/sky.png",
+                "bluegray": "assets/lpc/dress/kimono/normal/universal/female/bluegray.png",
+                "teal": "assets/lpc/dress/kimono/normal/universal/female/teal.png",
+                "forest": "assets/lpc/dress/kimono/normal/universal/female/forest.png",
+                "green": "assets/lpc/dress/kimono/normal/universal/female/green.png",
+                "gray": "assets/lpc/dress/kimono/normal/universal/female/gray.png",
+                "slate": "assets/lpc/dress/kimono/normal/universal/female/slate.png",
+                "charcoal": "assets/lpc/dress/kimono/normal/universal/female/charcoal.png",
+                "black": "assets/lpc/dress/kimono/normal/universal/female/black.png"
+              }
+            }
+          }
         ]
       }
     },
@@ -2202,6 +3417,19 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/legs/pants/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/legs/pants/thin.png",
             "z": 20,
@@ -2259,6 +3487,321 @@
               }
             ]
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/legs/pantaloons/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "meia-calca",
+      "slot": "pernas",
+      "label": "Meia-calça",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/legs/leggings/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/legs/leggings/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/legs/leggings/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/legs/leggings/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bermuda",
+      "slot": "pernas",
+      "label": "Bermuda",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/legs/shorts/shorts/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/legs/shorts/shorts/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/legs/shorts/shorts/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/legs/shorts/shorts/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "saia",
+      "slot": "pernas",
+      "label": "Saia simples",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/legs/skirts/plain/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/legs/skirts/plain/male.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/legs/skirts/plain/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/legs/skirts/plain/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "saia-fenda",
+      "slot": "pernas",
+      "label": "Saia com fenda",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/legs/skirts/slit/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/legs/skirts/slit/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/legs/skirts/slit/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/legs/skirts/slit/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "saia-rodada",
+      "slot": "pernas",
+      "label": "Saia rodada",
+      "layers": {
+        "teen": [
+          {
+            "file": "assets/lpc/legs/skirts/belle/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/legs/skirts/belle/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "saia-reta",
+      "slot": "pernas",
+      "label": "Saia reta",
+      "layers": {
+        "teen": [
+          {
+            "file": "assets/lpc/legs/skirts/straight/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/legs/skirts/straight/thin.png",
+            "z": 20,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "legs"
+              }
+            ]
+          }
         ]
       }
     },
@@ -2275,7 +3818,7 @@
               {
                 "material": "cloth",
                 "base": "white",
-                "role": "fixed:leather"
+                "role": "feet"
               }
             ]
           }
@@ -2288,7 +3831,7 @@
               {
                 "material": "cloth",
                 "base": "white",
-                "role": "fixed:leather"
+                "role": "feet"
               }
             ]
           }
@@ -2301,7 +3844,138 @@
               {
                 "material": "cloth",
                 "base": "white",
-                "role": "fixed:leather"
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/feet/boots/basic/thin.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "botas-dobradas",
+      "slot": "pes",
+      "label": "Botas de cano dobrado",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/feet/boots/fold/male.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/feet/boots/fold/male.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/feet/boots/fold/thin.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/feet/boots/fold/thin.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "botas-aba",
+      "slot": "pes",
+      "label": "Botas com aba",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/feet/boots/rimmed/male.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/feet/boots/rimmed/male.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/feet/boots/rimmed/thin.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/feet/boots/rimmed/thin.png",
+            "z": 25,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
               }
             ]
           }
@@ -2321,7 +3995,7 @@
               {
                 "material": "cloth",
                 "base": "white",
-                "role": "fixed:brown"
+                "role": "feet"
               }
             ]
           }
@@ -2334,7 +4008,7 @@
               {
                 "material": "cloth",
                 "base": "white",
-                "role": "fixed:brown"
+                "role": "feet"
               }
             ]
           }
@@ -2347,7 +4021,2097 @@
               {
                 "material": "cloth",
                 "base": "white",
-                "role": "fixed:brown"
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/feet/shoes/basic/thin.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sapatilhas",
+      "slot": "pes",
+      "label": "Sapatilhas",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/feet/shoes/ghillies/male.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/feet/shoes/ghillies/male.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/feet/shoes/ghillies/thin.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/feet/shoes/ghillies/thin.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sandalias",
+      "slot": "pes",
+      "label": "Sandálias",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/feet/sandals/male.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/feet/sandals/male.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/feet/sandals/thin.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/feet/sandals/thin.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chinelos",
+      "slot": "pes",
+      "label": "Chinelos",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/feet/slippers/male.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/feet/slippers/male.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/feet/slippers/thin.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/feet/slippers/thin.png",
+            "z": 15,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "feet"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "capa",
+      "slot": "capa",
+      "label": "Capa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/cape/solid/fg.png",
+            "z": 85,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/cape/solid/bg.png",
+            "z": 5,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/cape/solid/fg.png",
+            "z": 85,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/cape/solid/bg.png",
+            "z": 5,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/cape/solid/fg.png",
+            "z": 85,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/cape/solid/bg.png",
+            "z": 5,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/cape/solid/fg.png",
+            "z": 85,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/cape/solid/bg.png",
+            "z": 5,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "capa-rasgada",
+      "slot": "capa",
+      "label": "Capa rasgada",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/cape/tattered/fg.png",
+            "z": 85,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/cape/tattered/bg.png",
+            "z": 5,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/cape/tattered/fg.png",
+            "z": 85,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/cape/tattered/bg.png",
+            "z": 5,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/cape/tattered/fg.png",
+            "z": 85,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/cape/tattered/bg.png",
+            "z": 5,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/cape/tattered/fg.png",
+            "z": 85,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          },
+          {
+            "file": "assets/lpc/cape/tattered/bg.png",
+            "z": 5,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "cape"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapeu-mago",
+      "slot": "elmo",
+      "label": "Chapéu de mago",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/magic/wizard/base/adult/base_black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/wizard/base/adult/white.png",
+                "tan": "assets/lpc/hat/magic/wizard/base/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/wizard/base/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/wizard/base/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/wizard/base/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/wizard/base/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/wizard/base/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/wizard/base/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/wizard/base/adult/red.png",
+                "rose": "assets/lpc/hat/magic/wizard/base/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/wizard/base/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/wizard/base/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/wizard/base/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/wizard/base/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/wizard/base/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/wizard/base/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/wizard/base/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/wizard/base/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/wizard/base/adult/forest.png",
+                "green": "assets/lpc/hat/magic/wizard/base/adult/green.png",
+                "gray": "assets/lpc/hat/magic/wizard/base/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/wizard/base/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/wizard/base/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/wizard/base/adult/black.png"
+              }
+            }
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/magic/wizard/base/adult/base_black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/wizard/base/adult/white.png",
+                "tan": "assets/lpc/hat/magic/wizard/base/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/wizard/base/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/wizard/base/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/wizard/base/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/wizard/base/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/wizard/base/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/wizard/base/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/wizard/base/adult/red.png",
+                "rose": "assets/lpc/hat/magic/wizard/base/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/wizard/base/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/wizard/base/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/wizard/base/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/wizard/base/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/wizard/base/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/wizard/base/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/wizard/base/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/wizard/base/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/wizard/base/adult/forest.png",
+                "green": "assets/lpc/hat/magic/wizard/base/adult/green.png",
+                "gray": "assets/lpc/hat/magic/wizard/base/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/wizard/base/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/wizard/base/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/wizard/base/adult/black.png"
+              }
+            }
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/magic/wizard/base/adult/base_black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/wizard/base/adult/white.png",
+                "tan": "assets/lpc/hat/magic/wizard/base/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/wizard/base/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/wizard/base/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/wizard/base/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/wizard/base/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/wizard/base/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/wizard/base/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/wizard/base/adult/red.png",
+                "rose": "assets/lpc/hat/magic/wizard/base/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/wizard/base/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/wizard/base/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/wizard/base/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/wizard/base/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/wizard/base/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/wizard/base/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/wizard/base/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/wizard/base/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/wizard/base/adult/forest.png",
+                "green": "assets/lpc/hat/magic/wizard/base/adult/green.png",
+                "gray": "assets/lpc/hat/magic/wizard/base/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/wizard/base/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/wizard/base/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/wizard/base/adult/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/magic/wizard/base/adult/base_black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/wizard/base/adult/white.png",
+                "tan": "assets/lpc/hat/magic/wizard/base/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/wizard/base/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/wizard/base/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/wizard/base/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/wizard/base/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/wizard/base/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/wizard/base/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/wizard/base/adult/red.png",
+                "rose": "assets/lpc/hat/magic/wizard/base/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/wizard/base/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/wizard/base/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/wizard/base/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/wizard/base/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/wizard/base/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/wizard/base/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/wizard/base/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/wizard/base/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/wizard/base/adult/forest.png",
+                "green": "assets/lpc/hat/magic/wizard/base/adult/green.png",
+                "gray": "assets/lpc/hat/magic/wizard/base/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/wizard/base/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/wizard/base/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/wizard/base/adult/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapeu-bruxa",
+      "slot": "elmo",
+      "label": "Chapéu de bruxa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/magic/wizard/base/adult/base_black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/wizard/base/adult/white.png",
+                "tan": "assets/lpc/hat/magic/wizard/base/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/wizard/base/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/wizard/base/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/wizard/base/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/wizard/base/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/wizard/base/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/wizard/base/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/wizard/base/adult/red.png",
+                "rose": "assets/lpc/hat/magic/wizard/base/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/wizard/base/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/wizard/base/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/wizard/base/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/wizard/base/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/wizard/base/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/wizard/base/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/wizard/base/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/wizard/base/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/wizard/base/adult/forest.png",
+                "green": "assets/lpc/hat/magic/wizard/base/adult/green.png",
+                "gray": "assets/lpc/hat/magic/wizard/base/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/wizard/base/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/wizard/base/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/wizard/base/adult/black.png"
+              }
+            }
+          },
+          {
+            "file": "assets/lpc/hat/magic/wizard/belt/adult/purple.png",
+            "z": 131,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/hat/magic/wizard/buckle/adult/gold.png",
+            "z": 132,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/magic/wizard/base/adult/base_black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/wizard/base/adult/white.png",
+                "tan": "assets/lpc/hat/magic/wizard/base/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/wizard/base/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/wizard/base/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/wizard/base/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/wizard/base/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/wizard/base/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/wizard/base/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/wizard/base/adult/red.png",
+                "rose": "assets/lpc/hat/magic/wizard/base/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/wizard/base/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/wizard/base/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/wizard/base/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/wizard/base/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/wizard/base/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/wizard/base/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/wizard/base/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/wizard/base/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/wizard/base/adult/forest.png",
+                "green": "assets/lpc/hat/magic/wizard/base/adult/green.png",
+                "gray": "assets/lpc/hat/magic/wizard/base/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/wizard/base/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/wizard/base/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/wizard/base/adult/black.png"
+              }
+            }
+          },
+          {
+            "file": "assets/lpc/hat/magic/wizard/belt/adult/purple.png",
+            "z": 131,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/hat/magic/wizard/buckle/adult/gold.png",
+            "z": 132,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/magic/wizard/base/adult/base_black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/wizard/base/adult/white.png",
+                "tan": "assets/lpc/hat/magic/wizard/base/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/wizard/base/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/wizard/base/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/wizard/base/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/wizard/base/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/wizard/base/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/wizard/base/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/wizard/base/adult/red.png",
+                "rose": "assets/lpc/hat/magic/wizard/base/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/wizard/base/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/wizard/base/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/wizard/base/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/wizard/base/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/wizard/base/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/wizard/base/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/wizard/base/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/wizard/base/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/wizard/base/adult/forest.png",
+                "green": "assets/lpc/hat/magic/wizard/base/adult/green.png",
+                "gray": "assets/lpc/hat/magic/wizard/base/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/wizard/base/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/wizard/base/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/wizard/base/adult/black.png"
+              }
+            }
+          },
+          {
+            "file": "assets/lpc/hat/magic/wizard/belt/adult/purple.png",
+            "z": 131,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/hat/magic/wizard/buckle/adult/gold.png",
+            "z": 132,
+            "recolor": []
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/magic/wizard/base/adult/base_black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/wizard/base/adult/white.png",
+                "tan": "assets/lpc/hat/magic/wizard/base/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/wizard/base/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/wizard/base/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/wizard/base/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/wizard/base/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/wizard/base/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/wizard/base/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/wizard/base/adult/red.png",
+                "rose": "assets/lpc/hat/magic/wizard/base/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/wizard/base/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/wizard/base/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/wizard/base/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/wizard/base/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/wizard/base/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/wizard/base/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/wizard/base/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/wizard/base/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/wizard/base/adult/forest.png",
+                "green": "assets/lpc/hat/magic/wizard/base/adult/green.png",
+                "gray": "assets/lpc/hat/magic/wizard/base/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/wizard/base/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/wizard/base/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/wizard/base/adult/black.png"
+              }
+            }
+          },
+          {
+            "file": "assets/lpc/hat/magic/wizard/belt/adult/purple.png",
+            "z": 131,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/hat/magic/wizard/buckle/adult/gold.png",
+            "z": 132,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapeu-celestial",
+      "slot": "elmo",
+      "label": "Chapéu de estrelas",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/magic/celestial/adult/white.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/celestial/adult/white.png",
+                "tan": "assets/lpc/hat/magic/celestial/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/celestial/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/celestial/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/celestial/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/celestial/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/celestial/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/celestial/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/celestial/adult/red.png",
+                "rose": "assets/lpc/hat/magic/celestial/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/celestial/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/celestial/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/celestial/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/celestial/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/celestial/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/celestial/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/celestial/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/celestial/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/celestial/adult/forest.png",
+                "green": "assets/lpc/hat/magic/celestial/adult/green.png",
+                "gray": "assets/lpc/hat/magic/celestial/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/celestial/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/celestial/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/celestial/adult/black.png"
+              }
+            }
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/magic/celestial/adult/white.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/celestial/adult/white.png",
+                "tan": "assets/lpc/hat/magic/celestial/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/celestial/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/celestial/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/celestial/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/celestial/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/celestial/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/celestial/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/celestial/adult/red.png",
+                "rose": "assets/lpc/hat/magic/celestial/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/celestial/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/celestial/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/celestial/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/celestial/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/celestial/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/celestial/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/celestial/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/celestial/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/celestial/adult/forest.png",
+                "green": "assets/lpc/hat/magic/celestial/adult/green.png",
+                "gray": "assets/lpc/hat/magic/celestial/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/celestial/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/celestial/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/celestial/adult/black.png"
+              }
+            }
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/magic/celestial/adult/white.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/celestial/adult/white.png",
+                "tan": "assets/lpc/hat/magic/celestial/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/celestial/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/celestial/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/celestial/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/celestial/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/celestial/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/celestial/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/celestial/adult/red.png",
+                "rose": "assets/lpc/hat/magic/celestial/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/celestial/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/celestial/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/celestial/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/celestial/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/celestial/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/celestial/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/celestial/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/celestial/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/celestial/adult/forest.png",
+                "green": "assets/lpc/hat/magic/celestial/adult/green.png",
+                "gray": "assets/lpc/hat/magic/celestial/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/celestial/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/celestial/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/celestial/adult/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/magic/celestial/adult/white.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/celestial/adult/white.png",
+                "tan": "assets/lpc/hat/magic/celestial/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/celestial/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/celestial/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/celestial/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/celestial/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/celestial/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/celestial/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/celestial/adult/red.png",
+                "rose": "assets/lpc/hat/magic/celestial/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/celestial/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/celestial/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/celestial/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/celestial/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/celestial/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/celestial/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/celestial/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/celestial/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/celestial/adult/forest.png",
+                "green": "assets/lpc/hat/magic/celestial/adult/green.png",
+                "gray": "assets/lpc/hat/magic/celestial/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/celestial/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/celestial/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/celestial/adult/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapeu-lua",
+      "slot": "elmo",
+      "label": "Chapéu de lua",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/magic/celestial_moon/adult/white.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/celestial_moon/adult/white.png",
+                "tan": "assets/lpc/hat/magic/celestial_moon/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/celestial_moon/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/celestial_moon/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/celestial_moon/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/celestial_moon/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/celestial_moon/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/celestial_moon/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/celestial_moon/adult/red.png",
+                "rose": "assets/lpc/hat/magic/celestial_moon/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/celestial_moon/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/celestial_moon/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/celestial_moon/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/celestial_moon/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/celestial_moon/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/celestial_moon/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/celestial_moon/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/celestial_moon/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/celestial_moon/adult/forest.png",
+                "green": "assets/lpc/hat/magic/celestial_moon/adult/green.png",
+                "gray": "assets/lpc/hat/magic/celestial_moon/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/celestial_moon/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/celestial_moon/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/celestial_moon/adult/black.png"
+              }
+            }
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/magic/celestial_moon/adult/white.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/celestial_moon/adult/white.png",
+                "tan": "assets/lpc/hat/magic/celestial_moon/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/celestial_moon/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/celestial_moon/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/celestial_moon/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/celestial_moon/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/celestial_moon/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/celestial_moon/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/celestial_moon/adult/red.png",
+                "rose": "assets/lpc/hat/magic/celestial_moon/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/celestial_moon/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/celestial_moon/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/celestial_moon/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/celestial_moon/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/celestial_moon/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/celestial_moon/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/celestial_moon/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/celestial_moon/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/celestial_moon/adult/forest.png",
+                "green": "assets/lpc/hat/magic/celestial_moon/adult/green.png",
+                "gray": "assets/lpc/hat/magic/celestial_moon/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/celestial_moon/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/celestial_moon/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/celestial_moon/adult/black.png"
+              }
+            }
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/magic/celestial_moon/adult/white.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/celestial_moon/adult/white.png",
+                "tan": "assets/lpc/hat/magic/celestial_moon/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/celestial_moon/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/celestial_moon/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/celestial_moon/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/celestial_moon/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/celestial_moon/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/celestial_moon/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/celestial_moon/adult/red.png",
+                "rose": "assets/lpc/hat/magic/celestial_moon/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/celestial_moon/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/celestial_moon/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/celestial_moon/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/celestial_moon/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/celestial_moon/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/celestial_moon/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/celestial_moon/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/celestial_moon/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/celestial_moon/adult/forest.png",
+                "green": "assets/lpc/hat/magic/celestial_moon/adult/green.png",
+                "gray": "assets/lpc/hat/magic/celestial_moon/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/celestial_moon/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/celestial_moon/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/celestial_moon/adult/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/magic/celestial_moon/adult/white.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/magic/celestial_moon/adult/white.png",
+                "tan": "assets/lpc/hat/magic/celestial_moon/adult/tan.png",
+                "yellow": "assets/lpc/hat/magic/celestial_moon/adult/yellow.png",
+                "orange": "assets/lpc/hat/magic/celestial_moon/adult/orange.png",
+                "leather": "assets/lpc/hat/magic/celestial_moon/adult/leather.png",
+                "brown": "assets/lpc/hat/magic/celestial_moon/adult/brown.png",
+                "walnut": "assets/lpc/hat/magic/celestial_moon/adult/walnut.png",
+                "maroon": "assets/lpc/hat/magic/celestial_moon/adult/maroon.png",
+                "red": "assets/lpc/hat/magic/celestial_moon/adult/red.png",
+                "rose": "assets/lpc/hat/magic/celestial_moon/adult/rose.png",
+                "pink": "assets/lpc/hat/magic/celestial_moon/adult/pink.png",
+                "lavender": "assets/lpc/hat/magic/celestial_moon/adult/lavender.png",
+                "purple": "assets/lpc/hat/magic/celestial_moon/adult/purple.png",
+                "blue": "assets/lpc/hat/magic/celestial_moon/adult/blue.png",
+                "navy": "assets/lpc/hat/magic/celestial_moon/adult/navy.png",
+                "sky": "assets/lpc/hat/magic/celestial_moon/adult/sky.png",
+                "bluegray": "assets/lpc/hat/magic/celestial_moon/adult/bluegray.png",
+                "teal": "assets/lpc/hat/magic/celestial_moon/adult/teal.png",
+                "forest": "assets/lpc/hat/magic/celestial_moon/adult/forest.png",
+                "green": "assets/lpc/hat/magic/celestial_moon/adult/green.png",
+                "gray": "assets/lpc/hat/magic/celestial_moon/adult/gray.png",
+                "slate": "assets/lpc/hat/magic/celestial_moon/adult/slate.png",
+                "charcoal": "assets/lpc/hat/magic/celestial_moon/adult/charcoal.png",
+                "black": "assets/lpc/hat/magic/celestial_moon/adult/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cartola",
+      "slot": "elmo",
+      "label": "Cartola",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/formal/tophat/adult/base.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/formal/tophat/adult/white.png",
+                "tan": "assets/lpc/hat/formal/tophat/adult/tan.png",
+                "yellow": "assets/lpc/hat/formal/tophat/adult/yellow.png",
+                "orange": "assets/lpc/hat/formal/tophat/adult/orange.png",
+                "leather": "assets/lpc/hat/formal/tophat/adult/leather.png",
+                "brown": "assets/lpc/hat/formal/tophat/adult/brown.png",
+                "walnut": "assets/lpc/hat/formal/tophat/adult/walnut.png",
+                "maroon": "assets/lpc/hat/formal/tophat/adult/maroon.png",
+                "red": "assets/lpc/hat/formal/tophat/adult/red.png",
+                "rose": "assets/lpc/hat/formal/tophat/adult/rose.png",
+                "pink": "assets/lpc/hat/formal/tophat/adult/pink.png",
+                "lavender": "assets/lpc/hat/formal/tophat/adult/lavender.png",
+                "purple": "assets/lpc/hat/formal/tophat/adult/purple.png",
+                "blue": "assets/lpc/hat/formal/tophat/adult/blue.png",
+                "navy": "assets/lpc/hat/formal/tophat/adult/navy.png",
+                "sky": "assets/lpc/hat/formal/tophat/adult/sky.png",
+                "bluegray": "assets/lpc/hat/formal/tophat/adult/bluegray.png",
+                "teal": "assets/lpc/hat/formal/tophat/adult/teal.png",
+                "forest": "assets/lpc/hat/formal/tophat/adult/forest.png",
+                "green": "assets/lpc/hat/formal/tophat/adult/green.png",
+                "gray": "assets/lpc/hat/formal/tophat/adult/gray.png",
+                "slate": "assets/lpc/hat/formal/tophat/adult/slate.png",
+                "charcoal": "assets/lpc/hat/formal/tophat/adult/charcoal.png",
+                "black": "assets/lpc/hat/formal/tophat/adult/black.png"
+              }
+            }
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/formal/tophat/adult/base.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/formal/tophat/adult/white.png",
+                "tan": "assets/lpc/hat/formal/tophat/adult/tan.png",
+                "yellow": "assets/lpc/hat/formal/tophat/adult/yellow.png",
+                "orange": "assets/lpc/hat/formal/tophat/adult/orange.png",
+                "leather": "assets/lpc/hat/formal/tophat/adult/leather.png",
+                "brown": "assets/lpc/hat/formal/tophat/adult/brown.png",
+                "walnut": "assets/lpc/hat/formal/tophat/adult/walnut.png",
+                "maroon": "assets/lpc/hat/formal/tophat/adult/maroon.png",
+                "red": "assets/lpc/hat/formal/tophat/adult/red.png",
+                "rose": "assets/lpc/hat/formal/tophat/adult/rose.png",
+                "pink": "assets/lpc/hat/formal/tophat/adult/pink.png",
+                "lavender": "assets/lpc/hat/formal/tophat/adult/lavender.png",
+                "purple": "assets/lpc/hat/formal/tophat/adult/purple.png",
+                "blue": "assets/lpc/hat/formal/tophat/adult/blue.png",
+                "navy": "assets/lpc/hat/formal/tophat/adult/navy.png",
+                "sky": "assets/lpc/hat/formal/tophat/adult/sky.png",
+                "bluegray": "assets/lpc/hat/formal/tophat/adult/bluegray.png",
+                "teal": "assets/lpc/hat/formal/tophat/adult/teal.png",
+                "forest": "assets/lpc/hat/formal/tophat/adult/forest.png",
+                "green": "assets/lpc/hat/formal/tophat/adult/green.png",
+                "gray": "assets/lpc/hat/formal/tophat/adult/gray.png",
+                "slate": "assets/lpc/hat/formal/tophat/adult/slate.png",
+                "charcoal": "assets/lpc/hat/formal/tophat/adult/charcoal.png",
+                "black": "assets/lpc/hat/formal/tophat/adult/black.png"
+              }
+            }
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/formal/tophat/adult/base.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/formal/tophat/adult/white.png",
+                "tan": "assets/lpc/hat/formal/tophat/adult/tan.png",
+                "yellow": "assets/lpc/hat/formal/tophat/adult/yellow.png",
+                "orange": "assets/lpc/hat/formal/tophat/adult/orange.png",
+                "leather": "assets/lpc/hat/formal/tophat/adult/leather.png",
+                "brown": "assets/lpc/hat/formal/tophat/adult/brown.png",
+                "walnut": "assets/lpc/hat/formal/tophat/adult/walnut.png",
+                "maroon": "assets/lpc/hat/formal/tophat/adult/maroon.png",
+                "red": "assets/lpc/hat/formal/tophat/adult/red.png",
+                "rose": "assets/lpc/hat/formal/tophat/adult/rose.png",
+                "pink": "assets/lpc/hat/formal/tophat/adult/pink.png",
+                "lavender": "assets/lpc/hat/formal/tophat/adult/lavender.png",
+                "purple": "assets/lpc/hat/formal/tophat/adult/purple.png",
+                "blue": "assets/lpc/hat/formal/tophat/adult/blue.png",
+                "navy": "assets/lpc/hat/formal/tophat/adult/navy.png",
+                "sky": "assets/lpc/hat/formal/tophat/adult/sky.png",
+                "bluegray": "assets/lpc/hat/formal/tophat/adult/bluegray.png",
+                "teal": "assets/lpc/hat/formal/tophat/adult/teal.png",
+                "forest": "assets/lpc/hat/formal/tophat/adult/forest.png",
+                "green": "assets/lpc/hat/formal/tophat/adult/green.png",
+                "gray": "assets/lpc/hat/formal/tophat/adult/gray.png",
+                "slate": "assets/lpc/hat/formal/tophat/adult/slate.png",
+                "charcoal": "assets/lpc/hat/formal/tophat/adult/charcoal.png",
+                "black": "assets/lpc/hat/formal/tophat/adult/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/formal/tophat/adult/base.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/formal/tophat/adult/white.png",
+                "tan": "assets/lpc/hat/formal/tophat/adult/tan.png",
+                "yellow": "assets/lpc/hat/formal/tophat/adult/yellow.png",
+                "orange": "assets/lpc/hat/formal/tophat/adult/orange.png",
+                "leather": "assets/lpc/hat/formal/tophat/adult/leather.png",
+                "brown": "assets/lpc/hat/formal/tophat/adult/brown.png",
+                "walnut": "assets/lpc/hat/formal/tophat/adult/walnut.png",
+                "maroon": "assets/lpc/hat/formal/tophat/adult/maroon.png",
+                "red": "assets/lpc/hat/formal/tophat/adult/red.png",
+                "rose": "assets/lpc/hat/formal/tophat/adult/rose.png",
+                "pink": "assets/lpc/hat/formal/tophat/adult/pink.png",
+                "lavender": "assets/lpc/hat/formal/tophat/adult/lavender.png",
+                "purple": "assets/lpc/hat/formal/tophat/adult/purple.png",
+                "blue": "assets/lpc/hat/formal/tophat/adult/blue.png",
+                "navy": "assets/lpc/hat/formal/tophat/adult/navy.png",
+                "sky": "assets/lpc/hat/formal/tophat/adult/sky.png",
+                "bluegray": "assets/lpc/hat/formal/tophat/adult/bluegray.png",
+                "teal": "assets/lpc/hat/formal/tophat/adult/teal.png",
+                "forest": "assets/lpc/hat/formal/tophat/adult/forest.png",
+                "green": "assets/lpc/hat/formal/tophat/adult/green.png",
+                "gray": "assets/lpc/hat/formal/tophat/adult/gray.png",
+                "slate": "assets/lpc/hat/formal/tophat/adult/slate.png",
+                "charcoal": "assets/lpc/hat/formal/tophat/adult/charcoal.png",
+                "black": "assets/lpc/hat/formal/tophat/adult/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "chapeu-pena",
+      "slot": "elmo",
+      "label": "Chapéu com pena",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/pirate/cavalier/feather/adult/white.png",
+            "z": 131,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/pirate/cavalier/feather/adult/white.png",
+                "tan": "assets/lpc/hat/pirate/cavalier/feather/adult/tan.png",
+                "yellow": "assets/lpc/hat/pirate/cavalier/feather/adult/yellow.png",
+                "orange": "assets/lpc/hat/pirate/cavalier/feather/adult/orange.png",
+                "leather": "assets/lpc/hat/pirate/cavalier/feather/adult/leather.png",
+                "brown": "assets/lpc/hat/pirate/cavalier/feather/adult/brown.png",
+                "walnut": "assets/lpc/hat/pirate/cavalier/feather/adult/walnut.png",
+                "maroon": "assets/lpc/hat/pirate/cavalier/feather/adult/maroon.png",
+                "red": "assets/lpc/hat/pirate/cavalier/feather/adult/red.png",
+                "rose": "assets/lpc/hat/pirate/cavalier/feather/adult/rose.png",
+                "pink": "assets/lpc/hat/pirate/cavalier/feather/adult/pink.png",
+                "lavender": "assets/lpc/hat/pirate/cavalier/feather/adult/lavender.png",
+                "purple": "assets/lpc/hat/pirate/cavalier/feather/adult/purple.png",
+                "blue": "assets/lpc/hat/pirate/cavalier/feather/adult/blue.png",
+                "navy": "assets/lpc/hat/pirate/cavalier/feather/adult/navy.png",
+                "sky": "assets/lpc/hat/pirate/cavalier/feather/adult/sky.png",
+                "bluegray": "assets/lpc/hat/pirate/cavalier/feather/adult/bluegray.png",
+                "teal": "assets/lpc/hat/pirate/cavalier/feather/adult/teal.png",
+                "forest": "assets/lpc/hat/pirate/cavalier/feather/adult/forest.png",
+                "green": "assets/lpc/hat/pirate/cavalier/feather/adult/green.png",
+                "gray": "assets/lpc/hat/pirate/cavalier/feather/adult/gray.png",
+                "slate": "assets/lpc/hat/pirate/cavalier/feather/adult/slate.png",
+                "charcoal": "assets/lpc/hat/pirate/cavalier/feather/adult/charcoal.png",
+                "black": "assets/lpc/hat/pirate/cavalier/feather/adult/black.png"
+              }
+            }
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/pirate/cavalier/feather/adult/white.png",
+            "z": 131,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/pirate/cavalier/feather/adult/white.png",
+                "tan": "assets/lpc/hat/pirate/cavalier/feather/adult/tan.png",
+                "yellow": "assets/lpc/hat/pirate/cavalier/feather/adult/yellow.png",
+                "orange": "assets/lpc/hat/pirate/cavalier/feather/adult/orange.png",
+                "leather": "assets/lpc/hat/pirate/cavalier/feather/adult/leather.png",
+                "brown": "assets/lpc/hat/pirate/cavalier/feather/adult/brown.png",
+                "walnut": "assets/lpc/hat/pirate/cavalier/feather/adult/walnut.png",
+                "maroon": "assets/lpc/hat/pirate/cavalier/feather/adult/maroon.png",
+                "red": "assets/lpc/hat/pirate/cavalier/feather/adult/red.png",
+                "rose": "assets/lpc/hat/pirate/cavalier/feather/adult/rose.png",
+                "pink": "assets/lpc/hat/pirate/cavalier/feather/adult/pink.png",
+                "lavender": "assets/lpc/hat/pirate/cavalier/feather/adult/lavender.png",
+                "purple": "assets/lpc/hat/pirate/cavalier/feather/adult/purple.png",
+                "blue": "assets/lpc/hat/pirate/cavalier/feather/adult/blue.png",
+                "navy": "assets/lpc/hat/pirate/cavalier/feather/adult/navy.png",
+                "sky": "assets/lpc/hat/pirate/cavalier/feather/adult/sky.png",
+                "bluegray": "assets/lpc/hat/pirate/cavalier/feather/adult/bluegray.png",
+                "teal": "assets/lpc/hat/pirate/cavalier/feather/adult/teal.png",
+                "forest": "assets/lpc/hat/pirate/cavalier/feather/adult/forest.png",
+                "green": "assets/lpc/hat/pirate/cavalier/feather/adult/green.png",
+                "gray": "assets/lpc/hat/pirate/cavalier/feather/adult/gray.png",
+                "slate": "assets/lpc/hat/pirate/cavalier/feather/adult/slate.png",
+                "charcoal": "assets/lpc/hat/pirate/cavalier/feather/adult/charcoal.png",
+                "black": "assets/lpc/hat/pirate/cavalier/feather/adult/black.png"
+              }
+            }
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/pirate/cavalier/feather/adult/white.png",
+            "z": 131,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/pirate/cavalier/feather/adult/white.png",
+                "tan": "assets/lpc/hat/pirate/cavalier/feather/adult/tan.png",
+                "yellow": "assets/lpc/hat/pirate/cavalier/feather/adult/yellow.png",
+                "orange": "assets/lpc/hat/pirate/cavalier/feather/adult/orange.png",
+                "leather": "assets/lpc/hat/pirate/cavalier/feather/adult/leather.png",
+                "brown": "assets/lpc/hat/pirate/cavalier/feather/adult/brown.png",
+                "walnut": "assets/lpc/hat/pirate/cavalier/feather/adult/walnut.png",
+                "maroon": "assets/lpc/hat/pirate/cavalier/feather/adult/maroon.png",
+                "red": "assets/lpc/hat/pirate/cavalier/feather/adult/red.png",
+                "rose": "assets/lpc/hat/pirate/cavalier/feather/adult/rose.png",
+                "pink": "assets/lpc/hat/pirate/cavalier/feather/adult/pink.png",
+                "lavender": "assets/lpc/hat/pirate/cavalier/feather/adult/lavender.png",
+                "purple": "assets/lpc/hat/pirate/cavalier/feather/adult/purple.png",
+                "blue": "assets/lpc/hat/pirate/cavalier/feather/adult/blue.png",
+                "navy": "assets/lpc/hat/pirate/cavalier/feather/adult/navy.png",
+                "sky": "assets/lpc/hat/pirate/cavalier/feather/adult/sky.png",
+                "bluegray": "assets/lpc/hat/pirate/cavalier/feather/adult/bluegray.png",
+                "teal": "assets/lpc/hat/pirate/cavalier/feather/adult/teal.png",
+                "forest": "assets/lpc/hat/pirate/cavalier/feather/adult/forest.png",
+                "green": "assets/lpc/hat/pirate/cavalier/feather/adult/green.png",
+                "gray": "assets/lpc/hat/pirate/cavalier/feather/adult/gray.png",
+                "slate": "assets/lpc/hat/pirate/cavalier/feather/adult/slate.png",
+                "charcoal": "assets/lpc/hat/pirate/cavalier/feather/adult/charcoal.png",
+                "black": "assets/lpc/hat/pirate/cavalier/feather/adult/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/pirate/cavalier/feather/adult/white.png",
+            "z": 131,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/pirate/cavalier/feather/adult/white.png",
+                "tan": "assets/lpc/hat/pirate/cavalier/feather/adult/tan.png",
+                "yellow": "assets/lpc/hat/pirate/cavalier/feather/adult/yellow.png",
+                "orange": "assets/lpc/hat/pirate/cavalier/feather/adult/orange.png",
+                "leather": "assets/lpc/hat/pirate/cavalier/feather/adult/leather.png",
+                "brown": "assets/lpc/hat/pirate/cavalier/feather/adult/brown.png",
+                "walnut": "assets/lpc/hat/pirate/cavalier/feather/adult/walnut.png",
+                "maroon": "assets/lpc/hat/pirate/cavalier/feather/adult/maroon.png",
+                "red": "assets/lpc/hat/pirate/cavalier/feather/adult/red.png",
+                "rose": "assets/lpc/hat/pirate/cavalier/feather/adult/rose.png",
+                "pink": "assets/lpc/hat/pirate/cavalier/feather/adult/pink.png",
+                "lavender": "assets/lpc/hat/pirate/cavalier/feather/adult/lavender.png",
+                "purple": "assets/lpc/hat/pirate/cavalier/feather/adult/purple.png",
+                "blue": "assets/lpc/hat/pirate/cavalier/feather/adult/blue.png",
+                "navy": "assets/lpc/hat/pirate/cavalier/feather/adult/navy.png",
+                "sky": "assets/lpc/hat/pirate/cavalier/feather/adult/sky.png",
+                "bluegray": "assets/lpc/hat/pirate/cavalier/feather/adult/bluegray.png",
+                "teal": "assets/lpc/hat/pirate/cavalier/feather/adult/teal.png",
+                "forest": "assets/lpc/hat/pirate/cavalier/feather/adult/forest.png",
+                "green": "assets/lpc/hat/pirate/cavalier/feather/adult/green.png",
+                "gray": "assets/lpc/hat/pirate/cavalier/feather/adult/gray.png",
+                "slate": "assets/lpc/hat/pirate/cavalier/feather/adult/slate.png",
+                "charcoal": "assets/lpc/hat/pirate/cavalier/feather/adult/charcoal.png",
+                "black": "assets/lpc/hat/pirate/cavalier/feather/adult/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tricornio",
+      "slot": "elmo",
+      "label": "Tricórnio",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/pirate/tricorne/basic/adult/black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/pirate/tricorne/basic/adult/white.png",
+                "tan": "assets/lpc/hat/pirate/tricorne/basic/adult/tan.png",
+                "yellow": "assets/lpc/hat/pirate/tricorne/basic/adult/yellow.png",
+                "orange": "assets/lpc/hat/pirate/tricorne/basic/adult/orange.png",
+                "leather": "assets/lpc/hat/pirate/tricorne/basic/adult/leather.png",
+                "brown": "assets/lpc/hat/pirate/tricorne/basic/adult/brown.png",
+                "walnut": "assets/lpc/hat/pirate/tricorne/basic/adult/walnut.png",
+                "maroon": "assets/lpc/hat/pirate/tricorne/basic/adult/maroon.png",
+                "red": "assets/lpc/hat/pirate/tricorne/basic/adult/red.png",
+                "rose": "assets/lpc/hat/pirate/tricorne/basic/adult/rose.png",
+                "pink": "assets/lpc/hat/pirate/tricorne/basic/adult/pink.png",
+                "lavender": "assets/lpc/hat/pirate/tricorne/basic/adult/lavender.png",
+                "purple": "assets/lpc/hat/pirate/tricorne/basic/adult/purple.png",
+                "blue": "assets/lpc/hat/pirate/tricorne/basic/adult/blue.png",
+                "navy": "assets/lpc/hat/pirate/tricorne/basic/adult/navy.png",
+                "sky": "assets/lpc/hat/pirate/tricorne/basic/adult/sky.png",
+                "bluegray": "assets/lpc/hat/pirate/tricorne/basic/adult/bluegray.png",
+                "teal": "assets/lpc/hat/pirate/tricorne/basic/adult/teal.png",
+                "forest": "assets/lpc/hat/pirate/tricorne/basic/adult/forest.png",
+                "green": "assets/lpc/hat/pirate/tricorne/basic/adult/green.png",
+                "gray": "assets/lpc/hat/pirate/tricorne/basic/adult/gray.png",
+                "slate": "assets/lpc/hat/pirate/tricorne/basic/adult/slate.png",
+                "charcoal": "assets/lpc/hat/pirate/tricorne/basic/adult/charcoal.png",
+                "black": "assets/lpc/hat/pirate/tricorne/basic/adult/black.png"
+              }
+            }
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/pirate/tricorne/basic/adult/black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/pirate/tricorne/basic/adult/white.png",
+                "tan": "assets/lpc/hat/pirate/tricorne/basic/adult/tan.png",
+                "yellow": "assets/lpc/hat/pirate/tricorne/basic/adult/yellow.png",
+                "orange": "assets/lpc/hat/pirate/tricorne/basic/adult/orange.png",
+                "leather": "assets/lpc/hat/pirate/tricorne/basic/adult/leather.png",
+                "brown": "assets/lpc/hat/pirate/tricorne/basic/adult/brown.png",
+                "walnut": "assets/lpc/hat/pirate/tricorne/basic/adult/walnut.png",
+                "maroon": "assets/lpc/hat/pirate/tricorne/basic/adult/maroon.png",
+                "red": "assets/lpc/hat/pirate/tricorne/basic/adult/red.png",
+                "rose": "assets/lpc/hat/pirate/tricorne/basic/adult/rose.png",
+                "pink": "assets/lpc/hat/pirate/tricorne/basic/adult/pink.png",
+                "lavender": "assets/lpc/hat/pirate/tricorne/basic/adult/lavender.png",
+                "purple": "assets/lpc/hat/pirate/tricorne/basic/adult/purple.png",
+                "blue": "assets/lpc/hat/pirate/tricorne/basic/adult/blue.png",
+                "navy": "assets/lpc/hat/pirate/tricorne/basic/adult/navy.png",
+                "sky": "assets/lpc/hat/pirate/tricorne/basic/adult/sky.png",
+                "bluegray": "assets/lpc/hat/pirate/tricorne/basic/adult/bluegray.png",
+                "teal": "assets/lpc/hat/pirate/tricorne/basic/adult/teal.png",
+                "forest": "assets/lpc/hat/pirate/tricorne/basic/adult/forest.png",
+                "green": "assets/lpc/hat/pirate/tricorne/basic/adult/green.png",
+                "gray": "assets/lpc/hat/pirate/tricorne/basic/adult/gray.png",
+                "slate": "assets/lpc/hat/pirate/tricorne/basic/adult/slate.png",
+                "charcoal": "assets/lpc/hat/pirate/tricorne/basic/adult/charcoal.png",
+                "black": "assets/lpc/hat/pirate/tricorne/basic/adult/black.png"
+              }
+            }
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/pirate/tricorne/basic/adult/black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/pirate/tricorne/basic/adult/white.png",
+                "tan": "assets/lpc/hat/pirate/tricorne/basic/adult/tan.png",
+                "yellow": "assets/lpc/hat/pirate/tricorne/basic/adult/yellow.png",
+                "orange": "assets/lpc/hat/pirate/tricorne/basic/adult/orange.png",
+                "leather": "assets/lpc/hat/pirate/tricorne/basic/adult/leather.png",
+                "brown": "assets/lpc/hat/pirate/tricorne/basic/adult/brown.png",
+                "walnut": "assets/lpc/hat/pirate/tricorne/basic/adult/walnut.png",
+                "maroon": "assets/lpc/hat/pirate/tricorne/basic/adult/maroon.png",
+                "red": "assets/lpc/hat/pirate/tricorne/basic/adult/red.png",
+                "rose": "assets/lpc/hat/pirate/tricorne/basic/adult/rose.png",
+                "pink": "assets/lpc/hat/pirate/tricorne/basic/adult/pink.png",
+                "lavender": "assets/lpc/hat/pirate/tricorne/basic/adult/lavender.png",
+                "purple": "assets/lpc/hat/pirate/tricorne/basic/adult/purple.png",
+                "blue": "assets/lpc/hat/pirate/tricorne/basic/adult/blue.png",
+                "navy": "assets/lpc/hat/pirate/tricorne/basic/adult/navy.png",
+                "sky": "assets/lpc/hat/pirate/tricorne/basic/adult/sky.png",
+                "bluegray": "assets/lpc/hat/pirate/tricorne/basic/adult/bluegray.png",
+                "teal": "assets/lpc/hat/pirate/tricorne/basic/adult/teal.png",
+                "forest": "assets/lpc/hat/pirate/tricorne/basic/adult/forest.png",
+                "green": "assets/lpc/hat/pirate/tricorne/basic/adult/green.png",
+                "gray": "assets/lpc/hat/pirate/tricorne/basic/adult/gray.png",
+                "slate": "assets/lpc/hat/pirate/tricorne/basic/adult/slate.png",
+                "charcoal": "assets/lpc/hat/pirate/tricorne/basic/adult/charcoal.png",
+                "black": "assets/lpc/hat/pirate/tricorne/basic/adult/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/pirate/tricorne/basic/adult/black.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/pirate/tricorne/basic/adult/white.png",
+                "tan": "assets/lpc/hat/pirate/tricorne/basic/adult/tan.png",
+                "yellow": "assets/lpc/hat/pirate/tricorne/basic/adult/yellow.png",
+                "orange": "assets/lpc/hat/pirate/tricorne/basic/adult/orange.png",
+                "leather": "assets/lpc/hat/pirate/tricorne/basic/adult/leather.png",
+                "brown": "assets/lpc/hat/pirate/tricorne/basic/adult/brown.png",
+                "walnut": "assets/lpc/hat/pirate/tricorne/basic/adult/walnut.png",
+                "maroon": "assets/lpc/hat/pirate/tricorne/basic/adult/maroon.png",
+                "red": "assets/lpc/hat/pirate/tricorne/basic/adult/red.png",
+                "rose": "assets/lpc/hat/pirate/tricorne/basic/adult/rose.png",
+                "pink": "assets/lpc/hat/pirate/tricorne/basic/adult/pink.png",
+                "lavender": "assets/lpc/hat/pirate/tricorne/basic/adult/lavender.png",
+                "purple": "assets/lpc/hat/pirate/tricorne/basic/adult/purple.png",
+                "blue": "assets/lpc/hat/pirate/tricorne/basic/adult/blue.png",
+                "navy": "assets/lpc/hat/pirate/tricorne/basic/adult/navy.png",
+                "sky": "assets/lpc/hat/pirate/tricorne/basic/adult/sky.png",
+                "bluegray": "assets/lpc/hat/pirate/tricorne/basic/adult/bluegray.png",
+                "teal": "assets/lpc/hat/pirate/tricorne/basic/adult/teal.png",
+                "forest": "assets/lpc/hat/pirate/tricorne/basic/adult/forest.png",
+                "green": "assets/lpc/hat/pirate/tricorne/basic/adult/green.png",
+                "gray": "assets/lpc/hat/pirate/tricorne/basic/adult/gray.png",
+                "slate": "assets/lpc/hat/pirate/tricorne/basic/adult/slate.png",
+                "charcoal": "assets/lpc/hat/pirate/tricorne/basic/adult/charcoal.png",
+                "black": "assets/lpc/hat/pirate/tricorne/basic/adult/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "gorro-couro",
+      "slot": "elmo",
+      "label": "Gorro de couro",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/cloth/leather_cap/adult/base.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/cloth/leather_cap/adult/white.png",
+                "tan": "assets/lpc/hat/cloth/leather_cap/adult/tan.png",
+                "yellow": "assets/lpc/hat/cloth/leather_cap/adult/yellow.png",
+                "orange": "assets/lpc/hat/cloth/leather_cap/adult/orange.png",
+                "leather": "assets/lpc/hat/cloth/leather_cap/adult/leather.png",
+                "brown": "assets/lpc/hat/cloth/leather_cap/adult/brown.png",
+                "walnut": "assets/lpc/hat/cloth/leather_cap/adult/walnut.png",
+                "maroon": "assets/lpc/hat/cloth/leather_cap/adult/maroon.png",
+                "red": "assets/lpc/hat/cloth/leather_cap/adult/red.png",
+                "rose": "assets/lpc/hat/cloth/leather_cap/adult/rose.png",
+                "pink": "assets/lpc/hat/cloth/leather_cap/adult/pink.png",
+                "lavender": "assets/lpc/hat/cloth/leather_cap/adult/lavender.png",
+                "purple": "assets/lpc/hat/cloth/leather_cap/adult/purple.png",
+                "blue": "assets/lpc/hat/cloth/leather_cap/adult/blue.png",
+                "navy": "assets/lpc/hat/cloth/leather_cap/adult/navy.png",
+                "sky": "assets/lpc/hat/cloth/leather_cap/adult/sky.png",
+                "bluegray": "assets/lpc/hat/cloth/leather_cap/adult/bluegray.png",
+                "teal": "assets/lpc/hat/cloth/leather_cap/adult/teal.png",
+                "forest": "assets/lpc/hat/cloth/leather_cap/adult/forest.png",
+                "green": "assets/lpc/hat/cloth/leather_cap/adult/green.png",
+                "gray": "assets/lpc/hat/cloth/leather_cap/adult/gray.png",
+                "slate": "assets/lpc/hat/cloth/leather_cap/adult/slate.png",
+                "charcoal": "assets/lpc/hat/cloth/leather_cap/adult/charcoal.png",
+                "black": "assets/lpc/hat/cloth/leather_cap/adult/black.png"
+              }
+            }
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/cloth/leather_cap/adult/base.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/cloth/leather_cap/adult/white.png",
+                "tan": "assets/lpc/hat/cloth/leather_cap/adult/tan.png",
+                "yellow": "assets/lpc/hat/cloth/leather_cap/adult/yellow.png",
+                "orange": "assets/lpc/hat/cloth/leather_cap/adult/orange.png",
+                "leather": "assets/lpc/hat/cloth/leather_cap/adult/leather.png",
+                "brown": "assets/lpc/hat/cloth/leather_cap/adult/brown.png",
+                "walnut": "assets/lpc/hat/cloth/leather_cap/adult/walnut.png",
+                "maroon": "assets/lpc/hat/cloth/leather_cap/adult/maroon.png",
+                "red": "assets/lpc/hat/cloth/leather_cap/adult/red.png",
+                "rose": "assets/lpc/hat/cloth/leather_cap/adult/rose.png",
+                "pink": "assets/lpc/hat/cloth/leather_cap/adult/pink.png",
+                "lavender": "assets/lpc/hat/cloth/leather_cap/adult/lavender.png",
+                "purple": "assets/lpc/hat/cloth/leather_cap/adult/purple.png",
+                "blue": "assets/lpc/hat/cloth/leather_cap/adult/blue.png",
+                "navy": "assets/lpc/hat/cloth/leather_cap/adult/navy.png",
+                "sky": "assets/lpc/hat/cloth/leather_cap/adult/sky.png",
+                "bluegray": "assets/lpc/hat/cloth/leather_cap/adult/bluegray.png",
+                "teal": "assets/lpc/hat/cloth/leather_cap/adult/teal.png",
+                "forest": "assets/lpc/hat/cloth/leather_cap/adult/forest.png",
+                "green": "assets/lpc/hat/cloth/leather_cap/adult/green.png",
+                "gray": "assets/lpc/hat/cloth/leather_cap/adult/gray.png",
+                "slate": "assets/lpc/hat/cloth/leather_cap/adult/slate.png",
+                "charcoal": "assets/lpc/hat/cloth/leather_cap/adult/charcoal.png",
+                "black": "assets/lpc/hat/cloth/leather_cap/adult/black.png"
+              }
+            }
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/cloth/leather_cap/adult/base.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/cloth/leather_cap/adult/white.png",
+                "tan": "assets/lpc/hat/cloth/leather_cap/adult/tan.png",
+                "yellow": "assets/lpc/hat/cloth/leather_cap/adult/yellow.png",
+                "orange": "assets/lpc/hat/cloth/leather_cap/adult/orange.png",
+                "leather": "assets/lpc/hat/cloth/leather_cap/adult/leather.png",
+                "brown": "assets/lpc/hat/cloth/leather_cap/adult/brown.png",
+                "walnut": "assets/lpc/hat/cloth/leather_cap/adult/walnut.png",
+                "maroon": "assets/lpc/hat/cloth/leather_cap/adult/maroon.png",
+                "red": "assets/lpc/hat/cloth/leather_cap/adult/red.png",
+                "rose": "assets/lpc/hat/cloth/leather_cap/adult/rose.png",
+                "pink": "assets/lpc/hat/cloth/leather_cap/adult/pink.png",
+                "lavender": "assets/lpc/hat/cloth/leather_cap/adult/lavender.png",
+                "purple": "assets/lpc/hat/cloth/leather_cap/adult/purple.png",
+                "blue": "assets/lpc/hat/cloth/leather_cap/adult/blue.png",
+                "navy": "assets/lpc/hat/cloth/leather_cap/adult/navy.png",
+                "sky": "assets/lpc/hat/cloth/leather_cap/adult/sky.png",
+                "bluegray": "assets/lpc/hat/cloth/leather_cap/adult/bluegray.png",
+                "teal": "assets/lpc/hat/cloth/leather_cap/adult/teal.png",
+                "forest": "assets/lpc/hat/cloth/leather_cap/adult/forest.png",
+                "green": "assets/lpc/hat/cloth/leather_cap/adult/green.png",
+                "gray": "assets/lpc/hat/cloth/leather_cap/adult/gray.png",
+                "slate": "assets/lpc/hat/cloth/leather_cap/adult/slate.png",
+                "charcoal": "assets/lpc/hat/cloth/leather_cap/adult/charcoal.png",
+                "black": "assets/lpc/hat/cloth/leather_cap/adult/black.png"
+              }
+            }
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/cloth/leather_cap/adult/base.png",
+            "z": 130,
+            "recolor": [],
+            "colors": {
+              "channel": "hat",
+              "files": {
+                "white": "assets/lpc/hat/cloth/leather_cap/adult/white.png",
+                "tan": "assets/lpc/hat/cloth/leather_cap/adult/tan.png",
+                "yellow": "assets/lpc/hat/cloth/leather_cap/adult/yellow.png",
+                "orange": "assets/lpc/hat/cloth/leather_cap/adult/orange.png",
+                "leather": "assets/lpc/hat/cloth/leather_cap/adult/leather.png",
+                "brown": "assets/lpc/hat/cloth/leather_cap/adult/brown.png",
+                "walnut": "assets/lpc/hat/cloth/leather_cap/adult/walnut.png",
+                "maroon": "assets/lpc/hat/cloth/leather_cap/adult/maroon.png",
+                "red": "assets/lpc/hat/cloth/leather_cap/adult/red.png",
+                "rose": "assets/lpc/hat/cloth/leather_cap/adult/rose.png",
+                "pink": "assets/lpc/hat/cloth/leather_cap/adult/pink.png",
+                "lavender": "assets/lpc/hat/cloth/leather_cap/adult/lavender.png",
+                "purple": "assets/lpc/hat/cloth/leather_cap/adult/purple.png",
+                "blue": "assets/lpc/hat/cloth/leather_cap/adult/blue.png",
+                "navy": "assets/lpc/hat/cloth/leather_cap/adult/navy.png",
+                "sky": "assets/lpc/hat/cloth/leather_cap/adult/sky.png",
+                "bluegray": "assets/lpc/hat/cloth/leather_cap/adult/bluegray.png",
+                "teal": "assets/lpc/hat/cloth/leather_cap/adult/teal.png",
+                "forest": "assets/lpc/hat/cloth/leather_cap/adult/forest.png",
+                "green": "assets/lpc/hat/cloth/leather_cap/adult/green.png",
+                "gray": "assets/lpc/hat/cloth/leather_cap/adult/gray.png",
+                "slate": "assets/lpc/hat/cloth/leather_cap/adult/slate.png",
+                "charcoal": "assets/lpc/hat/cloth/leather_cap/adult/charcoal.png",
+                "black": "assets/lpc/hat/cloth/leather_cap/adult/black.png"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "capuz",
+      "slot": "elmo",
+      "label": "Capuz",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/cloth/hood/adult.png",
+            "z": 130,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/cloth/hood/adult.png",
+            "z": 130,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/cloth/hood/adult.png",
+            "z": 130,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/cloth/hood/adult.png",
+            "z": 130,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bandana",
+      "slot": "elmo",
+      "label": "Bandana",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/cloth/bandana/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/cloth/bandana/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/cloth/bandana/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/cloth/bandana/adult.png",
+            "z": 120,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "laco",
+      "slot": "elmo",
+      "label": "Laço de cabelo",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/headband/hairtie/adult.png",
+            "z": 125,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/headband/hairtie/adult.png",
+            "z": 125,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/headband/hairtie/adult.png",
+            "z": 125,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/headband/hairtie/adult.png",
+            "z": 125,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "hat"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tiara",
+      "slot": "elmo",
+      "label": "Tiara",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/formal/tiara/adult/tiara_gold.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/formal/tiara/adult/tiara_gold.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/formal/tiara/adult/tiara_gold.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/formal/tiara/adult/tiara_gold.png",
+            "z": 130,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "coroa",
+      "slot": "elmo",
+      "label": "Coroa",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/hat/formal/crown/adult/crown_gold.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/hat/formal/crown/adult/crown_gold.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/hat/formal/crown/adult/crown_gold.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/formal/crown/adult/crown_gold.png",
+            "z": 130,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "colar",
+      "slot": "acessorio",
+      "label": "Colar",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/neck/necklace/female/gold.png",
+            "z": 80,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/neck/necklace/female/gold.png",
+            "z": 80,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/neck/necklace/female/gold.png",
+            "z": 80,
+            "recolor": []
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/neck/necklace/female/gold.png",
+            "z": 80,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "brincos",
+      "slot": "acessorio",
+      "label": "Brincos",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/facial/earrings/stud/male/gold.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/facial/earrings/stud/male/gold.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/facial/earrings/stud/female/gold.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/facial/earrings/stud/female/gold.png",
+            "z": 115,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "oculos",
+      "slot": "acessorio",
+      "label": "Óculos redondos",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/facial/glasses/round/adult/base.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/facial/glasses/round/adult/base.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/facial/glasses/round/adult/base.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/facial/glasses/round/adult/base.png",
+            "z": 115,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "tapa-olho",
+      "slot": "acessorio",
+      "label": "Tapa-olho",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/facial/patches/eyepatch/left/adult/black.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/facial/patches/eyepatch/left/adult/black.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/facial/patches/eyepatch/left/adult/black.png",
+            "z": 115,
+            "recolor": []
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/facial/patches/eyepatch/left/adult/black.png",
+            "z": 115,
+            "recolor": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "cachecol",
+      "slot": "acessorio",
+      "label": "Cachecol",
+      "layers": {
+        "male": [
+          {
+            "file": "assets/lpc/neck/scarf.png",
+            "z": 90,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:red"
+              }
+            ]
+          }
+        ],
+        "muscular": [
+          {
+            "file": "assets/lpc/neck/scarf.png",
+            "z": 90,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:red"
+              }
+            ]
+          }
+        ],
+        "teen": [
+          {
+            "file": "assets/lpc/neck/scarf.png",
+            "z": 90,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:red"
+              }
+            ]
+          }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/neck/scarf.png",
+            "z": 90,
+            "recolor": [
+              {
+                "material": "cloth",
+                "base": "white",
+                "role": "fixed:red"
               }
             ]
           }
@@ -2374,6 +6138,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hat/helmet/nasal/adult.png",
+            "z": 130,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hat/helmet/nasal/adult.png",
             "z": 130,
@@ -2407,6 +6178,13 @@
             "z": 125,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/helmet/mail/adult.png",
+            "z": 125,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2430,6 +6208,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/hat/helmet/kettle/adult.png",
+            "z": 135,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/hat/helmet/kettle/adult.png",
             "z": 135,
@@ -2463,6 +6248,13 @@
             "z": 130,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/hat/helmet/barbarian_viking/adult.png",
+            "z": 130,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2491,6 +6283,13 @@
             "z": 60,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/torso/armour/leather/female.png",
+            "z": 60,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2514,6 +6313,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/torso/chainmail/female.png",
+            "z": 50,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/torso/chainmail/female.png",
             "z": 50,
@@ -2547,6 +6353,13 @@
             "z": 60,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/torso/armour/legion/female.png",
+            "z": 60,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2575,6 +6388,13 @@
             "z": 60,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/torso/armour/plate/female.png",
+            "z": 60,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2598,6 +6418,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/legs/armour/plate/thin.png",
+            "z": 20,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/legs/armour/plate/thin.png",
             "z": 20,
@@ -2631,6 +6458,13 @@
             "z": 15,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/feet/armour/plate/thin.png",
+            "z": 15,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2654,6 +6488,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/shield/round/brown.png",
+            "z": 110,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/shield/round/brown.png",
             "z": 110,
@@ -2702,6 +6543,18 @@
             "z": 115,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/shield/heater/revised/wood/fg.png",
+            "z": 110,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/shield/heater/revised/trim/fg.png",
+            "z": 115,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2730,6 +6583,13 @@
             "z": 110,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/shield/kite/female/kite_gray.png",
+            "z": 110,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2753,6 +6613,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/weapon/sword/dagger/dagger.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/weapon/sword/dagger/dagger.png",
             "z": 140,
@@ -2786,6 +6653,13 @@
             "z": 140,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/weapon/sword/arming/universal/fg/steel.png",
+            "z": 140,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2809,6 +6683,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/weapon/sword/rapier/rapier.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/weapon/sword/rapier/rapier.png",
             "z": 140,
@@ -2842,6 +6723,13 @@
             "z": 140,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/weapon/sword/saber/saber.png",
+            "z": 140,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2870,6 +6758,13 @@
             "z": 140,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/weapon/sword/longsword/longsword.png",
+            "z": 140,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2893,6 +6788,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/tools/axe/thin.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/tools/axe/thin.png",
             "z": 140,
@@ -2941,6 +6843,18 @@
             "z": 140,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/weapon/blunt/waraxe/behind/waraxe.png",
+            "z": 9,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/blunt/waraxe/waraxe.png",
+            "z": 140,
+            "recolor": []
+          }
         ]
       }
     },
@@ -2964,6 +6878,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/weapon/blunt/mace/mace.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/weapon/blunt/mace/mace.png",
             "z": 140,
@@ -2997,6 +6918,13 @@
             "z": 140,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/tools/hammer/thin.png",
+            "z": 140,
+            "recolor": []
+          }
         ]
       }
     },
@@ -3020,6 +6948,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/weapon/blunt/flail/flail.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/weapon/blunt/flail/flail.png",
             "z": 140,
@@ -3068,6 +7003,18 @@
             "z": 9,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/weapon/polearm/spear/foreground/medium.png",
+            "z": 140,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/polearm/spear/background/medium.png",
+            "z": 9,
+            "recolor": []
+          }
         ]
       }
     },
@@ -3091,6 +7038,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/weapon/magic/simple/foreground/simple.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/weapon/magic/simple/foreground/simple.png",
             "z": 140,
@@ -3139,6 +7093,18 @@
             "z": 140,
             "recolor": []
           }
+        ],
+        "female": [
+          {
+            "file": "assets/lpc/weapon/polearm/halberd/behind/halberd.png",
+            "z": 8,
+            "recolor": []
+          },
+          {
+            "file": "assets/lpc/weapon/polearm/halberd/halberd.png",
+            "z": 140,
+            "recolor": []
+          }
         ]
       }
     },
@@ -3162,6 +7128,13 @@
           }
         ],
         "teen": [
+          {
+            "file": "assets/lpc/weapon/ranged/crossbow/foreground/crossbow.png",
+            "z": 140,
+            "recolor": []
+          }
+        ],
+        "female": [
           {
             "file": "assets/lpc/weapon/ranged/crossbow/foreground/crossbow.png",
             "z": 140,

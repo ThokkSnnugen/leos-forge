@@ -1,5 +1,5 @@
 import { SPRITES } from '../../avatar/catalog';
-import { bodyTypeFor, type AvatarSource } from '../../avatar/compose';
+import { sourceBody, type AvatarSource } from '../../avatar/compose';
 import { MAX_DRAW_HEIGHT_CM, MIN_DRAW_HEIGHT_CM, stageLayout } from '../../avatar/scale';
 import { DEFAULT_AVATAR_COLORS } from '../../character/factory';
 import { NO_PART } from '../../data/avatar';
@@ -12,6 +12,7 @@ const REFERENCE_FIGURE: AvatarSource = {
   avatar: {
     presetId: null,
     layers: { cabelo: NO_PART, barba: NO_PART, tronco: NO_PART, pernas: NO_PART, pes: NO_PART },
+    bodyShape: 'masculino',
     ...DEFAULT_AVATAR_COLORS,
   },
   equipment: { weaponIds: [], armorId: 'nenhuma', shieldId: 'nenhum' },
@@ -26,7 +27,7 @@ function caption(heightCm: number | null): string {
 }
 
 export function HeightStage({ source, heightCm, name }: { source: AvatarSource; heightCm: number | null; name: string }) {
-  const layout = stageLayout(heightCm, SPRITES.metrics[bodyTypeFor(source.raceId)], SPRITES.metrics.male);
+  const layout = stageLayout(heightCm, SPRITES.metrics[sourceBody(source)], SPRITES.metrics.male);
   return (
     <figure className="height-stage">
       <div className="height-stage-area" style={{ width: layout.width, height: layout.height }}>

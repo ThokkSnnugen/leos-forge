@@ -189,6 +189,42 @@
     ]
   },
   {
+    "path": "body/bodies/female",
+    "authors": [
+      "Benjamin K. Smith (BenCreating)",
+      "bluecarrot16",
+      "TheraHedwig",
+      "Evert",
+      "MuffinElZangano",
+      "Durrani",
+      "Pierre Vigier (pvigier)",
+      "ElizaWy",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-ladies",
+      "https://opengameart.org/content/lpc-7-womens-shirts",
+      "https://opengameart.org/content/lpc-jump-expanded",
+      "https://opengameart.org/content/lpc-be-seated",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://gitlab.com/vagabondgame/lpc-characters",
+      "https://opengameart.org/content/lpc-male-jumping-animation-by-durrani",
+      "https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle"
+    ],
+    "notes": "see details at https://opengameart.org/content/lpc-character-bases",
+    "usedBy": [
+      "Corpo"
+    ]
+  },
+  {
     "path": "body/bodies/male",
     "authors": [
       "bluecarrot16",
@@ -294,6 +330,214 @@
     ]
   },
   {
+    "path": "cape/solid/bg",
+    "authors": [
+      "Nila122",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more",
+      "https://opengameart.org/content/lpc-roman-armor"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Capa"
+    ]
+  },
+  {
+    "path": "cape/solid/fg",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more",
+      "https://opengameart.org/content/lpc-roman-armor",
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Capa"
+    ]
+  },
+  {
+    "path": "cape/tattered/bg",
+    "authors": [
+      "Nila122",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more",
+      "https://opengameart.org/content/lpc-roman-armor"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Capa rasgada"
+    ]
+  },
+  {
+    "path": "cape/tattered/fg",
+    "authors": [
+      "Nila122",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more",
+      "https://opengameart.org/content/lpc-roman-armor"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Capa rasgada"
+    ]
+  },
+  {
+    "path": "dress/bodice",
+    "authors": [
+      "bluecarrot16",
+      "Matthew Krohn (makrohn)",
+      "Lanea Zimmerman (Sharm)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-dress-in-combat-poses",
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "original princess.xcf by Sharm, extended to all poses by makrohn, edited to v3 bases and animation cleanup by bluecarrot16",
+    "usedBy": [
+      "Vestido de corpete"
+    ]
+  },
+  {
+    "path": "dress/kimono/normal",
+    "authors": [
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0+",
+      "CC-BY 3.0+"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-kimono-relm"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Quimono"
+    ]
+  },
+  {
+    "path": "dress/sash",
+    "authors": [
+      "bluecarrot16",
+      "Thane Brimhall (pennomi)",
+      "laetissima",
+      "Matthew Krohn (makrohn)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-2-characters"
+    ],
+    "notes": "adapted to v3 bases and recolored by bluecarrot16",
+    "usedBy": [
+      "Vestido com faixa"
+    ]
+  },
+  {
+    "path": "dress/slit",
+    "authors": [
+      "Nila122",
+      "ElizaWy",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-clothes-and-hair",
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "original \"TightDress\" by Nila122, by ElizaWy, extended to all animation frames and edited for v3 bases by bluecarrot16",
+    "usedBy": [
+      "Vestido com fenda"
+    ]
+  },
+  {
+    "path": "facial/earrings/stud",
+    "authors": [
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-jewelry"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Brincos"
+    ]
+  },
+  {
+    "path": "facial/glasses/round",
+    "authors": [
+      "bluecarrot16",
+      "Thane Brimhall (pennomi)",
+      "laetissima"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/clothing-facial-features-and-ui-elements",
+      "https://opengameart.org/content/lpc-gentleman"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Óculos redondos"
+    ]
+  },
+  {
+    "path": "facial/patches/eyepatch",
+    "authors": [
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-pirates",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Tapa-olho"
+    ]
+  },
+  {
     "path": "feet/armour/plate",
     "authors": [
       "Matthew Krohn (makrohn)",
@@ -352,6 +596,64 @@
     ]
   },
   {
+    "path": "feet/boots/fold",
+    "authors": [
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0+",
+      "CC-BY 3.0+"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-kimono-relm",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Botas de cano dobrado"
+    ]
+  },
+  {
+    "path": "feet/boots/rimmed",
+    "authors": [
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0+",
+      "CC-BY 3.0+"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-kimono-relm",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Botas com aba"
+    ]
+  },
+  {
+    "path": "feet/sandals",
+    "authors": [
+      "Nila122",
+      "JaidynReiman",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-roman-armor",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "edited for v3 bases by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
+    "usedBy": [
+      "Sandálias"
+    ]
+  },
+  {
     "path": "feet/shoes",
     "authors": [
       "JaidynReiman",
@@ -391,6 +693,49 @@
     "notes": "original by wulax, edited for female base by Joe White, edited for v3 base by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
     "usedBy": [
       "Sapatos"
+    ]
+  },
+  {
+    "path": "feet/shoes/ghillies",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Thane Brimhall (pennomi)",
+      "laetissima",
+      "Matthew Krohn (makrohn)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-2-characters",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "original by pennomi, laetissima and makrohn; edited for v3 bases by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
+    "usedBy": [
+      "Sapatilhas"
+    ]
+  },
+  {
+    "path": "feet/slippers",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Joe White",
+      "Luke Mehl"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/thin-mage-clothing-set",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-socks-shoes"
+    ],
+    "notes": "original by Luke Mehl, Joe White did thrust/shoot animations, edited for v3 bases and male sprites by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman",
+    "usedBy": [
+      "Chinelos"
     ]
   },
   {
@@ -789,6 +1134,138 @@
     ]
   },
   {
+    "path": "hat/cloth/bandana",
+    "authors": [
+      "Matthew Krohn (makrohn)",
+      "JaidynReiman",
+      "Marcel van de Steeg (MadMarcel)",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle",
+      "https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Bandana"
+    ]
+  },
+  {
+    "path": "hat/cloth/hood",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "Brown hood by Wulax, original black/white recolors by ??, mapped to idle/run/jump/revised combat by JaidynReiman, along with additional recolors.",
+    "usedBy": [
+      "Capuz"
+    ]
+  },
+  {
+    "path": "hat/cloth/leather_cap",
+    "authors": [
+      "Johannes Sjölund (wulax)",
+      "Matthew Krohn (Makrohn)",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "original by Johannes Sjölund (wulax), female by Matthew Krohn, mapped to all frames w/recolors by JaidynReiman",
+    "usedBy": [
+      "Gorro de couro"
+    ]
+  },
+  {
+    "path": "hat/formal/crown",
+    "authors": [
+      "DarkwallLKE",
+      "Charles Sanchez (CharlesGabriel)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-crown",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Coroa"
+    ]
+  },
+  {
+    "path": "hat/formal/tiara",
+    "authors": [
+      "Luke Mehl"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/female-mage-clothing-set",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Tiara"
+    ]
+  },
+  {
+    "path": "hat/formal/tophat",
+    "authors": [
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-gentleman",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Cartola"
+    ]
+  },
+  {
+    "path": "hat/headband/hairtie",
+    "authors": [
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0+",
+      "CC-BY 3.0+"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-relm-hair-xlong-ponytail",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Laço de cabelo"
+    ]
+  },
+  {
     "path": "hat/helmet/barbarian_viking",
     "authors": [
       "bluecarrot16",
@@ -866,6 +1343,100 @@
     "notes": "",
     "usedBy": [
       "Elmo nasal"
+    ]
+  },
+  {
+    "path": "hat/magic/celestial",
+    "authors": [
+      "Napsio (Vitruvian Studio)",
+      "Michael Whitlock (bigbeargames)",
+      "Tracy"
+    ],
+    "licenses": [
+      "CC-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-celestial-wizard-hats",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "Original by Tracy, Adapted to ULPC by Big Bear Games, reduced colors by Napsio",
+    "usedBy": [
+      "Chapéu de estrelas"
+    ]
+  },
+  {
+    "path": "hat/magic/celestial_moon",
+    "authors": [
+      "Napsio (Vitruvian Studio)",
+      "Michael Whitlock (bigbeargames)",
+      "Tracy"
+    ],
+    "licenses": [
+      "CC-BY 3.0"
+    ],
+    "urls": [
+      "https:/opengameart.org/content/lpc-celestial-wizard-hats",
+      "https:/opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "sheet_definitions/hat_magic_celestial.json",
+    "usedBy": [
+      "Chapéu de lua"
+    ]
+  },
+  {
+    "path": "hat/magic/wizard",
+    "authors": [
+      "Michael Whitlock (bigbeargames)",
+      "Tuomo Untinen (reemax)",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-items-and-game-effects",
+      "https://opengameart.org/content/lpc-pointed-hats",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "Original Wizard Hat and Recolors by bigbeargames and reemax; split into separate layers with new recolors by JaidynReiman",
+    "usedBy": [
+      "Chapéu de bruxa",
+      "Chapéu de mago"
+    ]
+  },
+  {
+    "path": "hat/pirate/cavalier",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-pirates",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "Cavalier Hat by Bluecarrot16, layers and added animations by JaidynReiman",
+    "usedBy": [
+      "Chapéu com pena"
+    ]
+  },
+  {
+    "path": "hat/pirate/tricorne",
+    "authors": [
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-pirates",
+      "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+    ],
+    "notes": "Pirate Hat by Bluecarrot16, layers and added animations by JaidynReiman",
+    "usedBy": [
+      "Tricórnio"
     ]
   },
   {
@@ -1057,6 +1628,53 @@
     ]
   },
   {
+    "path": "legs/leggings",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Mandi Paugh",
+      "William.Thompsonj",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "http://opengameart.org/content/sara-wizard",
+      "https://opengameart.org/content/lpc-sara",
+      "https://opengameart.org/content/lpc-expanded-pants"
+    ],
+    "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, adapted from sara's leggings to v3 bases by bluecarrot16, jump/run/sit by JaidynReiman based on ElizaWy's and modified to match",
+    "usedBy": [
+      "Meia-calça"
+    ]
+  },
+  {
+    "path": "legs/leggings/male",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Mandi Paugh",
+      "William.Thompsonj",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-pants"
+    ],
+    "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, original overalls by ElizaWy, base animations adapted from v3 overalls by bluecarrot16, leggings by JaidynReiman",
+    "usedBy": [
+      "Meia-calça"
+    ]
+  },
+  {
     "path": "legs/pantaloons",
     "authors": [
       "Nila122",
@@ -1166,6 +1784,164 @@
     "notes": "original male pants by wulax, edited for female by Joe White, recolors and edits to v3 base by bluecarrot16, teen legs by ElizaWy derived from base, climb/jump/run/sit/emotes/revised combat by JaidynReiman based on ElizaWy's LPC Revised",
     "usedBy": [
       "Calça"
+    ]
+  },
+  {
+    "path": "legs/shorts/shorts",
+    "authors": [
+      "ElizaWy",
+      "JaidynReiman",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-pants"
+    ],
+    "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, original shorts by ElizaWy, climb/jump/run/sit/emotes/revised combat by JaidynReiman",
+    "usedBy": [
+      "Bermuda"
+    ]
+  },
+  {
+    "path": "legs/shorts/shorts/male",
+    "authors": [
+      "JaidynReiman",
+      "ElizaWy",
+      "Bluecarrot16",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-pants"
+    ],
+    "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, original overalls and shorts by ElizaWy, base animations adapted from v3 overalls by bluecarrot16, shorts by JaidynReiman",
+    "usedBy": [
+      "Bermuda"
+    ]
+  },
+  {
+    "path": "legs/skirts/belle",
+    "authors": [
+      "bluecarrot16",
+      "Matthew Krohn (makrohn)",
+      "Lanea Zimmerman (Sharm)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-dress-in-combat-poses",
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "extended to all poses by makrohn, edited to v3 bases and animation cleanup by bluecarrot16",
+    "usedBy": [
+      "Saia rodada"
+    ]
+  },
+  {
+    "path": "legs/skirts/plain",
+    "authors": [
+      "bluecarrot16",
+      "Pierre Vigier (pvigier)",
+      "Johannes Sjölund (wulax)",
+      "Ahmad3366",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites"
+    ],
+    "notes": "original by wulax, edited for female base by pvigier, edited for v3 base by bluecarrot16, idle & sit by Ahmad3366, color reduced & female sit/emote by JaidynReiman",
+    "usedBy": [
+      "Saia simples"
+    ]
+  },
+  {
+    "path": "legs/skirts/slit",
+    "authors": [
+      "Nila122",
+      "ElizaWy",
+      "bluecarrot16"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-clothes-and-hair",
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "original \"TightDress\" by Nila122, edited to skirt by ElizaWy, extended to all animation frames and edited for v3 bases by bluecarrot16",
+    "usedBy": [
+      "Saia com fenda"
+    ]
+  },
+  {
+    "path": "legs/skirts/straight",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "original skirt by ElizaWy, extended to all animation frames and edited for v3 bases by bluecarrot16",
+    "usedBy": [
+      "Saia reta"
+    ]
+  },
+  {
+    "path": "neck/necklace",
+    "authors": [
+      "bluecarrot16",
+      "Luke Mehl"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/female-mage-clothing-set",
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "extra animations by bluecarrot16",
+    "usedBy": [
+      "Colar"
+    ]
+  },
+  {
+    "path": "neck/scarf",
+    "authors": [
+      "Nila122",
+      "JaidynReiman",
+      "Johannes Sjölund (wulax)",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/more-lpc-clothes-and-hair"
+    ],
+    "notes": "Original by Nila122, climb/sit/emote/jump/run animations by JaidynReiman",
+    "usedBy": [
+      "Cachecol"
     ]
   },
   {
@@ -1310,6 +2086,30 @@
     ]
   },
   {
+    "path": "torso/armour/leather/female",
+    "authors": [
+      "Michael Whitlock (bigbeargames)",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)",
+      "bluecarrot16",
+      "JaidynReiman"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-combat-armor-for-women",
+      "https://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-expanded-armor"
+    ],
+    "notes": "recolor of torso/armour/leather/female/brown.png, adapted to v3 bases by bluecarrot16, reduced colors and climb/emote/jump by JaidynReiman",
+    "usedBy": [
+      "Armadura de couro"
+    ]
+  },
+  {
     "path": "torso/armour/leather/teen",
     "authors": [
       "Michael Whitlock (bigbeargames)",
@@ -1351,6 +2151,29 @@
     "notes": "adapted to v3 bases by bluecarrot16, jump/run/sit/combat and teen by JaidynReiman, color reduction to 6 colors inspired by Napsio (Vitruvian Studio)",
     "usedBy": [
       "Placas segmentadas"
+    ]
+  },
+  {
+    "path": "torso/armour/plate/female",
+    "authors": [
+      "JaidynReiman",
+      "bluecarrot16",
+      "Michael Whitlock (bigbeargames)",
+      "Matthew Krohn (makrohn)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "https://opengameart.org/content/lpc-combat-armor-for-women",
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "original by wulax, adapted to female base by makrohn, recolor by bigbeargames, color reduced to 7 colors and adapted to v3 bases by bluecarrot16, run/jump/sit/climb/revised combat by JaidynReiman, reduced colors to 6 (based on Napsio's Vitruvian)",
+    "usedBy": [
+      "Peitoral de placas"
     ]
   },
   {
@@ -1416,6 +2239,90 @@
     ]
   },
   {
+    "path": "torso/clothes/blouse",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "Lanea Zimmerman (Sharm)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-7-womens-shirts"
+    ],
+    "notes": "original princess.xcf by Sharm, edited to blouse by ElizaWy; adapted to v3 bases by bluecarrot16",
+    "usedBy": [
+      "Blusa"
+    ]
+  },
+  {
+    "path": "torso/clothes/blouse_longsleeve",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "Lanea Zimmerman (Sharm)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-7-womens-shirts"
+    ],
+    "notes": "original princess.xcf by Sharm, edited to blouse by ElizaWy; blouse + longsleeve adapted to v3 bases by bluecarrot16",
+    "usedBy": [
+      "Blusa de manga longa"
+    ]
+  },
+  {
+    "path": "torso/clothes/corset",
+    "authors": [
+      "ElizaWy",
+      "Nila122"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-clothes-and-hair",
+      "https://opengameart.org/content/lpc-7-womens-shirts"
+    ],
+    "notes": "original by Nila122, recolored by ElizaWy",
+    "usedBy": [
+      "Espartilho"
+    ]
+  },
+  {
+    "path": "torso/clothes/longsleeve/longsleeve/female",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-7-womens-shirts",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "original by ElizaWy, edited to v3 bases by bluecarrot16; cleanup and climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
+    "usedBy": [
+      "Camisa de manga longa"
+    ]
+  },
+  {
     "path": "torso/clothes/longsleeve/longsleeve/male",
     "authors": [
       "JaidynReiman",
@@ -1462,6 +2369,98 @@
     "notes": "body by Redshrike, shirt by ElizaWy derived from base, edited by bluecarrot16 to v3 bases; cleanup and climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
     "usedBy": [
       "Camisa de manga longa"
+    ]
+  },
+  {
+    "path": "torso/clothes/longsleeve/scoop/female",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-pregnancy-bases-maternity-wear",
+      "https://opengameart.org/content/lpc-7-womens-shirts",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "body by Redshrike, scoop shirt by ElizaWy derived from base; adapted to v3 bodies by bluecarrot16; climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
+    "usedBy": [
+      "Camisa com decote"
+    ]
+  },
+  {
+    "path": "torso/clothes/longsleeve/scoop/male",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://opengameart.org/content/lpc-revised-character-basics",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "body by Redshrike, scoop shirt by ElizaWy derived from base; adapted to v3 bodies by bluecarrot16; male version adapted from female cutouts and male longsleeve by JaidynReiman, climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
+    "usedBy": [
+      "Camisa com decote"
+    ]
+  },
+  {
+    "path": "torso/clothes/robe",
+    "authors": [
+      "Luke Mehl"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/female-mage-clothing-set"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Manto"
+    ]
+  },
+  {
+    "path": "torso/clothes/shortsleeve/shortsleeve/female",
+    "authors": [
+      "bluecarrot16",
+      "ElizaWy",
+      "JaidynReiman",
+      "Stephen Challener (Redshrike)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "https://opengameart.org/content/lpc-7-womens-shirts",
+      "http://opengameart.org/content/lpc-revised-character-basics",
+      "http://opengameart.org/content/lpc-clothing-updates",
+      "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+      "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+      "https://opengameart.org/content/lpc-expanded-simple-shirts"
+    ],
+    "notes": "original by ElizaWy walkcycle only; extended to all animations by adapting from longsleeve, edited to v3 bases by bluecarrot16; cleanup and climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman",
+    "usedBy": [
+      "Camisa de manga curta"
     ]
   },
   {
@@ -1537,6 +2536,52 @@
     "notes": "original by ElizaWy; sleeveless adapted from original by JaidynReiman",
     "usedBy": [
       "Sem mangas"
+    ]
+  },
+  {
+    "path": "torso/clothes/tunic",
+    "authors": [
+      "bluecarrot16",
+      "JaidynReiman",
+      "Matthew Krohn (makrohn)",
+      "Marcel van de Steeg (MadMarcel)",
+      "Stephen Challener (Redshrike)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "OGA-BY 3.0",
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle",
+      "https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more",
+      "http://opengameart.org/content/lpc-clothing-updates"
+    ],
+    "notes": "\"pirate shirt\" by MadMarcel, edited to all poses by makrohn, edited from tube-top/tanktop to sleeveless then to tunic by JaidynReiman, edits for v3 bases and further cleanup by bluecarrot16",
+    "usedBy": [
+      "Túnica"
+    ]
+  },
+  {
+    "path": "torso/clothes/vest",
+    "authors": [
+      "bluecarrot16",
+      "Thane Brimhall (pennomi)",
+      "laetissima",
+      "Stephen Challener (Redshrike)",
+      "Johannes Sjölund (wulax)"
+    ],
+    "licenses": [
+      "CC-BY-SA 3.0"
+    ],
+    "urls": [
+      "https://opengameart.org/content/lpc-2-characters",
+      "https://opengameart.org/content/lpc-gentleman",
+      "https://opengameart.org/content/lpc-pirates"
+    ],
+    "notes": "",
+    "usedBy": [
+      "Colete"
     ]
   },
   {

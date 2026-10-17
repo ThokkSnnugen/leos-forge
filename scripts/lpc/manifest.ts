@@ -1,16 +1,18 @@
-import type { BodyType, ColorRole, PaletteMaterial } from '../../src/avatar/types.ts';
+import type { BodyType, ColorChannel, ColorRole, PaletteMaterial } from '../../src/avatar/types.ts';
 import type { AvatarSlot } from '../../src/character/types.ts';
 
-export const BODY_TYPES: readonly BodyType[] = ['male', 'muscular', 'teen'];
+export const BODY_TYPES: readonly BodyType[] = ['male', 'muscular', 'teen', 'female'];
 
 /**
  * Quando uma camada não tem desenho para o corpo, usa o próximo da lista.
  * O LPC não tem camisas nem armaduras para `muscular`, e quase nenhuma arma para `teen`.
+ * O `female` tem quase tudo; o que falta (colete) vem do `male`.
  */
 export const BODY_CHAINS: Record<BodyType, readonly BodyType[]> = {
   male: ['male'],
   muscular: ['muscular', 'male'],
   teen: ['teen', 'male'],
+  female: ['female', 'male'],
 };
 
 export const MATERIALS: readonly PaletteMaterial[] = ['body', 'hair', 'cloth', 'metal', 'wood', 'eye'];
@@ -26,6 +28,8 @@ export interface ManifestSource {
   definition: string;
   /** Variante para itens sem troca de paleta (ex.: `steel`). Sem ela, usa a primeira. */
   variant?: string;
+  /** Peça desenhada em cores prontas (`walk/<cor>.png`): a cor do canal escolhe o arquivo. */
+  colors?: ColorChannel;
 }
 
 export interface ManifestPart {
@@ -41,9 +45,11 @@ function part(
   slot: AvatarSlot,
   label: string,
   definition: string,
-  options: { variant?: string; tint?: ManifestPart['tint'] } = {},
+  options: { variant?: string; tint?: ManifestPart['tint']; colors?: ColorChannel } = {},
 ): ManifestPart {
-  const source: ManifestSource = options.variant ? { definition, variant: options.variant } : { definition };
+  const source: ManifestSource = { definition };
+  if (options.variant) source.variant = options.variant;
+  if (options.colors) source.colors = options.colors;
   return options.tint ? { id, slot, label, sources: [source], tint: options.tint } : { id, slot, label, sources: [source] };
 }
 
@@ -98,10 +104,66 @@ export const PARTS: ManifestPart[] = [
   part('camisa', 'tronco', 'Camisa de manga longa', 'torso/shirts/longsleeve/torso_clothes_longsleeve.json', { tint: { cloth: 'cloth' } }),
   part('camisa-curta', 'tronco', 'Camisa de manga curta', 'torso/shirts/shortsleeve/torso_clothes_shortsleeve.json', { tint: { cloth: 'cloth' } }),
   part('regata', 'tronco', 'Sem mangas', 'torso/shirts/sleeveless/torso_clothes_sleeveless2.json', { tint: { cloth: 'cloth' } }),
+  part('camisa-decote', 'tronco', 'Camisa com decote', 'torso/shirts/longsleeve/torso_clothes_longsleeve_scoop.json', { tint: { cloth: 'cloth' } }),
+  part('colete', 'tronco', 'Colete', 'torso/vest/torso_clothes_vest.json', { colors: 'cloth' }),
+  part('blusa', 'tronco', 'Blusa', 'torso/shirts/torso_clothes_blouse.json', { colors: 'cloth' }),
+  part('blusa-longa', 'tronco', 'Blusa de manga longa', 'torso/shirts/torso_clothes_blouse_longsleeve.json', { colors: 'cloth' }),
+  part('espartilho', 'tronco', 'Espartilho', 'torso/shirts/torso_clothes_corset.json', { colors: 'cloth' }),
+  part('tunica', 'tronco', 'Túnica', 'torso/shirts/torso_clothes_tunic.json', { colors: 'cloth' }),
+  part('manto', 'tronco', 'Manto', 'torso/shirts/torso_clothes_robe.json', { colors: 'cloth' }),
+  part('vestido-faixa', 'tronco', 'Vestido com faixa', 'torso/dresses/dress_sash.json', { colors: 'cloth' }),
+  part('vestido-fenda', 'tronco', 'Vestido com fenda', 'torso/dresses/dress_slit.json', { colors: 'cloth' }),
+  part('vestido-corpete', 'tronco', 'Vestido de corpete', 'torso/dresses/dress_bodice.json', { colors: 'cloth' }),
+  part('quimono', 'tronco', 'Quimono', 'torso/dresses/kimono/dress_kimono.json', { colors: 'cloth' }),
+
   part('calca', 'pernas', 'Calça', 'legs/pants/legs_pants.json', { tint: { cloth: 'legs' } }),
   part('bombacha', 'pernas', 'Bombacha', 'legs/pants/legs_pantaloons.json', { tint: { cloth: 'legs' } }),
-  part('botas', 'pes', 'Botas', 'feet/boots/feet_boots_basic.json', { tint: { cloth: 'fixed:leather' } }),
-  part('sapatos', 'pes', 'Sapatos', 'feet/shoes/feet_shoes_basic.json', { tint: { cloth: 'fixed:brown' } }),
+  part('meia-calca', 'pernas', 'Meia-calça', 'legs/leggings/legs_leggings.json', { tint: { cloth: 'legs' } }),
+  part('bermuda', 'pernas', 'Bermuda', 'legs/shorts/legs_shorts.json', { tint: { cloth: 'legs' } }),
+  part('saia', 'pernas', 'Saia simples', 'legs/skirts/legs_skirts_plain.json', { tint: { cloth: 'legs' } }),
+  part('saia-fenda', 'pernas', 'Saia com fenda', 'legs/skirts/legs_skirts_slit.json', { tint: { cloth: 'legs' } }),
+  part('saia-rodada', 'pernas', 'Saia rodada', 'legs/skirts/legs_skirt_belle.json', { tint: { cloth: 'legs' } }),
+  part('saia-reta', 'pernas', 'Saia reta', 'legs/skirts/legs_skirt_straight.json', { tint: { cloth: 'legs' } }),
+
+  part('botas', 'pes', 'Botas', 'feet/boots/feet_boots_basic.json', { tint: { cloth: 'feet' } }),
+  part('botas-dobradas', 'pes', 'Botas de cano dobrado', 'feet/boots/feet_boots_fold.json', { tint: { cloth: 'feet' } }),
+  part('botas-aba', 'pes', 'Botas com aba', 'feet/boots/feet_boots_rim.json', { tint: { cloth: 'feet' } }),
+  part('sapatos', 'pes', 'Sapatos', 'feet/shoes/feet_shoes_basic.json', { tint: { cloth: 'feet' } }),
+  part('sapatilhas', 'pes', 'Sapatilhas', 'feet/shoes/feet_shoes_ghillies.json', { tint: { cloth: 'feet' } }),
+  part('sandalias', 'pes', 'Sandálias', 'feet/feet_sandals.json', { tint: { cloth: 'feet' } }),
+  part('chinelos', 'pes', 'Chinelos', 'feet/feet_slippers.json', { tint: { cloth: 'feet' } }),
+
+  part('capa', 'capa', 'Capa', 'torso/cape/cape_solid.json', { tint: { cloth: 'cape' } }),
+  part('capa-rasgada', 'capa', 'Capa rasgada', 'torso/cape/cape_tattered.json', { tint: { cloth: 'cape' } }),
+
+  part('chapeu-mago', 'elmo', 'Chapéu de mago', 'headwear/hats/magic/hat_magic_wizard.json', { colors: 'hat' }),
+  {
+    id: 'chapeu-bruxa',
+    slot: 'elmo',
+    label: 'Chapéu de bruxa',
+    sources: [
+      { definition: 'headwear/hats/magic/hat_magic_wizard.json', colors: 'hat' },
+      { definition: 'headwear/hats/magic/hat_magic_wizard_belt.json', variant: 'purple' },
+      { definition: 'headwear/hats/magic/hat_magic_wizard_buckle.json', variant: 'gold' },
+    ],
+  },
+  part('chapeu-celestial', 'elmo', 'Chapéu de estrelas', 'headwear/hats/magic/hat_magic_celestial.json', { colors: 'hat' }),
+  part('chapeu-lua', 'elmo', 'Chapéu de lua', 'headwear/hats/magic/hat_magic_celestial_moon.json', { colors: 'hat' }),
+  part('cartola', 'elmo', 'Cartola', 'headwear/hats/formal/hat_formal_tophat.json', { colors: 'hat' }),
+  part('chapeu-pena', 'elmo', 'Chapéu com pena', 'headwear/hats/caps/hat_cap_cavalier_feather.json', { colors: 'hat' }),
+  part('tricornio', 'elmo', 'Tricórnio', 'headwear/hats/tricorne/hat_tricorne.json', { colors: 'hat' }),
+  part('gorro-couro', 'elmo', 'Gorro de couro', 'headwear/hats/caps/hat_cap_leather.json', { colors: 'hat' }),
+  part('capuz', 'elmo', 'Capuz', 'headwear/coverings/hoods/hat_hood_cloth.json', { tint: { cloth: 'hat' } }),
+  part('bandana', 'elmo', 'Bandana', 'headwear/coverings/bandana/hat_bandana.json', { tint: { cloth: 'hat' } }),
+  part('laco', 'elmo', 'Laço de cabelo', 'headwear/coverings/headbands/hat_headband_hairtie.json', { tint: { cloth: 'hat' } }),
+  part('tiara', 'elmo', 'Tiara', 'headwear/hats/formal/hat_formal_tiara.json', { variant: 'tiara_gold' }),
+  part('coroa', 'elmo', 'Coroa', 'headwear/hats/formal/hat_formal_crown.json', { variant: 'crown_gold' }),
+
+  part('colar', 'acessorio', 'Colar', 'headwear/neck/neck_necklace.json', { variant: 'gold' }),
+  part('brincos', 'acessorio', 'Brincos', 'headwear/accessories/earrings/facial_earrings_stud.json', { variant: 'gold' }),
+  part('oculos', 'acessorio', 'Óculos redondos', 'headwear/accessories/glasses/facial_glasses_round.json', { variant: 'base' }),
+  part('tapa-olho', 'acessorio', 'Tapa-olho', 'headwear/accessories/eyepatch/facial_eyepatch_left.json', { variant: 'black' }),
+  part('cachecol', 'acessorio', 'Cachecol', 'headwear/neck/neck_scarf.json', { tint: { cloth: 'fixed:red' } }),
 
   part('elmo-nasal', 'elmo', 'Elmo nasal', 'headwear/helmets/helmets/hat_helmet_nasal.json'),
   part('elmo-malha', 'elmo', 'Coifa de malha', 'headwear/helmets/helmets/hat_helmet_mail.json'),

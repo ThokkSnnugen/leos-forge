@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { CREDITS, PALETTES, SPRITES, findPart, partsForSlot, swatchColor } from './catalog';
 import type { PaletteMaterial } from './types';
 
-const bodyType = z.enum(['male', 'muscular', 'teen']);
+const bodyType = z.enum(['male', 'muscular', 'teen', 'female']);
 const metrics = z.object({ top: z.number().int(), bottom: z.number().int(), left: z.number().int(), right: z.number().int() });
 const layer = z.object({
   file: z.string().regex(/^assets\/lpc\/.+\.png$/),
@@ -11,9 +11,12 @@ const layer = z.object({
     z.object({
       material: z.enum(['body', 'hair', 'cloth', 'metal', 'wood', 'eye']),
       base: z.string(),
-      role: z.string().regex(/^(skin|hair|cloth|legs|fixed:[a-z_]+)$/),
+      role: z.string().regex(/^(skin|hair|cloth|legs|feet|hat|cape|fixed:[a-z_]+)$/),
     }),
   ),
+  colors: z
+    .object({ channel: z.enum(['cloth', 'legs', 'feet', 'hat', 'cape']), files: z.record(z.string().regex(/^assets\/lpc\/.+\.png$/)) })
+    .optional(),
 });
 const spriteIndex = z.object({
   frame: z.literal(64),
@@ -21,7 +24,7 @@ const spriteIndex = z.object({
   parts: z.array(
     z.object({
       id: z.string(),
-      slot: z.enum(['corpo', 'pernas', 'pes', 'tronco', 'armadura', 'cabeca', 'barba', 'cabelo', 'elmo', 'escudo', 'arma']),
+      slot: z.enum(['corpo', 'pernas', 'pes', 'tronco', 'armadura', 'capa', 'cabeca', 'barba', 'cabelo', 'elmo', 'acessorio', 'escudo', 'arma']),
       label: z.string().min(1),
       layers: z.record(bodyType, z.array(layer).min(1)),
     }),
@@ -38,9 +41,24 @@ describe('arquivos gerados pelo pipeline LPC', () => {
     }
   });
 
-  it('todas as peças desenham nos três corpos', () => {
+  it('peças do LPC só femininas desenham no corpo feminino; as outras, em todos os corpos', () => {
+    const femaleOnly = new Set([
+      'blusa',
+      'blusa-longa',
+      'espartilho',
+      'tunica',
+      'manto',
+      'vestido-faixa',
+      'vestido-fenda',
+      'vestido-corpete',
+      'quimono',
+      'saia-rodada',
+      'saia-reta',
+    ]);
     for (const part of SPRITES.parts) {
-      expect(Object.keys(part.layers).sort(), part.id).toEqual(['male', 'muscular', 'teen']);
+      const bodies = Object.keys(part.layers).sort();
+      if (femaleOnly.has(part.id)) expect(bodies, part.id).toContain('female');
+      else expect(bodies, part.id).toEqual(['female', 'male', 'muscular', 'teen']);
     }
   });
 

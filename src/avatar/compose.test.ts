@@ -2,7 +2,7 @@ import { kael } from '../character/__fixtures__/characters';
 import { createCharacter } from '../character/factory';
 import type { Character } from '../character/types';
 import { PALETTES } from './catalog';
-import { activePreset, bodyTypeFor, composeAvatar, selectedParts } from './compose';
+import { activePreset, bodyTypeFor, colorChannelsInUse, composeAvatar, selectedParts } from './compose';
 
 const ids = (c: Character) => selectedParts(c).map((p) => p.partId);
 
@@ -14,9 +14,29 @@ describe('selectedParts', () => {
   it('Anão sem escolha usa corpo muscular e cabeça pronta com barba', () => {
     const c = createCharacter();
     c.raceId = 'anao';
-    expect(bodyTypeFor('anao')).toBe('muscular');
+    expect(bodyTypeFor('anao', 'masculino')).toBe('muscular');
     expect(activePreset(c)?.id).toBe('a01');
     expect(ids(c)).toContain('barba-cheia');
+  });
+
+  it('corpo feminino é o female do LPC em qualquer raça', () => {
+    expect(bodyTypeFor('humano', 'feminino')).toBe('female');
+    expect(bodyTypeFor('anao', 'feminino')).toBe('female');
+    expect(bodyTypeFor('humano', 'masculino')).toBe('male');
+  });
+
+  it('peça que o corpo escolhido não tem volta para o padrão', () => {
+    const c = createCharacter();
+    c.avatar.layers = { tronco: 'vestido-faixa', pernas: 'saia-rodada' };
+    expect(ids(c)).toEqual(['corpo', 'calca', 'botas', 'camisa', 'cabeca-homem', 'cabelo-liso']);
+    c.avatar.bodyShape = 'feminino';
+    expect(ids(c)).toEqual(expect.arrayContaining(['vestido-faixa', 'saia-rodada']));
+  });
+
+  it('mostra capa, acessório e chapéu escolhidos no ajuste fino', () => {
+    const c = createCharacter();
+    c.avatar.layers = { capa: 'capa', acessorio: 'colar', elmo: 'chapeu-bruxa' };
+    expect(ids(c)).toEqual(expect.arrayContaining(['capa', 'colar', 'chapeu-bruxa']));
   });
 
   it('ajuste fino vale mais que a cabeça pronta e "nenhum" tira a peça', () => {
@@ -80,6 +100,44 @@ describe('composeAvatar', () => {
     expect(files).toContain('assets/lpc/torso/armour/leather/male.png');
   });
 
+  it('corpo feminino desenha corpo e roupas do female', () => {
+    const c = createCharacter();
+    c.avatar.bodyShape = 'feminino';
+    const files = composeAvatar(c).map((l) => l.file);
+    expect(files).toContain('assets/lpc/body/bodies/female.png');
+    expect(files.some((f) => f.includes('/female'))).toBe(true);
+  });
+
+  it('peça em cores prontas usa o arquivo da cor escolhida, ou o da cor padrão quando não tem a escolhida', () => {
+    const c = createCharacter();
+    c.avatar.bodyShape = 'feminino';
+    c.avatar.layers = { tronco: 'vestido-faixa', elmo: 'chapeu-mago' };
+    c.avatar.clothColor = 'pink';
+    c.avatar.hatColor = 'purple';
+    const layers = composeAvatar(c);
+    expect(layers.find((l) => l.partId === 'vestido-faixa')?.file).toMatch(/\/pink\.png$/);
+    expect(layers.find((l) => l.partId === 'chapeu-mago')?.file).toMatch(/\/purple\.png$/);
+    c.avatar.layers.tronco = 'blusa';
+    c.avatar.clothColor = 'rose';
+    expect(composeAvatar(c).find((l) => l.partId === 'blusa')?.file).toMatch(/\/tan\.png$/);
+  });
+
+  it('calçado, chapéu e capa seguem as próprias cores; faixa e fivela do chapéu de bruxa não', () => {
+    const c = createCharacter();
+    c.avatar.layers = { elmo: 'chapeu-bruxa', capa: 'capa' };
+    c.avatar.feetColor = 'black';
+    c.avatar.hatColor = 'black';
+    c.avatar.capeColor = 'navy';
+    const layers = composeAvatar(c);
+    expect(layers.find((l) => l.partId === 'botas')?.recolor[0].target).toEqual(PALETTES.cloth.variants.black);
+    expect(layers.filter((l) => l.partId === 'chapeu-bruxa').map((l) => l.file)).toEqual([
+      'assets/lpc/hat/magic/wizard/base/adult/black.png',
+      'assets/lpc/hat/magic/wizard/belt/adult/purple.png',
+      'assets/lpc/hat/magic/wizard/buckle/adult/gold.png',
+    ]);
+    expect(layers.find((l) => l.partId === 'capa')?.recolor[0].target).toEqual(PALETTES.cloth.variants.navy);
+  });
+
   it('troca a pele pela variante escolhida e não troca quando é a cor original', () => {
     const c = createCharacter();
     c.avatar.skinTone = 'bronze';
@@ -89,7 +147,7 @@ describe('composeAvatar', () => {
     expect(composeAvatar(c).find((l) => l.partId === 'corpo')?.recolor).toEqual([]);
   });
 
-  it('cabelo e barba seguem a cor do cabelo; botas ficam em couro', () => {
+  it('cabelo e barba seguem a cor do cabelo; botas nascem em couro', () => {
     const c = createCharacter();
     c.avatar.presetId = 'h02';
     c.avatar.hairColor = 'white';
@@ -105,5 +163,14 @@ describe('composeAvatar', () => {
     c.avatar.clothColor = 'cor-inventada';
     const shirt = composeAvatar(c).find((l) => l.partId === 'camisa');
     expect(shirt?.recolor[0].target).toEqual(PALETTES.cloth.variants.tan);
+  });
+});
+
+describe('colorChannelsInUse', () => {
+  it('lista só as cores que as peças do boneco usam', () => {
+    const c = createCharacter();
+    expect(colorChannelsInUse(c)).toEqual(['skin', 'hair', 'cloth', 'legs', 'feet']);
+    c.avatar.layers = { elmo: 'chapeu-mago', capa: 'capa', pes: 'nenhum' };
+    expect(colorChannelsInUse(c)).toEqual(['skin', 'hair', 'cloth', 'legs', 'hat', 'cape']);
   });
 });

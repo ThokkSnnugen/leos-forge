@@ -78,18 +78,48 @@ describe('AppearanceStep', () => {
     const user = userEvent.setup();
     const { current } = renderStep(AppearanceStep);
     const grid = screen.getByRole('group', { name: 'Cabeças prontas' });
-    expect(within(grid).getAllByRole('button')).toHaveLength(24);
+    expect(within(grid).getAllByRole('button')).toHaveLength(32);
     expect(within(grid).getByRole('button', { name: 'Jovem de cabelo liso' })).toHaveAttribute('aria-pressed', 'true');
     await user.click(within(grid).getByRole('button', { name: 'Sábio' }));
     expect(current().avatar).toMatchObject({ presetId: 'h07', hairColor: 'white' });
     expect(within(grid).getByRole('button', { name: 'Sábio' })).toHaveAttribute('aria-pressed', 'true');
   });
 
-  it('Anão vê só as 12 cabeças com barba', () => {
+  it('Anão vê só as 18 cabeças de anão', () => {
     const c = createCharacter();
     c.raceId = 'anao';
     renderStep(AppearanceStep, c);
-    expect(within(screen.getByRole('group', { name: 'Cabeças prontas' })).getAllByRole('button')).toHaveLength(12);
+    expect(within(screen.getByRole('group', { name: 'Cabeças prontas' })).getAllByRole('button')).toHaveLength(18);
+  });
+
+  it('cabeça pronta feminina troca o corpo, e o corpo escolhido decide as roupas do ajuste fino', async () => {
+    const user = userEvent.setup();
+    const { current } = renderStep(AppearanceStep);
+    const corpo = screen.getByRole('group', { name: 'Corpo' });
+    expect(within(corpo).getByRole('radio', { name: 'Masculino' })).toBeChecked();
+    await user.click(within(screen.getByRole('group', { name: 'Cabeças prontas' })).getByRole('button', { name: 'Princesa' }));
+    expect(current().avatar.bodyShape).toBe('feminino');
+    expect(within(corpo).getByRole('radio', { name: 'Feminino' })).toBeChecked();
+    await user.click(screen.getByRole('tab', { name: 'Ajuste fino' }));
+    await user.selectOptions(screen.getByLabelText('Roupa de cima'), 'Vestido com faixa');
+    expect(current().avatar.layers.tronco).toBe('vestido-faixa');
+    await user.click(within(corpo).getByRole('radio', { name: 'Masculino' }));
+    expect(current().avatar.bodyShape).toBe('masculino');
+    expect(within(screen.getByLabelText('Roupa de cima')).queryByRole('option', { name: 'Vestido com faixa' })).toBeNull();
+    expect(screen.getByLabelText('Roupa de cima')).toHaveValue('camisa');
+  });
+
+  it('cores do chapéu e da capa só aparecem quando o boneco usa chapéu e capa', async () => {
+    const user = userEvent.setup();
+    const { current } = renderStep(AppearanceStep);
+    expect(screen.queryByRole('group', { name: 'Cor do chapéu' })).toBeNull();
+    expect(screen.queryByRole('group', { name: 'Cor da capa' })).toBeNull();
+    await user.click(screen.getByRole('tab', { name: 'Ajuste fino' }));
+    await user.selectOptions(screen.getByLabelText('Chapéu ou elmo'), 'Chapéu de bruxa');
+    await user.selectOptions(screen.getByLabelText('Capa'), 'Capa');
+    await user.click(within(screen.getByRole('group', { name: 'Cor do chapéu' })).getByRole('radio', { name: 'Roxo' }));
+    await user.click(within(screen.getByRole('group', { name: 'Cor da capa' })).getByRole('radio', { name: 'Marinho' }));
+    expect(current().avatar).toMatchObject({ hatColor: 'purple', capeColor: 'navy' });
   });
 
   it('ajuste fino troca peças e a cor do cabelo', async () => {
@@ -99,7 +129,7 @@ describe('AppearanceStep', () => {
     expect(screen.getByLabelText('Cabelo')).toHaveValue('cabelo-liso');
     await user.selectOptions(screen.getByLabelText('Cabelo'), 'cabelo-afro');
     await user.selectOptions(screen.getByLabelText('Barba'), 'Barba cheia');
-    await user.selectOptions(screen.getByLabelText('Elmo'), 'Elmo nasal');
+    await user.selectOptions(screen.getByLabelText('Chapéu ou elmo'), 'Elmo nasal');
     await user.click(within(screen.getByRole('group', { name: 'Cabelo e barba' })).getByRole('radio', { name: 'Ruivo' }));
     expect(current().avatar.layers).toEqual({ cabelo: 'cabelo-afro', barba: 'barba-cheia', elmo: 'elmo-nasal' });
     expect(current().avatar.hairColor).toBe('ginger');
@@ -122,13 +152,14 @@ describe('AppearanceStep', () => {
     expect(screen.getByRole('tabpanel', { name: 'Ajuste fino' })).toBeInTheDocument();
   });
 
-  it('pele, camisa e calça ficam visíveis nas duas abas', async () => {
+  it('pele, roupas e calçado ficam visíveis nas duas abas', async () => {
     const user = userEvent.setup();
     const { current } = renderStep(AppearanceStep);
     await user.click(within(screen.getByRole('group', { name: 'Pele' })).getByRole('radio', { name: 'Bronze' }));
-    await user.click(within(screen.getByRole('group', { name: 'Cor da camisa' })).getByRole('radio', { name: 'Azul' }));
-    await user.click(within(screen.getByRole('group', { name: 'Cor da calça' })).getByRole('radio', { name: 'Preto' }));
-    expect(current().avatar).toMatchObject({ skinTone: 'bronze', clothColor: 'blue', legsColor: 'black' });
+    await user.click(within(screen.getByRole('group', { name: 'Cor da roupa de cima' })).getByRole('radio', { name: 'Rosa' }));
+    await user.click(within(screen.getByRole('group', { name: 'Cor da roupa de baixo' })).getByRole('radio', { name: 'Preto' }));
+    await user.click(within(screen.getByRole('group', { name: 'Cor do calçado' })).getByRole('radio', { name: 'Vinho' }));
+    expect(current().avatar).toMatchObject({ skinTone: 'bronze', clothColor: 'pink', legsColor: 'black', feetColor: 'maroon' });
     expect(within(screen.getByRole('group', { name: 'Pele' })).getByRole('radio', { name: 'Bronze' })).toBeChecked();
   });
 

@@ -2,7 +2,7 @@
   "name": "leos-forge",
   "productName": "Leo's Forge",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Forja de personagens para GURPS 4ª edição, com avatar em pixel art.",
   "author": "Leonam",
   "license": "SEE LICENSE IN LICENSE",

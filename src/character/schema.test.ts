@@ -42,8 +42,23 @@ describe('migrateCharacter', () => {
         hairColor: 'dark_brown',
         clothColor: 'tan',
         legsColor: 'brown',
+        feetColor: 'leather',
+        hatColor: 'black',
+        capeColor: 'maroon',
+        bodyShape: 'masculino',
       });
     }
+  });
+
+  it('abre personagem salvo antes da escolha de corpo com o corpo da cabeça pronta', () => {
+    const old = JSON.parse(JSON.stringify(createCharacter()));
+    delete old.avatar.bodyShape;
+    old.avatar.presetId = 'h18';
+    const result = migrateCharacter(old);
+    expect(result.ok && result.character.avatar.bodyShape).toBe('feminino');
+    old.avatar.presetId = null;
+    const plain = migrateCharacter(old);
+    expect(plain.ok && plain.character.avatar.bodyShape).toBe('masculino');
   });
 
   it('abre personagem salvo antes das sugestões por estilo sem estilo escolhido', () => {
