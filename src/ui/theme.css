@@ -75,6 +75,7 @@ a { color: var(--accent); }
 /* Estrutura */
 .app-header { display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; border-bottom: 1px solid var(--line); background: var(--panel); }
 .brand { font-family: var(--font-title); font-size: 1.3rem; color: var(--ink); text-decoration: none; }
+.app-nav { display: flex; gap: 16px; align-items: center; }
 .app-main { max-width: 1440px; margin: 0 auto; padding: 24px; }
 .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow); }
 .panel h3 { font-size: 0.95rem; color: var(--muted); }
@@ -214,6 +215,13 @@ a { color: var(--accent); }
 .tip-sugestao { border-left-color: var(--warn); }
 .tip-contexto { border-left-color: var(--info); }
 .tip-kind { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--faint); }
+
+/* Créditos */
+.credits { max-width: 900px; }
+.credit-list { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-direction: column; gap: 10px; }
+.credit h3 { color: var(--ink); margin-bottom: 2px; }
+.credit p { margin: 0 0 4px; }
+.credit-links { margin: 4px 0 0; padding-left: 18px; font-size: 0.85rem; overflow-wrap: anywhere; }
 
 /* Gráficos */
 .chart { width: 100%; height: auto; display: block; }

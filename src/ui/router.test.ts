@@ -8,6 +8,7 @@ const cases: [string, Route][] = [
   ['#/criar/abc', { name: 'criador', id: 'abc', step: 'identidade' }],
   ['#/criar/abc/magia', { name: 'criador', id: 'abc', step: 'identidade' }],
   ['#/ficha/abc', { name: 'ficha', id: 'abc' }],
+  ['#/creditos', { name: 'creditos' }],
 ];
 
 describe('parseHash', () => {
@@ -21,6 +22,7 @@ test('toHash e parseHash são inversos', () => {
     { name: 'home' },
     { name: 'criador', id: 'a b', step: 'revisao' },
     { name: 'ficha', id: 'x/y' },
+    { name: 'creditos' },
   ];
   for (const route of routes) expect(parseHash(toHash(route))).toEqual(route);
 });

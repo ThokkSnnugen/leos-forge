@@ -4,6 +4,7 @@ import { StorageBanner } from './components/StorageBanner';
 import { ThemeToggle } from './components/ThemeToggle';
 import { CreatorScreen } from './creator/CreatorScreen';
 import { toHash, useRoute, type Route } from './router';
+import { CreditsScreen } from './screens/CreditsScreen';
 import { HomeScreen } from './screens/HomeScreen';
 import { SheetScreen } from './screens/SheetScreen';
 
@@ -15,19 +16,24 @@ function renderRoute(route: Route) {
       return <CreatorScreen id={route.id} step={route.step} />;
     case 'ficha':
       return <SheetScreen id={route.id} />;
+    case 'creditos':
+      return <CreditsScreen />;
   }
 }
 
 export function App() {
   const route = useRoute();
-  const backup = () => (route.name === 'home' ? undefined : useCharacters.getState().characters[route.id]);
+  const backup = () => ('id' in route ? useCharacters.getState().characters[route.id] : undefined);
   return (
     <div className="app">
       <header className="app-header">
         <a className="brand" href="#/">
           Montador GURPS
         </a>
-        <ThemeToggle />
+        <nav className="app-nav" aria-label="Geral">
+          <a href={toHash({ name: 'creditos' })}>Créditos</a>
+          <ThemeToggle />
+        </nav>
       </header>
       <StorageBanner />
       <main className="app-main">

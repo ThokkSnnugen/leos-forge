@@ -1,0 +1,58 @@
+import { CREDITS } from '../../avatar/catalog';
+
+const LPC_URL = 'https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator';
+const CC_BY_SA_URL = 'https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br';
+const OGA_BY_URL = 'https://static.opengameart.org/OGA-BY-3.0.txt';
+
+export function CreditsScreen() {
+  return (
+    <section className="credits">
+      <h2>Créditos</h2>
+      <p>
+        Os bonecos são montados com a arte do{' '}
+        <a href={LPC_URL} target="_blank" rel="noreferrer">
+          Universal LPC Spritesheet Character Generator
+        </a>
+        , do projeto Liberated Pixel Cup. Cada peça abaixo tem autores e licença próprios.
+      </p>
+      <p>
+        O app recorta um quadro de cada imagem e troca as cores. Essas imagens modificadas continuam sob as mesmas licenças
+        dos originais (por exemplo{' '}
+        <a href={CC_BY_SA_URL} target="_blank" rel="noreferrer">
+          CC-BY-SA 3.0
+        </a>{' '}
+        e{' '}
+        <a href={OGA_BY_URL} target="_blank" rel="noreferrer">
+          OGA-BY 3.0
+        </a>
+        ) e podem ser reutilizadas nas mesmas condições. Quando uma peça lista mais de uma licença, vale qualquer uma delas.
+      </p>
+      <ul className="credit-list" aria-label="Arte usada no avatar">
+        {CREDITS.map((credit) => (
+          <li key={credit.path} className="panel credit">
+            <h3>{credit.usedBy.join(', ')}</h3>
+            <p className="muted num">{credit.path}</p>
+            <p>
+              <strong>Autores:</strong> {credit.authors.join(', ')}
+            </p>
+            <p>
+              <strong>Licença:</strong> {credit.licenses.join(' ou ')}
+            </p>
+            {credit.notes && <p className="hint">{credit.notes}</p>}
+            {credit.urls.length > 0 && (
+              <ul className="credit-links">
+                {credit.urls.map((url, index) => (
+                  <li key={`${index}-${url}`}>
+                    <a href={url} target="_blank" rel="noreferrer">
+                      {url}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}

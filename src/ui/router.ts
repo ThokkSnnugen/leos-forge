@@ -1,7 +1,11 @@
 import { useMemo, useSyncExternalStore } from 'react';
 import { isStepId, type StepId } from '../character/steps';
 
-export type Route = { name: 'home' } | { name: 'criador'; id: string; step: StepId } | { name: 'ficha'; id: string };
+export type Route =
+  | { name: 'home' }
+  | { name: 'criador'; id: string; step: StepId }
+  | { name: 'ficha'; id: string }
+  | { name: 'creditos' };
 
 function safeDecode(part: string): string {
   try {
@@ -18,6 +22,7 @@ export function parseHash(hash: string): Route {
     return { name: 'criador', id: parts[1], step };
   }
   if (parts[0] === 'ficha' && parts[1]) return { name: 'ficha', id: parts[1] };
+  if (parts[0] === 'creditos') return { name: 'creditos' };
   return { name: 'home' };
 }
 
@@ -29,6 +34,8 @@ export function toHash(route: Route): string {
       return `#/criar/${encodeURIComponent(route.id)}/${route.step}`;
     case 'ficha':
       return `#/ficha/${encodeURIComponent(route.id)}`;
+    case 'creditos':
+      return '#/creditos';
   }
 }
 
