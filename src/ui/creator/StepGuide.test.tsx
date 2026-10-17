@@ -120,4 +120,14 @@ describe('StepGuide', () => {
     await user.click(within(list).getByRole('button', { name: 'Pegar Robustez (RD Natural 1)' }));
     expect(current().advantages).toEqual([{ id: 'robustez-1' }]);
   });
+
+  it('traço já sugerido pelo estilo não se repete no bloco da raça', () => {
+    const c = styled('guerreiro');
+    c.raceId = 'anao';
+    renderGuide('vantagens', c);
+    expect(screen.getAllByRole('button', { name: 'Pegar Robustez (RD Natural 1)' })).toHaveLength(1);
+    const race = screen.getByRole('list', { name: 'Traços típicos da raça' });
+    expect(within(race).getAllByRole('listitem')).toHaveLength(1);
+    expect(within(race).getByText('Resistência a Veneno')).toBeInTheDocument();
+  });
 });

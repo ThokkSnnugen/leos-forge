@@ -120,7 +120,7 @@ export const ARCHETYPES: ArchetypeDef[] = [
     tips: {
       atributos: 'DX alimenta Furtividade, Punga, Escalar e a faca. IQ ajuda a arrombar fechaduras e a notar armadilhas.',
       secundarias: 'Um ponto de Percepção a mais ajuda a notar guardas e armadilhas.',
-      vantagens: 'Sorte deixa repetir as rolagens que dão errado na pior hora.',
+      vantagens: 'Sorte deixa repetir, uma vez por hora de jogo, a rolagem que deu errado na pior hora.',
       desvantagens: 'Ganância e Curiosidade são a cara do ladino e rendem 20 pontos.',
       pericias: 'Furtividade é a base. Arrombamento, Punga e Escalar abrem caminho; a faca resolve quando dá errado.',
       equipamento: 'Faca e roupas reforçadas: leve, silencioso e fácil de esconder.',

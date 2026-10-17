@@ -33,3 +33,7 @@
 .swatch-color { display: block; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--line-strong); }
 .swatch-option input:checked + .swatch-color { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
 .swatch-option input:focus-visible + .swatch-color { outline: 2px solid var(--info); outline-offset: 2px; }
+
+/* Nome longo quebra a linha em vez de empurrar o avatar. */
+.avatar-panel > div,
+.character-card-head > div { min-width: 0; overflow-wrap: anywhere; }

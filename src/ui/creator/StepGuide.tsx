@@ -39,7 +39,10 @@ export function StepGuide({ character, step, update }: Props) {
     update((d) => {
       d.archetypeId = id;
     });
-  const raceItems = guideStep ? raceTraitItems(character, guideStep, GAME_DATA) : [];
+  const styleItems = archetype && guideStep ? guideItems(character, archetype, guideStep, GAME_DATA) : [];
+  const styleKeys = new Set(styleItems.map((item) => item.key));
+  // Traço que o estilo já sugere não aparece de novo no bloco da raça.
+  const raceItems = guideStep ? raceTraitItems(character, guideStep, GAME_DATA).filter((item) => !styleKeys.has(item.key)) : [];
   const raceSuggestion = RACE_TRAIT_SUGGESTIONS[character.raceId];
 
   return (
@@ -55,7 +58,7 @@ export function StepGuide({ character, step, update }: Props) {
           <p>{archetype.tips[guideStep]}</p>
           <SuggestionList
             label={`Sugestões de ${stepLabel(guideStep)}`}
-            items={guideItems(character, archetype, guideStep, GAME_DATA)}
+            items={styleItems}
             step={guideStep}
             update={update}
           />

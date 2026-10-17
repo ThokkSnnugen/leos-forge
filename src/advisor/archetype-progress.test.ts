@@ -33,13 +33,24 @@ describe('archetypeProgress', () => {
     expect(tip).toMatchObject({ id: 'estilo-proxima-vantagens', action: { label: 'Ir para Vantagens', step: 'vantagens' } });
   });
 
-  it('fora das etapas de compra e com tudo feito, fica quieto', () => {
-    expect(tipIds(archetypeProgress, withStyle(), 'raca')).toEqual([]);
+  it('fora das etapas de compra, aponta a primeira etapa com sugestões pendentes', () => {
+    const [tip] = archetypeProgress.evaluate(contextFor(withStyle(), 'identidade'));
+    expect(tip).toMatchObject({
+      id: 'estilo-proxima-atributos',
+      kind: 'contexto',
+      text: 'Guerreiro de espada e escudo: há sugestões esperando em Atributos.',
+      action: { label: 'Ir para Atributos', step: 'atributos' },
+    });
+    expect(tipIds(archetypeProgress, withStyle(), 'raca')).toEqual(['estilo-proxima-atributos']);
+  });
+
+  it('com tudo feito, fica quieto em qualquer etapa', () => {
     const c = withStyle();
     for (const step of ['atributos', 'vantagens', 'desvantagens', 'pericias', 'equipamento'] as const) {
       applyItems(c, guideItems(c, guerreiro, step, GAME_DATA));
     }
     expect(tipIds(archetypeProgress, c, 'equipamento')).toEqual([]);
+    expect(tipIds(archetypeProgress, c, 'revisao')).toEqual([]);
   });
 
   it('lista no máximo três sugestões e indica que há mais', () => {

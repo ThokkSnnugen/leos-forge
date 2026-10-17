@@ -41,8 +41,8 @@ export function CreditsScreen() {
             {credit.notes && <p className="hint">{credit.notes}</p>}
             {credit.urls.length > 0 && (
               <ul className="credit-links">
-                {credit.urls.map((url, index) => (
-                  <li key={`${index}-${url}`}>
+                {[...new Set(credit.urls)].map((url) => (
+                  <li key={url}>
                     <a href={url} target="_blank" rel="noreferrer">
                       {url}
                     </a>

@@ -29,4 +29,13 @@ describe('Créditos', () => {
     expect(within(items[0]).getAllByRole('link')[0]).toHaveAttribute('href', first.urls[0]);
     expect(screen.getByRole('link', { name: 'CC-BY-SA 3.0' })).toHaveAttribute('href', expect.stringContaining('by-sa/3.0'));
   });
+
+  it('mostra cada link uma vez só, mesmo quando o LPC repete o endereço', () => {
+    window.location.hash = '#/creditos';
+    render(<App />);
+    const credit = CREDITS.find((c) => new Set(c.urls).size < c.urls.length);
+    expect(credit).toBeDefined();
+    const item = screen.getByText(credit!.path).closest('li');
+    expect(within(item!).getAllByRole('link')).toHaveLength(new Set(credit!.urls).size);
+  });
 });

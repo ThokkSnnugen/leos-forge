@@ -73,6 +73,8 @@ describe('guideItems', () => {
       ['Escudo', 0, true],
       ['Primeiros Socorros', 1, false],
     ]);
+    expect(items[0].detail.startsWith('4 pts. ')).toBe(true);
+    expect(items[2].detail.startsWith('1 pt. ')).toBe(true);
     applyItems(c, items);
     expect(c.skills).toEqual([
       { id: 'lamina-larga', points: 4 },

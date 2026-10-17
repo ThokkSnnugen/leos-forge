@@ -108,7 +108,7 @@ export function guideItems(character: Character, archetype: ArchetypeDef, step: 
           {
             key: `pericia-${id}`,
             label: skill.name,
-            detail: `${points} pts. ${skill.summary}`,
+            detail: `${points} ${points === 1 ? 'pt' : 'pts'}. ${skill.summary}`,
             cost: done ? 0 : points - current,
             done,
             apply: (d: Character) => {

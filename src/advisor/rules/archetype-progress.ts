@@ -18,7 +18,18 @@ export const archetypeProgress: AdvisorRule = {
         },
       ];
     }
-    if (!isGuideStep(step)) return [];
+    if (!isGuideStep(step)) {
+      const firstPending = GUIDE_STEPS.find((s) => guideItems(character, archetype, s, data).some((item) => !item.done));
+      if (!firstPending) return [];
+      return [
+        {
+          id: `estilo-proxima-${firstPending}`,
+          kind: 'contexto',
+          text: `${archetype.name}: há sugestões esperando em ${stepLabel(firstPending)}.`,
+          action: { label: `Ir para ${stepLabel(firstPending)}`, step: firstPending },
+        },
+      ];
+    }
     const pending = guideItems(character, archetype, step, data).filter((item) => !item.done);
     if (pending.length > 0) {
       const names = pending.slice(0, 3).map((item) => item.label).join(', ') + (pending.length > 3 ? '…' : '');
