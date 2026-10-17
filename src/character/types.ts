@@ -74,6 +74,8 @@ export interface Character {
     appearanceNotes: string;
   };
   raceId: RaceId;
+  /** Estilo escolhido nas sugestões (ver data/archetypes.ts). Só guia as dicas; não muda nenhuma regra. */
+  archetypeId: string | null;
   budget: { base: number; disadvantageLimit: number };
   /** Valores comprados, sem o bônus racial. */
   attributes: Record<AttrKey, number>;

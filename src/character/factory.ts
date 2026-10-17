@@ -30,6 +30,7 @@ export function createCharacter(): Character {
       appearanceNotes: '',
     },
     raceId: 'humano',
+    archetypeId: null,
     budget: { base: 100, disadvantageLimit: -40 },
     attributes: { ST: 10, DX: 10, IQ: 10, HT: 10 },
     secondaryDeltas: { HP: 0, Will: 0, Per: 0, FP: 0, SpeedQuarters: 0, Move: 0 },

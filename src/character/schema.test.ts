@@ -46,6 +46,13 @@ describe('migrateCharacter', () => {
     }
   });
 
+  it('abre personagem salvo antes das sugestões por estilo sem estilo escolhido', () => {
+    const old = JSON.parse(JSON.stringify(createCharacter()));
+    delete old.archetypeId;
+    const result = migrateCharacter(old);
+    expect(result.ok && result.character.archetypeId).toBeNull();
+  });
+
   it('recusa o que não é objeto', () => {
     expect(migrateCharacter(null)).toEqual({ ok: false, error: 'O arquivo não contém um personagem.' });
   });

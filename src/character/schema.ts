@@ -22,6 +22,8 @@ export const characterSchema = z.object({
     appearanceNotes: z.string(),
   }),
   raceId: z.enum(['humano', 'anao']),
+  // Personagens salvos antes das sugestões por estilo não têm este campo.
+  archetypeId: z.string().nullable().default(null),
   budget: z.object({ base: z.number(), disadvantageLimit: z.number() }),
   attributes: z.object({ ST: int, DX: int, IQ: int, HT: int }),
   secondaryDeltas: z.object({ HP: int, Will: int, Per: int, FP: int, SpeedQuarters: int, Move: int }),

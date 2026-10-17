@@ -195,6 +195,8 @@ Cada cartão mostra nome, custo, resumo curto, "por que pegar", "cuidado" e pág
 
 Mentor em pixel art no canto do painel direito ("Bram, anão veterano"). Mostra até 3 dicas por vez, por ordem de prioridade. Cada dica tem tipo, texto curto e, quando faz sentido, botão de ação (ex.: "ir para Perícias").
 
+**Sugestões por estilo.** Um quadro no topo das etapas pergunta que tipo de personagem o jogador quer montar (guerreiro de espada e escudo, brutamontes, atirador, ladino, diplomata, explorador e curandeiro). Escolhido um estilo, cada etapa de compra mostra o que comprar e por quê, com botões que aplicam a sugestão, e o Bram avisa o que falta. O estilo não é classe: não muda nenhuma regra, e o jogador pode trocar ou montar sem sugestões. Todo pacote cabe em 100 pontos.
+
 | Tipo | Cor | Quando |
 |---|---|---|
 | Alerta | vermelho | Algo errado ou que impede finalizar |

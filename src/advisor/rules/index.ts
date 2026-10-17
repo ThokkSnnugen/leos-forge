@@ -1,4 +1,5 @@
 import type { AdvisorRule } from '../types';
+import { archetypeProgress } from './archetype-progress';
 import { buyDx, buyIq } from './buy-attribute';
 import { disadvantageLimit } from './disadvantage-limit';
 import { extremeAttribute } from './extreme-attribute';
@@ -24,6 +25,7 @@ export const ALL_RULES: AdvisorRule[] = [
   weaponWithoutSkill,
   shieldWithoutSkill,
   twoHandedWithShield,
+  archetypeProgress,
   weaponDamageCap,
   buyDx,
   buyIq,
