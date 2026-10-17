@@ -24,6 +24,7 @@ describe('RaceStep', () => {
   it('Anão não custa pontos nem traz bônus, e pode ser escolhido', async () => {
     const user = userEvent.setup();
     const { current } = renderStep(RaceStep);
+    expect(screen.getByText('A raça muda a aparência e a estatura do boneco; não custa pontos nem dá bônus. Os traços você escolhe nas próximas etapas.')).toBeInTheDocument();
     const anao = screen.getByRole('article', { name: 'Anão' });
     expect(within(anao).getByText('0')).toBeInTheDocument();
     expect(within(anao).queryByText('Provisório')).not.toBeInTheDocument();

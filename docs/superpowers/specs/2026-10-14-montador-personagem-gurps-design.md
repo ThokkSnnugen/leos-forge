@@ -167,7 +167,7 @@ interface TraitPick { id: string; level?: number; customName?: string; customCos
 ### Etapas
 
 1. **Identidade** — nome, jogador, conceito em uma frase.
-2. **Raça** — cartões Humano e Anão com custo, traços raciais e preview do avatar.
+2. **Raça** — cartões Humano e Anão (sem custo nem bônus) e preview do avatar.
 3. **Aparência** — cabeças prontas, ajuste fino, pele, roupa, altura, peso e idade. Altura e peso sugeridos pela tabela do Básico conforme a ST; a sugestão se atualiza quando a ST muda na etapa 4. Fora da faixa gera aviso, não bloqueio.
 4. **Atributos** — ST, DX, IQ e HT com +/−. Cada linha mostra custo por ponto, total gasto e "o que este atributo alimenta" (ex.: DX → todas as perícias de arma, Vel. Básica).
 5. **Secundárias** — PV, Vontade, Percepção, PF, Vel. Básica e Deslocamento; Esquiva só leitura.
@@ -217,7 +217,7 @@ Mentor em pixel art no canto do painel direito ("Bram, anão veterano"). Mostra 
 12. Comprar Vel. Básica direto vs. subir DX/HT: comparar custo e efeitos (contexto).
 13. Atributo acima de 14 ou abaixo de 8: custo alto ou penalidades frequentes (contexto).
 14. Pontos sobrando na Revisão (contexto).
-15. Dicas raciais: Anão (resistência, armas pesadas, Deslocamento menor) e Humano (versatilidade) (contexto).
+15. Dicas raciais: Anão (raça sem custo; traços típicos como sugestão opcional) e Humano (versatilidade) (contexto).
 16. Perfil detectado: "seu personagem está com cara de Batedor" a partir do eixo dominante do hexágono (contexto).
 17. HT baixo: lembra que HT alimenta PF, Vel. Básica e os testes de consciência e de morte (contexto).
 
