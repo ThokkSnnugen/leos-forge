@@ -17,6 +17,15 @@ describe('Créditos', () => {
     expect(await screen.findByRole('heading', { name: 'Créditos', level: 2 })).toBeInTheDocument();
   });
 
+  it('abre com a autoria do projeto e o aviso sobre GURPS', () => {
+    window.location.hash = '#/creditos';
+    render(<App />);
+    const authorship = screen.getByRole('region', { name: 'Autoria' });
+    expect(authorship).toHaveTextContent('O Montador GURPS é um projeto de Leonam.');
+    expect(authorship).toHaveTextContent('© 2026 Leonam. Todos os direitos reservados.');
+    expect(authorship).toHaveTextContent('não é aprovado pela Steve Jackson Games');
+  });
+
   it('lista autores, licença e links de cada peça usada', () => {
     window.location.hash = '#/creditos';
     render(<App />);

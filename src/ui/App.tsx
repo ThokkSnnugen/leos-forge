@@ -1,4 +1,5 @@
 import { useCharacters } from '../store/characters';
+import { AUTHOR, COPYRIGHT, GURPS_URL } from './about';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { StorageBanner } from './components/StorageBanner';
 import { ThemeToggle } from './components/ThemeToggle';
@@ -41,6 +42,18 @@ export function App() {
           {renderRoute(route)}
         </ErrorBoundary>
       </main>
+      <footer className="app-footer">
+        <p>
+          Montador GURPS, criado por {AUTHOR}. {COPYRIGHT}
+        </p>
+        <p>
+          <a href={GURPS_URL} target="_blank" rel="noreferrer">
+            GURPS
+          </a>{' '}
+          é marca registrada da Steve Jackson Games. Projeto de fã, não oficial, sem vínculo com a Steve Jackson Games e
+          não aprovado por ela.
+        </p>
+      </footer>
     </div>
   );
 }
