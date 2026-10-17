@@ -28,13 +28,15 @@ describe('AdvantagesStep', () => {
     expect(cardNames()).toEqual(['Rico (Confortável)', 'Rico (Abastado)']);
   });
 
-  it('traço da raça aparece travado', () => {
+  it('Anão escolhe Robustez como qualquer um: nada vem travado da raça', async () => {
+    const user = userEvent.setup();
     const c = createCharacter();
     c.raceId = 'anao';
-    renderStep(AdvantagesStep, c);
+    const { current } = renderStep(AdvantagesStep, c);
     const card = screen.getByRole('article', { name: 'Robustez (RD Natural 1)' });
-    expect(within(card).getByText('Da raça')).toBeInTheDocument();
-    expect(within(card).queryByRole('button')).not.toBeInTheDocument();
+    expect(within(card).queryByText('Da raça')).not.toBeInTheDocument();
+    await user.click(within(card).getByRole('button', { name: 'Pegar' }));
+    expect(current().advantages).toEqual([{ id: 'robustez-1' }]);
   });
 
   it('vantagem personalizada exige nome e custo válido', async () => {

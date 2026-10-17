@@ -5,6 +5,7 @@ import { bowDamage, formatDice, meleeDamage } from '../rules/damage';
 import { ADVANTAGES, DISADVANTAGES } from './traits';
 import { RACES } from './races';
 import { GAME_DATA, findById, findTrait } from './index';
+import { raceCost } from '../character/derive-points';
 
 function expectUniqueIds(list: { id: string }[]) {
   const ids = list.map((item) => item.id);
@@ -81,9 +82,14 @@ describe('raças', () => {
       for (const id of race.traitIds) expect(findTrait(GAME_DATA, id), `${race.id}:${id}`).toBeDefined();
     }
   });
-  it('Anão é provisório', () => {
-    const anao = findById(RACES, 'anao');
-    expect(anao?.provisional).toBe(true);
-    expect(anao?.source).toBe('provisorio');
+  it('nenhuma raça custa pontos nem dá bônus: quem escolhe os traços é o jogador', () => {
+    for (const race of RACES) {
+      expect(raceCost(race, GAME_DATA), race.id).toBe(0);
+      expect(race.attrMods, race.id).toEqual({});
+      expect(race.secondaryMods, race.id).toEqual({});
+      expect(race.traitIds, race.id).toEqual([]);
+      expect(race.provisional, race.id).toBe(false);
+    }
+    expect(findById(RACES, 'anao')?.source).toBe('mesa');
   });
 });

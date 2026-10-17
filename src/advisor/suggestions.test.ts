@@ -1,4 +1,6 @@
 import { kael } from '../character/__fixtures__/characters';
+import { TEST_DATA } from '../character/__fixtures__/races';
+import { deriveSheet } from '../character/derive';
 import { createCharacter } from '../character/factory';
 import { buyDx, buyIq } from './rules/buy-attribute';
 import { extremeAttribute } from './rules/extreme-attribute';
@@ -85,10 +87,16 @@ describe('pointsLeft', () => {
 });
 
 describe('raceContext', () => {
-  it('Anão: aviso de provisório e duas dicas na etapa Raça', () => {
+  it('Anão: duas dicas na etapa Raça, sem aviso de provisório', () => {
     const c = createCharacter();
     c.raceId = 'anao';
-    expect(tipIds(raceContext, c, 'raca')).toEqual(['raca-provisoria', 'raca-anao-0', 'raca-anao-1']);
+    expect(tipIds(raceContext, c, 'raca')).toEqual(['raca-anao-0', 'raca-anao-1']);
+  });
+  it('raça provisória ganha aviso para confirmar com o mestre', () => {
+    const c = createCharacter();
+    c.raceId = 'anao';
+    const tips = raceContext.evaluate({ character: c, sheet: deriveSheet(c, TEST_DATA), step: 'raca', data: TEST_DATA });
+    expect(tips.map((t) => t.id)).toEqual(['raca-provisoria', 'raca-anao-0', 'raca-anao-1']);
   });
   it('Humano: uma dica na etapa Atributos', () => {
     expect(tipIds(raceContext, createCharacter(), 'atributos')).toEqual(['raca-humano-0']);

@@ -2,6 +2,7 @@ import { GAME_DATA, findById } from '../data';
 import type { RaceId } from '../data/types';
 import { derivePoints, raceCost } from './derive-points';
 import { deriveTraits } from './derive-traits';
+import { TEST_DATA, TEST_RACE } from './__fixtures__/races';
 import { createCharacter } from './factory';
 import type { Character } from './types';
 
@@ -13,9 +14,13 @@ function points(c: Character) {
 }
 
 describe('raceCost', () => {
-  it('Humano custa 0 e Anão custa 15', () => {
+  it('Humano e Anão custam 0', () => {
     expect(raceCost(race('humano'), GAME_DATA)).toBe(0);
-    expect(raceCost(race('anao'), GAME_DATA)).toBe(15);
+    expect(raceCost(race('anao'), GAME_DATA)).toBe(0);
+  });
+
+  it('soma atributos, secundárias e traços de uma raça com modificadores', () => {
+    expect(raceCost(TEST_RACE, GAME_DATA)).toBe(15);
   });
 });
 
@@ -43,7 +48,8 @@ describe('derivePoints', () => {
     const c = createCharacter();
     c.raceId = 'anao';
     c.disadvantages = [{ id: 'ganancia' }];
-    expect(points(c)).toMatchObject({ race: 15, disadvantages: -15, total: 0 });
+    const result = derivePoints(c, TEST_RACE, deriveTraits(c, TEST_RACE, TEST_DATA), TEST_DATA);
+    expect(result).toMatchObject({ race: 15, disadvantages: -15, total: 0 });
   });
 
   it('perícia que sumiu dos dados não custa pontos (revisão final)', () => {

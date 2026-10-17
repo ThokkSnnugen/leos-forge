@@ -1,4 +1,5 @@
 import { draven, kael } from './__fixtures__/characters';
+import { TEST_DATA } from './__fixtures__/races';
 import { deriveSheet } from './derive';
 import { createCharacter } from './factory';
 
@@ -57,11 +58,22 @@ describe('Draven (Combate Lite)', () => {
   });
 });
 
-describe('Anão', () => {
-  it('aplica HT +1, Deslocamento −1, RD natural 1 e custo 15', () => {
+describe('raças', () => {
+  it('Anão não muda nada na ficha: sem custo, sem bônus e sem traços prontos', () => {
     const c = createCharacter();
     c.raceId = 'anao';
     const sheet = deriveSheet(c);
+    expect(sheet.attributes.HT).toBe(10);
+    expect(sheet.secondary.basicMove).toBe(5);
+    expect(sheet.dr).toMatchObject({ natural: 0, total: 0 });
+    expect(sheet.points.race).toBe(0);
+    expect(sheet.advantages).toEqual([]);
+  });
+
+  it('raça com modificadores aplica HT +1, Deslocamento −1, RD natural 1 e custo 15', () => {
+    const c = createCharacter();
+    c.raceId = 'anao';
+    const sheet = deriveSheet(c, TEST_DATA);
     expect(sheet.attributes.HT).toBe(11);
     expect(sheet.secondary.basicMove).toBe(4);
     expect(sheet.secondary.dodge).toBe(8);

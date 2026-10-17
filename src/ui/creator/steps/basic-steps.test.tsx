@@ -21,23 +21,22 @@ describe('IdentityStep', () => {
 });
 
 describe('RaceStep', () => {
-  it('mostra custo e traços e escolhe Anão', async () => {
+  it('Anão não custa pontos nem traz bônus, e pode ser escolhido', async () => {
     const user = userEvent.setup();
     const { current } = renderStep(RaceStep);
     const anao = screen.getByRole('article', { name: 'Anão' });
-    expect(within(anao).getByText('+15')).toBeInTheDocument();
-    expect(within(anao).getByText('Provisório')).toBeInTheDocument();
-    expect(within(anao).getByText('HT +1')).toBeInTheDocument();
-    expect(within(anao).getByText('Deslocamento -1')).toBeInTheDocument();
+    expect(within(anao).getByText('0')).toBeInTheDocument();
+    expect(within(anao).queryByText('Provisório')).not.toBeInTheDocument();
+    expect(within(anao).getByText('Sem modificadores: todos os pontos ficam livres.')).toBeInTheDocument();
     await user.click(within(anao).getByRole('button', { name: 'Escolher Anão' }));
     expect(current().raceId).toBe('anao');
-    expect(screen.getByTestId('gasto')).toHaveTextContent('15');
+    expect(screen.getByTestId('gasto')).toHaveTextContent('0');
     expect(within(screen.getByRole('article', { name: 'Anão' })).getByRole('button', { name: 'Escolhida' })).toBeInTheDocument();
   });
 });
 
 describe('RaceStep ao trocar de raça (revisão final)', () => {
-  it('remove escolhas que passam a vir da raça', async () => {
+  it('mantém as vantagens e desvantagens escolhidas: Anão não traz traços prontos', async () => {
     const user = userEvent.setup();
     const c = createCharacter();
     c.advantages = [{ id: 'robustez-1' }, { id: 'sorte' }];
@@ -45,8 +44,8 @@ describe('RaceStep ao trocar de raça (revisão final)', () => {
     const { current } = renderStep(RaceStep, c);
     await user.click(screen.getByRole('button', { name: 'Escolher Anão' }));
     expect(current().raceId).toBe('anao');
-    expect(current().advantages).toEqual([{ id: 'sorte' }]);
-    expect(current().disadvantages).toEqual([]);
+    expect(current().advantages).toEqual([{ id: 'robustez-1' }, { id: 'sorte' }]);
+    expect(current().disadvantages).toEqual([{ id: 'teimosia' }]);
   });
 });
 
@@ -159,12 +158,12 @@ describe('AttributesStep', () => {
     expect(screen.getByText('+20 pts')).toBeInTheDocument();
   });
 
-  it('mostra o valor final com o bônus racial separado', () => {
+  it('Anão começa com os mesmos atributos e sem bônus racial', () => {
     const c = createCharacter();
     c.raceId = 'anao';
     renderStep(AttributesStep, c);
-    expect(screen.getByRole('group', { name: 'HT' })).toHaveTextContent('11');
-    expect(screen.getByText('+1 da raça')).toBeInTheDocument();
+    expect(screen.getByRole('group', { name: 'HT' })).toHaveTextContent('10');
+    expect(screen.queryByText(/da raça/)).not.toBeInTheDocument();
   });
 
   it('não desce abaixo de 1', () => {

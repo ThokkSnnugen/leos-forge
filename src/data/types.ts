@@ -1,13 +1,14 @@
 import type { AttrKey, Difficulty, SkillAttr } from '../rules/types';
 import type { SecondaryKey } from '../rules/costs';
 
-export type Source = 'combate-lite' | 'gerador' | 'planilha' | 'basico' | 'provisorio';
+export type Source = 'combate-lite' | 'gerador' | 'planilha' | 'basico' | 'mesa' | 'provisorio';
 
 export const SOURCE_LABEL: Record<Source, string> = {
   'combate-lite': 'Combate Lite',
   gerador: 'Gerador antigo',
   planilha: 'Planilha Devir',
   basico: 'Módulo Básico',
+  mesa: 'Regra da mesa',
   provisorio: 'Provisório',
 };
 

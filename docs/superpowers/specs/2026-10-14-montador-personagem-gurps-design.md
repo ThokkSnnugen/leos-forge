@@ -37,7 +37,7 @@ O grupo de jogadores do Alix, usando PC ou notebook (o Roll20 fica aberto no mes
 | Distribuição | Link hospedado (GitHub Pages; alternativa Cloudflare Pages/Netlify se o repositório for privado) |
 | Dados de jogo | Cada jogador no próprio navegador + arquivo `.gurps.json` para backup e para mandar ao mestre |
 | Aparelhos | Só PC/notebook. A dashboard funciona em janela estreita (~480 px) ao lado do Roll20 |
-| Raças | Humano e Anão. Anão é provisório até o Alix confirmar os números |
+| Raças | Humano e Anão. Nenhuma raça custa pontos nem dá bônus: a raça muda aparência e estatura, e o jogador escolhe os traços (regra da mesa) |
 | Classes | Não existem. "As classes são as perícias" — o app mostra o perfil que emerge das perícias, sem regra extra |
 | Assistente | Dicas automáticas por regras escritas à mão, offline. Sem IA |
 | Avatar | Pixel art LPC 16-bit, corpo inteiro, camadas, cabeças prontas |
@@ -56,7 +56,7 @@ Cada item de dado registra sua fonte num campo `source`. A tela de cartões most
 | **Gerador atual** (`ficha-gerador_4.html`) | Custos de atributo (ST/HT 10, DX/IQ 20), secundárias (PV 2, Vontade 5, Per 5, PF 3, Desloc. 5, Vel. 5 por 0,25), tabela de custo de perícia (1/2/4/8/12/16…), modificador por dificuldade (F 0, M −1, D −2, MD −3), 12 vantagens, 12 desvantagens, 32 perícias, 17 armas corpo a corpo, 3 arcos, 4 armas de disparo, 8 armaduras, 4 escudos, motor de dano já validado |
 | **Planilha Devir v2.6** (`GURPS 4ed Planilha Personagem Editavel v2.6.pdf`) | Layout da ficha oficial, 630 campos de formulário, tabela de carga (BC = ST×ST/10 kg; Leve 2×, Média 3×, Pesada 6×, Muito Pesada 10×; Deslocamento ×0,8/0,6/0,4/0,2; Esquiva −1/−2/−3/−4) |
 | **Módulo Básico: Personagens** (PDF pendente — o arquivo recebido tem 0 bytes) | Lista curada para fantasia medieval: ~40 vantagens, ~40 desvantagens, ~60 perícias, com custo, atributo, dificuldade, NH padrão (sem treino) e página; peculiaridades; idiomas; tabela de altura e peso por ST; peso e custo de armas, armaduras e itens |
-| **Provisório** | Modelo racial do Anão, montado com peças que já existem nos dados (ex.: +1 HT, Robustez RD 1, Resistência a Veneno, Teimosia), com selo "provisório" até o Alix aprovar |
+| **Regra da mesa** | Raças sem custo nem modificadores. Traços típicos de anão (Robustez, Resistência a Veneno, Teimosia) aparecem só como sugestão opcional. As fontes do mestre não definem modelos raciais |
 
 **Regras de texto e direitos autorais.** As descrições de vantagens, desvantagens e perícias são resumos curtos escritos para o app, com a página do Básico como referência. Nenhum trecho do livro é copiado. Os PDFs de origem nunca entram no repositório. A planilha Devir entra como asset do app porque o autor autoriza a distribuição gratuita.
 
@@ -371,7 +371,7 @@ Cada fase recebe o próprio plano de implementação.
 
 ## 17. Questões em aberto (para o Alix)
 
-1. Números do Anão: custo, modificadores de atributo, vantagens e desvantagens raciais.
+1. ~~Números do Anão~~ Decidido em 2026-10-16: raças sem custo nem bônus; o jogador escolhe os traços.
 2. Limite de desvantagens: −40 (padrão do gerador) está certo? Peculiaridades contam à parte?
 3. A campanha tem magia?
 4. Nível tecnológico da campanha (o Combate Lite inclui pistola de roda e mosquete).
