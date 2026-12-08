@@ -2,6 +2,16 @@ Leo's Forge - forja de personagens para GURPS 4ª edição
 Criado por Leonam. © 2026 Leonam. Todos os direitos reservados.
 
 
+NOVIDADES DA VERSÃO 0.3.0
+
+- Aparência negativa com os níveis do Módulo Básico: Sem Atrativos (-4), Feio (-8),
+  Hediondo (-16) e Monstruoso (-20). Só dá para ter um nível: pegar outro troca o anterior.
+- Nova desvantagem: Hábito Detestável (-5).
+- Quem criou uma "Feiura" à mão em Desvantagem personalizada: apague e pegue o nível certo
+  de Aparência na lista.
+- Quem já tem a versão 0.2.0 pode instalar por cima: os personagens continuam lá.
+
+
 NOVIDADES DA VERSÃO 0.2.0
 
 - Corpo masculino ou feminino, e 14 cabeças prontas femininas novas (8 humanas e 6 anãs).

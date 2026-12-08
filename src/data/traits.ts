@@ -151,4 +151,39 @@ export const DISADVANTAGES: TraitDef[] = [
     why: '10 pontos para gastar em atributos e perícias.',
     caution: 'Equipamento mais fraco no começo.',
   },
+  // Aparência negativa: níveis do Módulo Básico. Só um por personagem.
+  {
+    id: 'aparencia-sem-atrativos', name: 'Aparência (Sem Atrativos)', cost: -4, category: 'fisica', source: 'basico',
+    exclusiveGroup: 'aparencia',
+    summary: 'Rosto sem graça: −1 na reação de quem te vê.',
+    why: 'Marca o visual do personagem e quase não atrapalha.',
+    caution: 'Só um nível de Aparência por ficha; pegar outro troca este.',
+  },
+  {
+    id: 'aparencia-feio', name: 'Aparência (Feio)', cost: -8, category: 'fisica', source: 'basico',
+    exclusiveGroup: 'aparencia',
+    summary: 'Feio de verdade: −2 na reação de quem te vê.',
+    why: 'Feiura que pesa um pouco nas cenas sociais.',
+    caution: 'Atrapalha negociar, convencer e causar boa primeira impressão.',
+  },
+  {
+    id: 'aparencia-hediondo', name: 'Aparência (Hediondo)', cost: -16, category: 'fisica', source: 'basico',
+    exclusiveGroup: 'aparencia',
+    summary: 'Deformado ou repulsivo: −4 na reação de quem te vê.',
+    why: 'Muitos pontos para um personagem marcado pelo visual.',
+    caution: 'Cenas sociais ficam bem difíceis; o grupo costuma falar por você.',
+  },
+  {
+    id: 'aparencia-monstruoso', name: 'Aparência (Monstruoso)', cost: -20, category: 'fisica', source: 'basico',
+    exclusiveGroup: 'aparencia',
+    summary: 'Horrível e antinatural: −5 na reação; estranhos te tratam como um monstro.',
+    why: '20 pontos e um personagem que ninguém esquece.',
+    caution: 'Gente comum pode fugir, gritar ou chamar a guarda. Combine com o mestre como a mesa joga isso.',
+  },
+  {
+    id: 'habito-detestavel', name: 'Hábito Detestável', cost: -5, category: 'social', source: 'basico',
+    summary: 'Um costume nojento ou irritante, como não tomar banho ou arrotar à mesa: −1 na reação de quem convive.',
+    why: '5 pontos fáceis de interpretar.',
+    caution: 'Soma com outras penalidades de reação, como a da Aparência. Diga qual é o hábito na ficha.',
+  },
 ];

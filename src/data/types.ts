@@ -139,7 +139,14 @@ export interface TraitDef {
   caution: string;
   source: Source;
   effects?: TraitEffects;
+  /** Traços do mesmo grupo são níveis da mesma coisa: a ficha só pode ter um (ex.: `aparencia`). */
+  exclusiveGroup?: string;
 }
+
+/** Nome do grupo de escolha única, para as mensagens. */
+export const EXCLUSIVE_GROUP_LABEL: Record<string, string> = {
+  aparencia: 'Aparência',
+};
 
 export type RaceId = 'humano' | 'anao';
 

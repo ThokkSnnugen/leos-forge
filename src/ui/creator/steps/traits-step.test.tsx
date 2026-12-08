@@ -70,6 +70,22 @@ describe('DisadvantagesStep', () => {
     expect(screen.getByTestId('gasto')).toHaveTextContent('-15');
   });
 
+  it('pegar outro nível de Aparência troca o anterior', async () => {
+    const user = userEvent.setup();
+    const { current } = renderStep(DisadvantagesStep);
+    await user.type(screen.getByLabelText('Buscar'), 'aparencia');
+    expect(cardNames()).toEqual([
+      'Aparência (Sem Atrativos)',
+      'Aparência (Feio)',
+      'Aparência (Hediondo)',
+      'Aparência (Monstruoso)',
+    ]);
+    await user.click(within(screen.getByRole('article', { name: 'Aparência (Feio)' })).getByRole('button', { name: 'Pegar' }));
+    await user.click(within(screen.getByRole('article', { name: 'Aparência (Monstruoso)' })).getByRole('button', { name: 'Pegar' }));
+    expect(current().disadvantages).toEqual([{ id: 'aparencia-monstruoso' }]);
+    expect(screen.getByText('Desvantagens: -20 de -40')).toBeInTheDocument();
+  });
+
   it('desvantagem personalizada fica negativa', async () => {
     const user = userEvent.setup();
     const { current } = renderStep(DisadvantagesStep);

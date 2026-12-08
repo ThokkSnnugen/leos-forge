@@ -43,6 +43,25 @@ describe('deriveTraits', () => {
     expect(r.disadvantages).toEqual([{ id: 'b', name: 'Fobia de Aranhas', cost: -5, fromRace: false, custom: true }]);
   });
 
+  it('dois níveis de Aparência na mesma ficha viram erro', () => {
+    const c = createCharacter();
+    c.disadvantages = [{ id: 'aparencia-feio' }, { id: 'aparencia-monstruoso' }];
+    const r = deriveTraits(c, race('humano'), GAME_DATA);
+    expect(r.issues).toContainEqual({
+      code: 'grupo-exclusivo',
+      severity: 'erro',
+      message: 'Escolha só um nível de Aparência: Aparência (Feio), Aparência (Monstruoso).',
+    });
+  });
+
+  it('um nível de Aparência só não gera problema', () => {
+    const c = createCharacter();
+    c.disadvantages = [{ id: 'aparencia-monstruoso' }, { id: 'habito-detestavel' }];
+    const r = deriveTraits(c, race('humano'), GAME_DATA);
+    expect(r.issues).toEqual([]);
+    expect(r.disadvantages.map((t) => t.cost)).toEqual([-20, -5]);
+  });
+
   it('id que não existe vira problema e é ignorado', () => {
     const c = createCharacter();
     c.advantages = [{ id: 'nao-existe' }];

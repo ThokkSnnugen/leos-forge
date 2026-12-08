@@ -1,5 +1,5 @@
 import { findById, findTrait } from '../data';
-import type { GameData, RaceDef, TraitDef } from '../data/types';
+import { EXCLUSIVE_GROUP_LABEL, type GameData, type RaceDef, type TraitDef } from '../data/types';
 import type { Issue, SheetTrait } from './sheet-types';
 import type { Character, TraitPick } from './types';
 
@@ -52,6 +52,20 @@ export function deriveTraits(c: Character, race: RaceDef, data: GameData): Trait
 
   addPicks(data.advantages, c.advantages, 'Vantagem');
   addPicks(data.disadvantages, c.disadvantages, 'Desvantagem');
+
+  const byGroup = new Map<string, string[]>();
+  for (const pick of [...c.advantages, ...c.disadvantages]) {
+    const def = findTrait(data, pick.id);
+    if (def?.exclusiveGroup) byGroup.set(def.exclusiveGroup, [...(byGroup.get(def.exclusiveGroup) ?? []), def.name]);
+  }
+  for (const [group, names] of byGroup) {
+    if (names.length < 2) continue;
+    result.issues.push({
+      code: 'grupo-exclusivo',
+      severity: 'erro',
+      message: `Escolha só um nível de ${EXCLUSIVE_GROUP_LABEL[group] ?? group}: ${names.join(', ')}.`,
+    });
+  }
 
   for (const t of c.customAdvantages) {
     result.advantages.push({ id: t.id, name: t.name, cost: Math.abs(t.cost), fromRace: false, custom: true });

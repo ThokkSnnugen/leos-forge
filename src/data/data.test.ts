@@ -65,7 +65,20 @@ describe('vantagens e desvantagens', () => {
   });
   it('mantém as 12 + 12 do gerador antigo', () => {
     expect(ADVANTAGES).toHaveLength(12);
-    expect(DISADVANTAGES).toHaveLength(12);
+    expect(DISADVANTAGES.filter((t) => t.source === 'gerador')).toHaveLength(12);
+  });
+  it('Aparência tem os níveis negativos do Módulo Básico, num grupo de escolha única', () => {
+    const levels = DISADVANTAGES.filter((t) => t.exclusiveGroup === 'aparencia').map((t) => [t.name, t.cost]);
+    expect(levels).toEqual([
+      ['Aparência (Sem Atrativos)', -4],
+      ['Aparência (Feio)', -8],
+      ['Aparência (Hediondo)', -16],
+      ['Aparência (Monstruoso)', -20],
+    ]);
+    expect(DISADVANTAGES.some((t) => /feiura/i.test(t.name))).toBe(false);
+  });
+  it('Hábito Detestável no nível mais leve', () => {
+    expect(findTrait(GAME_DATA, 'habito-detestavel')).toMatchObject({ cost: -5, source: 'basico' });
   });
   it('todo traço explica por que pegar e o cuidado', () => {
     for (const t of [...ADVANTAGES, ...DISADVANTAGES]) {

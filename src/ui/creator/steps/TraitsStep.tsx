@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { newId } from '../../../character/factory';
 import type { Character } from '../../../character/types';
-import { GAME_DATA } from '../../../data';
+import { GAME_DATA, findTrait } from '../../../data';
 import { SOURCE_LABEL, TRAIT_CATEGORIES, TRAIT_CATEGORY_LABEL, type TraitCategory } from '../../../data/types';
 import { usePreview } from '../../../store/preview';
 import { ChoiceCard } from '../../components/ChoiceCard';
@@ -30,11 +30,19 @@ const CONFIG = {
 
 const FILTERS = ['todas', ...TRAIT_CATEGORIES] as const;
 
+/** Pega ou solta o traço; pegar um nível de um grupo (ex.: Aparência) solta o nível anterior. */
 function togglePick(draft: Character, kind: TraitKind, id: string): void {
   const picks = draft[CONFIG[kind].picks];
   const index = picks.findIndex((p) => p.id === id);
-  if (index >= 0) picks.splice(index, 1);
-  else picks.push({ id });
+  if (index >= 0) {
+    picks.splice(index, 1);
+    return;
+  }
+  const group = findTrait(GAME_DATA, id)?.exclusiveGroup;
+  if (group) {
+    draft[CONFIG[kind].picks] = picks.filter((p) => findTrait(GAME_DATA, p.id)?.exclusiveGroup !== group);
+  }
+  draft[CONFIG[kind].picks].push({ id });
 }
 
 function TraitsStep({ kind, character, sheet, update }: StepProps & { kind: TraitKind }) {
